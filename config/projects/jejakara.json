@@ -1,0 +1,43 @@
+{
+  "id": "jejakara",
+  "name": "Jejakara",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "tools",
+  "repository": "web-jejakara",
+  "repositoryVisibility": "private",
+  "deployments": {
+    "main": {
+      "name": "jejakara",
+      "subdomain": "jejakara"
+    }
+  },
+  "tagline": {
+    "en": "Your places. Your journey.",
+    "id": "Tempatmu. Perjalananmu."
+  },
+  "description": {
+    "en": "A local-first maps PWA in development for saved places and collections, built to keep downloaded or imported map areas working offline. There is no navigation or routing yet, and online tiles and region downloads are not yet available on the public site.",
+    "id": "PWA peta local-first yang sedang dikembangkan untuk tempat tersimpan dan koleksi, dirancang agar area peta yang diunduh atau diimpor tetap bisa dipakai offline. Belum ada navigasi atau rute, dan peta online serta unduhan wilayah belum tersedia di situs publik."
+  },
+  "technologies": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "MapLibre GL JS",
+    "Protomaps",
+    "PMTiles",
+    "OPFS",
+    "PWA"
+  ],
+  "tags": [
+    "maps",
+    "offline",
+    "pwa",
+    "local-first"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/jejakara/thumbnail.webp"
+  }
+}

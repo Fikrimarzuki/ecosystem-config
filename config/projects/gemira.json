@@ -1,0 +1,46 @@
+{
+  "id": "gemira",
+  "name": "Gemira",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "learning",
+  "repository": "web-gemira",
+  "repositoryVisibility": "private",
+  "deployments": {
+    "main": {
+      "name": "gemira",
+      "subdomain": "gemira"
+    }
+  },
+  "tagline": {
+    "en": "Find your rhythm.",
+    "id": "Temukan iramamu."
+  },
+  "description": {
+    "en": "A local-first music platform in the browser to learn, play and create: synthesized guitar, piano, bass, ukulele and drums, chord and scale lessons, theory, ear training, a tuner and metronome, a songbook, and a lightweight composer, studio and recorder. MIDI keyboard input and the microphone tuner and recorder have been checked in automated browsers but not yet on real devices. Everything stays on the device, with no account, and it works offline once loaded.",
+    "id": "Platform musik local-first di browser untuk belajar, bermain, dan berkarya: gitar, piano, bas, ukulele, dan drum yang disintesis, pelajaran akor dan tangga nada, teori, latihan pendengaran, penyetem dan metronom, buku lagu, serta komposer, studio, dan perekam ringan. Input keyboard MIDI serta penyetem dan perekam mikrofon sudah diperiksa di browser otomatis tetapi belum di perangkat nyata. Semua tersimpan di perangkat tanpa akun, dan bisa dipakai offline setelah dimuat."
+  },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Zustand",
+    "Dexie",
+    "IndexedDB",
+    "Web Audio API",
+    "Web MIDI API",
+    "PWA"
+  ],
+  "tags": [
+    "music",
+    "learning",
+    "local-first",
+    "pwa",
+    "audio"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/gemira/thumbnail.webp"
+  }
+}

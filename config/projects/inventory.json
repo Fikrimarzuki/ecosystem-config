@@ -15,6 +15,17 @@
   "description": {
     "en": "A demo inventory management application that uses mock data."
   },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Ant Design",
+    "Node.js",
+    "Express.js",
+    "Sequelize",
+    "MySQL"
+  ],
   "assets": {
     "thumbnail": "assets/projects/inventory/thumbnail.webp"
   }

@@ -12,6 +12,14 @@
       "subdomain": "games"
     }
   },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Three.js",
+    "React Three Fiber"
+  ],
   "assets": {
     "thumbnail": "assets/projects/games/thumbnail.webp"
   }

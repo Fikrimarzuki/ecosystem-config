@@ -1,0 +1,48 @@
+{
+  "id": "inksight",
+  "name": "Inksight",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "tools",
+  "repository": "app-inksight",
+  "repositoryVisibility": "private",
+  "tagline": {
+    "en": "Insight in every word.",
+    "id": "Wawasan dalam setiap kata."
+  },
+  "description": {
+    "en": "A privacy-first, local-first writing assistant for macOS in early development. The current desktop build has local documents stored in SQLite with automatic saving, a rich-text editor with find and word counts, plain-text and Markdown import and export, eight writing profiles and protection that keeps code, commands, paths and links from being changed, in English and Indonesian with light and dark themes. Offline grammar checking and optional on-device AI are planned, not built. No account and no cloud. Not released.",
+    "id": "Asisten menulis untuk macOS yang mengutamakan privasi dan berjalan lokal, masih dalam tahap awal pengembangan. Build desktop saat ini memiliki dokumen lokal yang tersimpan di SQLite dengan penyimpanan otomatis, editor teks kaya dengan pencarian dan jumlah kata, impor dan ekspor teks biasa dan Markdown, delapan profil menulis, serta perlindungan agar kode, perintah, path, dan tautan tidak diubah, dalam bahasa Inggris dan Indonesia dengan tema terang dan gelap. Pemeriksaan tata bahasa offline dan AI opsional di perangkat masih direncanakan, belum dibuat. Tanpa akun dan tanpa cloud. Belum dirilis."
+  },
+  "deployments": {
+    "main": {
+      "name": "inksight",
+      "subdomain": "inksight"
+    }
+  },
+  "technologies": [
+    "Tauri",
+    "Rust",
+    "React",
+    "TypeScript",
+    "Vite",
+    "Next.js",
+    "Tailwind CSS",
+    "Tiptap",
+    "Zustand",
+    "Zod",
+    "SQLite"
+  ],
+  "tags": [
+    "writing",
+    "macos",
+    "desktop-app",
+    "local-first",
+    "privacy",
+    "in-development"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/inksight/thumbnail.webp"
+  }
+}

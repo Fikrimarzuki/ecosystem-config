@@ -13,6 +13,13 @@
       "subdomain": "foodie-map"
     }
   },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Leaflet"
+  ],
   "assets": {
     "thumbnail": "assets/projects/foodieMap/thumbnail.webp"
   }

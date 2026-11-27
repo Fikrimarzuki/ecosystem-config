@@ -1,0 +1,41 @@
+{
+  "id": "hexraft",
+  "name": "Hexraft",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "products",
+  "repository": "web-hexraft",
+  "repositoryVisibility": "private",
+  "tagline": {
+    "en": "Build work your way.",
+    "id": "Bangun pekerjaan dengan cara Anda."
+  },
+  "description": {
+    "en": "An adaptive, local-first project and work manager in development: workspaces started from templates, boards, lists, backlogs, sprints, epics, releases and burndown reports, custom fields and workflow rules, plus planning with goals, milestones, dependencies, recurring work, calendars, timelines, Gantt charts, roadmaps and a portfolio view, in four appearance presets with light and dark modes. Data stays in the browser with JSON backup and restore; there is no account, sync or team collaboration, and it is not deployed yet.",
+    "id": "Pengelola proyek dan pekerjaan yang adaptif dan berbasis lokal, sedang dikembangkan: ruang kerja yang dimulai dari templat, papan, daftar, backlog, sprint, epik, rilis, dan laporan burndown, kolom kustom dan aturan alur kerja, serta perencanaan dengan tujuan, tonggak, dependensi, pekerjaan berulang, kalender, lini masa, bagan Gantt, peta jalan, dan tampilan portofolio, dalam empat preset tampilan dengan mode terang dan gelap. Data tetap di browser dengan cadangan dan pemulihan JSON; belum ada akun, sinkronisasi, atau kolaborasi tim, dan belum di-deploy."
+  },
+  "technologies": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "TanStack Router",
+    "Zustand",
+    "Zod",
+    "Dexie",
+    "IndexedDB",
+    "Tailwind CSS",
+    "PWA"
+  ],
+  "tags": [
+    "project-management",
+    "productivity",
+    "kanban",
+    "local-first",
+    "pwa",
+    "in-development"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/hexraft/thumbnail.webp"
+  }
+}

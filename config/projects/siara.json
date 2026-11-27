@@ -1,0 +1,46 @@
+{
+  "id": "siara",
+  "name": "Siara Studio",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "tools",
+  "repository": "app-siara",
+  "repositoryVisibility": "private",
+  "deployments": {
+    "main": {
+      "name": "siara",
+      "subdomain": "siara"
+    }
+  },
+  "tagline": {
+    "en": "Your stage. Your story.",
+    "id": "Panggungmu. Ceritamu."
+  },
+  "description": {
+    "en": "A local-first streaming and recording studio for the Mac, inspired by OBS and in pre-release development: scenes and sources, display capture with system audio, hardware-encoded recording with pause and resume, a replay buffer, clip trimming and vertical reframing. Live streaming, filters and many other tools are built but experimental: they have been checked only with synthetic sources and a local test server, or not at all. There is no downloadable build yet.",
+    "id": "Studio streaming dan perekaman local-first untuk Mac, terinspirasi OBS dan masih dalam pengembangan pra-rilis: adegan dan sumber, tangkapan layar dengan audio sistem, perekaman dengan enkode perangkat keras yang bisa dijeda dan dilanjutkan, buffer tayang ulang, pemangkasan klip, dan pembingkaian ulang vertikal. Siaran langsung, filter, dan banyak alat lain sudah dibuat tetapi masih eksperimental: baru diperiksa dengan sumber sintetis dan server uji lokal, atau belum sama sekali. Belum ada build yang bisa diunduh."
+  },
+  "technologies": [
+    "Swift",
+    "Rust",
+    "TypeScript",
+    "Tauri",
+    "React",
+    "Vite",
+    "Next.js",
+    "Tailwind CSS",
+    "Zustand",
+    "SQLite"
+  ],
+  "tags": [
+    "streaming",
+    "recording",
+    "macos",
+    "desktop-app",
+    "in-development"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/siara/thumbnail.webp"
+  }
+}

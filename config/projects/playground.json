@@ -12,6 +12,17 @@
       "subdomain": "play"
     }
   },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Supabase",
+    "Three.js",
+    "Leaflet",
+    "Framer Motion",
+    "next-intl"
+  ],
   "assets": {
     "icon": "assets/projects/playground/icon.png",
     "thumbnail": "assets/projects/playground/thumbnail.webp"

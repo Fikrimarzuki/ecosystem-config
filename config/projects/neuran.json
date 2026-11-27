@@ -28,6 +28,14 @@
       "subdomain": "neuran-social"
     }
   },
+  "technologies": [
+    "Next.js",
+    "Astro",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Zustand"
+  ],
   "assets": {
     "thumbnail": "assets/projects/neuran/thumbnail.webp"
   }

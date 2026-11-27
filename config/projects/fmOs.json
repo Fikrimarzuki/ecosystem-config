@@ -1,0 +1,45 @@
+{
+  "id": "fmOs",
+  "name": "FM OS",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "central-station",
+  "repository": "app-fm-os",
+  "repositoryVisibility": "private",
+  "deployments": {
+    "main": {
+      "name": "fm-os",
+      "subdomain": "os"
+    }
+  },
+  "tagline": {
+    "en": "Everything connected. One workspace.",
+    "id": "Semua terhubung. Satu ruang kerja."
+  },
+  "description": {
+    "en": "A local-first workspace environment for the FM Work ecosystem, in early access in the browser: a desktop with windows, workspaces, Spotlight search, notifications, widgets and built-in apps for files with ZIP backups, the ecosystem's public projects and its skills. Data stays in the browser and it works offline once loaded. There is no FM OS server, account or sync, and native desktop and mobile apps are only planned.",
+    "id": "Lingkungan ruang kerja local-first untuk ekosistem FM Work, dalam akses awal di browser: desktop dengan jendela, ruang kerja, pencarian Spotlight, notifikasi, widget, dan aplikasi bawaan untuk berkas dengan cadangan ZIP, proyek publik ekosistem, serta skill-nya. Data tetap di browser dan bisa dipakai offline setelah dimuat. Tidak ada server, akun, atau sinkronisasi FM OS, dan aplikasi desktop serta seluler native baru direncanakan."
+  },
+  "technologies": [
+    "TypeScript",
+    "React",
+    "Vite",
+    "Tailwind CSS",
+    "Zustand",
+    "Dexie",
+    "IndexedDB",
+    "Zod",
+    "PWA"
+  ],
+  "tags": [
+    "workspace",
+    "local-first",
+    "pwa",
+    "ecosystem",
+    "early-access"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/fmOs/thumbnail.webp"
+  }
+}

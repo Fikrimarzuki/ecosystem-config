@@ -6,6 +6,10 @@
   "destination": "tools",
   "repository": "tool-multiple-git-clone",
   "repositoryVisibility": "public",
+  "technologies": [
+    "Bash",
+    "Git"
+  ],
   "assets": {
     "thumbnail": "assets/projects/multiRepoClone/thumbnail.webp"
   }

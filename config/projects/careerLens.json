@@ -6,6 +6,21 @@
   "destination": "tools",
   "repository": "app-career-lens",
   "repositoryVisibility": "private",
+  "deployments": {
+    "main": {
+      "name": "careerlens",
+      "subdomain": "careerlens"
+    }
+  },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Zustand",
+    "Dexie",
+    "IndexedDB"
+  ],
   "assets": {
     "thumbnail": "assets/projects/careerLens/thumbnail.webp"
   }

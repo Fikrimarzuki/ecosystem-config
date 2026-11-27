@@ -1,0 +1,36 @@
+{
+  "id": "beantrix",
+  "name": "Beantrix",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "games",
+  "repository": "game-beantrix",
+  "repositoryVisibility": "private",
+  "tagline": {
+    "en": "Small beans. Big battles.",
+    "id": "Kacang kecil. Pertempuran besar."
+  },
+  "description": {
+    "en": "A Rust and Bevy first-person shooter and tower-defense game in early development, built around a Beans vs. Bugs concept. Today it is a technical graybox rather than a game: a walkable arena of plain shapes with a first-person controller, an orbit preview camera, settings and an English and Indonesian interface, running natively and in browsers with WebGPU or WebGL2 (checked with automated tests only). There are no towers, enemies, waves or goals yet, so nothing is playable as a game. It is not deployed.",
+    "id": "Game first-person shooter dan tower defense berbasis Rust dan Bevy dalam tahap awal pengembangan, dengan konsep Beans vs. Bugs. Saat ini ia masih berupa graybox teknis, bukan game: arena berisi bentuk-bentuk polos yang bisa dijelajahi dengan pengendali first-person, kamera pratinjau orbit, pengaturan, dan antarmuka bahasa Inggris dan Indonesia, berjalan secara native dan di browser dengan WebGPU atau WebGL2 (hanya diperiksa lewat uji otomatis). Belum ada menara, musuh, gelombang, atau tujuan permainan, sehingga belum ada yang bisa dimainkan sebagai game. Belum di-deploy."
+  },
+  "technologies": [
+    "Rust",
+    "Bevy",
+    "WebAssembly",
+    "WebGPU",
+    "WebGL2"
+  ],
+  "tags": [
+    "game",
+    "fps",
+    "tower-defense",
+    "rust",
+    "bevy",
+    "in-development"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/beantrix/thumbnail.webp"
+  }
+}

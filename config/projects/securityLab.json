@@ -12,6 +12,12 @@
       "subdomain": "security"
     }
   },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS"
+  ],
   "assets": {
     "thumbnail": "assets/projects/securityLab/thumbnail.webp"
   }

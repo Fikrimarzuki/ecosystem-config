@@ -317,6 +317,57 @@
         "Consumption model: a COMMITTED SNAPSHOT refreshed only by the explicit manual command `pnpm sync` (or `pnpm sync --from <path>` for a local checkout). `web:dev` and `web:build` only check that the snapshot is present and valid (`sync-ecosystem.mjs --check`); there is no fetch at build or run time, so no automatic synchronization, notification or deployment from this repository is needed (`notify` stays false).",
         "The Request Asset action opens a `mailto:` to `contact.supportEmail`; a missing or invalid snapshot fails the build rather than inventing an address. Deployment-platform failure behaviour is not verified."
       ]
+    },
+    {
+      "repository": "app-oh-baby-grow",
+      "status": "compatible",
+      "notify": false,
+      "notes": [
+        "Syncs dist/ecosystem.json before dev, build and typecheck to resolve Support and Gateway URLs. No runtime registry request.",
+        "Hidden project (A–Z and Portfolio showcase only) with a public deployment."
+      ]
+    },
+    {
+      "repository": "game-wargamaya",
+      "status": "compatible",
+      "notify": false,
+      "notes": [
+        "Wargamaya landing website (apps/web, Vercel project game-wargamaya with Root Directory apps/web). Syncs dist/ecosystem.json from GitHub before dev, build and typecheck; production builds refuse a local override, and a failed sync deletes the generated output and fails the build. No runtime registry request.",
+        "Reads domains.primary, ecosystem.name, profile.name, the wargamaya record (name, status, listing, repository fields, deployments.main) and the public active Support and Gateway main deployments. Links Support with ?project=<deployments.main.name> while wargamaya is public and active; otherwise the plain Support URL."
+      ]
+    },
+    {
+      "repository": "web-hexraft",
+      "status": "compatible",
+      "notify": false,
+      "notes": [
+        "Hexraft (adaptive, local-first project and work management; apps/web in a pnpm monorepo). Syncs main/dist/ecosystem.json from GitHub before dev, build and typecheck with apps/web/scripts/sync-ecosystem.mjs; no runtime registry request.",
+        "Validates version 1, domains.primary, ecosystem.name and the public active support and gateway main deployments, resolving url/subdomain/apex per the integration guide. Writes only the ecosystem name and two resolved URLs to ignored apps/web/src/generated/ecosystem.json. The Support link carries ?project=<hexraft deployments.main.name, else the project id> once projects.hexraft exists, otherwise the plain Support URL.",
+        "`pnpm build` passes --production: any failure exits 1 and removes the generated file. A failed development sync writes { \"available\": false } and the app hides the Support and More projects links. ECOSYSTEM_CONFIG_PATH is a local-development input rejected in production and CI.",
+        "Hexraft is registered as `hexraft` (active, lifecycle in-progress, hidden, destination products). It has no repository field (the planned private GitHub repository web-hexraft had not been created on 2026-12-10: the local checkout was empty and not yet a Git repository) and no deployments (planned subdomain hexraft, not deployed). Judged on 2026-12-10 by reading the sync script and a production build against main; notifications and automatic deployments remain disabled."
+      ]
+    },
+    {
+      "repository": "web-gemira",
+      "status": "compatible",
+      "notify": false,
+      "notes": [
+        "Syncs main/dist/ecosystem.json before dev, typecheck and build (scripts/sync-ecosystem.mjs); production/CI/Vercel builds reject ECOSYSTEM_CONFIG_PATH and require fresh remote configuration.",
+        "Validates version 1, domains.primary, ecosystem.name and the support/gateway listing, status and main deployment; links only public active main deployments. Resolves deployments per the contract (url as written, subdomain under domains.primary, null = apex). Unknown fields and other collections are ignored.",
+        "Writes only { ecosystemName, links, project } to ignored src/generated/ecosystem.json; a failed sync deletes it and fails the command (no stale fallback). Its own site URL comes from the gemira record when registered, otherwise from domains.primary + the proposed subdomain.",
+        "Support preselects ?project=gemira only once the gemira record is public and active. Notification dispatch and deployment-platform failure behaviour are not enabled or verified."
+      ]
+    },
+    {
+      "repository": "app-inksight",
+      "status": "compatible",
+      "notify": false,
+      "notes": [
+        "Inksight (privacy-first, local-first writing assistant; pnpm monorepo with apps/desktop (Tauri) and apps/web (Next.js)). One script, packages/config/scripts/sync-ecosystem.mjs, syncs main/dist/ecosystem.json from GitHub before dev, typecheck and build of both apps; no runtime registry request from either.",
+        "Validates version 1, domains.primary, ecosystem.name and the public active support and gateway main deployments, resolving url/subdomain/apex per the integration guide. Writes only { available, name, registered, urls } to ignored packages/config/src/generated/ecosystem.json. The Support link carries ?project=<inksight deployments.main.name, else the project id> once projects.inksight exists.",
+        "Desktop and website builds pass --production: any failure exits 1 and removes the generated file. A failed development sync writes { \"available\": false } and both apps hide the Support and More projects links. ECOSYSTEM_CONFIG_PATH is a local-development input rejected in production and CI.",
+        "Inksight is registered as `inksight` (active, lifecycle in-progress, hidden, destination tools) without a repository field (the local folder was not a Git repository on 2026-12-12) and without deployments (planned subdomain inksight, not deployed). Judged on 2026-12-12 from the sync script and production builds of both apps against main; it has no tests by owner decision. Notifications and automatic deployments remain disabled."
+      ]
     }
   ]
 }

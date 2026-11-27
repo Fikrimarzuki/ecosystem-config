@@ -1,0 +1,45 @@
+{
+  "id": "frequenora",
+  "name": "Frequenora",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "products",
+  "repository": "app-frequenora",
+  "repositoryVisibility": "private",
+  "tagline": {
+    "en": "Where sound carries data.",
+    "id": "Saat suara membawa data."
+  },
+  "description": {
+    "en": "An experimental, local-first web app that sends small pieces of data between nearby devices as sound, in early development. Its Lab encodes a short text message (up to 140 bytes) into audible tones played through a device's speaker and decodes it from a microphone, using the open-source ggwave engine running in WebAssembly, with a live spectrum and receiver diagnostics, in English and Indonesian. Round trips are verified only by automated tests with simulated audio and a test microphone: transfer between two physical devices has not been confirmed yet. Messages are not encrypted.",
+    "id": "Aplikasi web eksperimental yang mengutamakan perangkat lokal untuk mengirim data kecil antarperangkat di dekatnya melalui suara, dalam tahap awal pengembangan. Lab-nya mengubah pesan teks singkat (hingga 140 byte) menjadi nada yang terdengar lewat speaker perangkat dan mendekodenya dari mikrofon, memakai mesin sumber terbuka ggwave yang berjalan di WebAssembly, lengkap dengan spektrum langsung dan diagnostik penerima, dalam bahasa Inggris dan Indonesia. Pengiriman bolak-balik baru diverifikasi lewat uji otomatis dengan audio simulasi dan mikrofon uji: transfer antara dua perangkat fisik belum dikonfirmasi. Pesan tidak dienkripsi."
+  },
+  "deployments": {
+    "main": {
+      "name": "frequenora",
+      "subdomain": "frequenora"
+    }
+  },
+  "technologies": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS",
+    "ggwave",
+    "WebAssembly",
+    "Web Audio API",
+    "Web Workers"
+  ],
+  "tags": [
+    "acoustic",
+    "data-over-sound",
+    "audio",
+    "local-first",
+    "experimental",
+    "in-development"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/frequenora/thumbnail.webp"
+  }
+}

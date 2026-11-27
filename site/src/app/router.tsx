@@ -27,24 +27,83 @@ export function parseRoute(pathname: string, guideSlugs: ReadonlySet<string>): R
   return { page: "not-found" };
 }
 
+// ── Scroll ───────────────────────────────────────────────────────────────────
+// The browser's automatic restoration runs before the next page has rendered, so it lands in the wrong place (or on the
+// footer of a shorter page). The router records a position per history entry and applies it after the page is on screen.
+type Intent = { kind: "top" } | { kind: "hash"; id: string } | { kind: "restore"; y: number };
+type HistoryState = Record<string, unknown> & { key?: string };
+
 const listeners = new Set<() => void>();
-export function navigate(to: string, { replace = false } = {}) {
+const positions = new Map<string, number>();
+let intent: Intent | null = null;
+let currentKey = "";
+let started = false;
+const STORE = "ec.scroll";
+const newKey = () => Math.random().toString(36).slice(2, 10);
+const historyState = () => (window.history.state ?? {}) as HistoryState;
+const hashId = (hash: string) => decodeURIComponent(hash.slice(1));
+const save = () => { positions.set(currentKey, window.scrollY); };
+const emit = () => { for (const listener of listeners) listener(); };
+
+function start() {
+  if (started || typeof window === "undefined") return;
+  started = true;
+  window.history.scrollRestoration = "manual";
+  try { for (const [key, y] of JSON.parse(sessionStorage.getItem(STORE) ?? "[]") as [string, number][]) positions.set(key, y); } catch { /* storage unavailable */ }
+  const existing = historyState().key;
+  currentKey = existing ?? newKey();
+  if (!existing) window.history.replaceState({ ...historyState(), key: currentKey }, "");
+  const loaded = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
+  if (existing && loaded && loaded.type !== "navigate") intent = { kind: "restore", y: positions.get(currentKey) ?? 0 };
+  else if (window.location.hash) intent = { kind: "hash", id: hashId(window.location.hash) };
+  window.addEventListener("popstate", () => {
+    save();
+    currentKey = historyState().key ?? "";
+    intent = { kind: "restore", y: positions.get(currentKey) ?? 0 };
+    emit();
+  });
+  window.addEventListener("pagehide", () => {
+    save();
+    try { sessionStorage.setItem(STORE, JSON.stringify([...positions].slice(-50))); } catch { /* storage unavailable */ }
+  });
+}
+
+/** Called once the routed page is rendered. A restore stays pending while the page is still too short to reach it. */
+export function applyScroll() {
+  const next = intent;
+  if (!next) return;
+  if (next.kind === "restore" && document.documentElement.scrollHeight - window.innerHeight < next.y - 1) { window.scrollTo(0, next.y); return; }
+  intent = null;
+  if (next.kind === "top") window.scrollTo(0, 0);
+  else if (next.kind === "restore") window.scrollTo(0, next.y);
+  else document.getElementById(next.id)?.scrollIntoView();
+}
+
+/** The loading and error states show from the top, never from wherever the previous page was scrolled to. */
+export function scrollToPendingTop() { if (intent?.kind === "top") window.scrollTo(0, 0); }
+
+export function navigate(to: string, { replace = false, keepScroll = false, state }: { replace?: boolean; keepScroll?: boolean; state?: Record<string, unknown> } = {}) {
+  start();
   const url = new URL(to, window.location.href);
   if (url.href === window.location.href) return;
   const samePage = url.pathname === window.location.pathname && url.search === window.location.search;
-  window.history[replace ? "replaceState" : "pushState"]({}, "", url);
-  for (const listener of listeners) listener();
-  if (url.hash) requestAnimationFrame(() => document.getElementById(decodeURIComponent(url.hash.slice(1)))?.scrollIntoView());
-  else if (!samePage) window.scrollTo({ top: 0 });
+  save();
+  const key = replace ? currentKey : newKey();
+  window.history[replace ? "replaceState" : "pushState"]({ ...(replace ? historyState() : {}), ...state, key }, "", url);
+  currentKey = key;
+  intent = keepScroll ? null : url.hash ? { kind: "hash", id: hashId(url.hash) } : samePage ? null : { kind: "top" };
+  emit();
 }
 
+const read = () => ({ pathname: window.location.pathname, search: window.location.search, hash: window.location.hash });
+
 export function useLocation() {
-  const [location, setLocation] = useState(() => ({ pathname: window.location.pathname, search: window.location.search, hash: window.location.hash }));
+  const [location, setLocation] = useState(read);
   useEffect(() => {
-    const update = () => setLocation({ pathname: window.location.pathname, search: window.location.search, hash: window.location.hash });
+    start();
+    const update = () => setLocation(read());
     listeners.add(update);
-    window.addEventListener("popstate", update);
-    return () => { listeners.delete(update); window.removeEventListener("popstate", update); };
+    return () => { listeners.delete(update); };
   }, []);
   return location;
 }

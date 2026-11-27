@@ -4,6 +4,8 @@
   "status": "active",
   "listing": "public",
   "destination": "central-station",
+  "repository": "ecosystem-skills",
+  "repositoryVisibility": "public",
   "deployments": {
     "main": {
       "name": "skills",
@@ -14,6 +16,12 @@
     "en": "Shared ecosystem infrastructure for reusable AI-agent skills, reviewed capabilities, and project integrations.",
     "id": "Infrastruktur bersama ekosistem untuk keterampilan agen AI yang dapat digunakan ulang, kapabilitas yang ditinjau, dan integrasi proyek."
   },
+  "technologies": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS"
+  ],
   "assets": {
     "thumbnail": "assets/projects/ecosystemSkills/thumbnail.webp"
   }

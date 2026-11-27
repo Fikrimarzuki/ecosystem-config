@@ -1,0 +1,47 @@
+{
+  "id": "fmOrchestrator",
+  "name": "FM Orchestrator",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "tools",
+  "repository": "tool-fm-orchestrator",
+  "repositoryVisibility": "private",
+  "deployments": {
+    "main": {
+      "name": "fm-orchestrator",
+      "subdomain": "orchestrator"
+    }
+  },
+  "tagline": {
+    "en": "One ecosystem. Coordinated.",
+    "id": "Satu ekosistem. Terkoordinasi."
+  },
+  "description": {
+    "en": "A private, self-hosted orchestration service in early development for the FM Work ecosystem. It turns requests that mention projects into reviewable plans and workflows, finds affected applications from project relationships, runs read-only checks on enrolled machines through FM Runner, schedules automations and can draft plans with an optional AI planner. Restricted operations such as commits, pushes and deploys are only rehearsed after a scoped owner approval. Only its landing page is public; the service itself is not deployed.",
+    "id": "Layanan orkestrasi privat yang di-host sendiri, dalam tahap awal pengembangan untuk ekosistem FM Work. Ia mengubah permintaan yang menyebut proyek menjadi rencana dan alur kerja yang bisa ditinjau, menemukan aplikasi terdampak dari relasi antarproyek, menjalankan pemeriksaan hanya-baca di mesin terdaftar melalui FM Runner, menjadwalkan otomatisasi, dan bisa menyusun rencana dengan perencana AI opsional. Operasi terbatas seperti commit, push, dan deploy hanya disimulasikan setelah persetujuan pemilik yang terlingkup. Hanya halaman landasnya yang publik; layanannya sendiri belum di-deploy."
+  },
+  "technologies": [
+    "TypeScript",
+    "Node.js",
+    "Fastify",
+    "PostgreSQL",
+    "PGlite",
+    "Drizzle ORM",
+    "Zod",
+    "React",
+    "React Flow",
+    "Vite",
+    "Tailwind CSS"
+  ],
+  "tags": [
+    "orchestration",
+    "developer-tools",
+    "self-hosted",
+    "in-development",
+    "landing-page"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/fmOrchestrator/thumbnail.webp"
+  }
+}

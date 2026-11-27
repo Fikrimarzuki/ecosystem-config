@@ -1,0 +1,44 @@
+{
+  "id": "yoreline",
+  "name": "Yoreline",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "products",
+  "repository": "web-yoreline",
+  "repositoryVisibility": "private",
+  "deployments": {
+    "main": {
+      "name": "yoreline",
+      "subdomain": "yoreline"
+    }
+  },
+  "tagline": {
+    "en": "Your roots. Your story. Your legacy.",
+    "id": "Akar Anda. Kisah Anda. Warisan Anda."
+  },
+  "description": {
+    "en": "A private, local-first family tree and heritage app in the browser: ten tree views including fan, hourglass and pedigree charts, a relationship explorer with English and Indonesian kinship terms, a timeline, memories, a family archive and map, and a printable family history book. It imports and exports GEDCOM and keeps full backups. Data stays in your browser, with no account; a clearly labelled fictional sample family shows how it works.",
+    "id": "Aplikasi pohon keluarga dan warisan keluarga yang privat dan local-first di browser: sepuluh tampilan pohon termasuk bagan kipas, jam pasir, dan silsilah, penjelajah hubungan dengan istilah kekerabatan bahasa Inggris dan Indonesia, lini masa, kenangan, arsip dan peta keluarga, serta buku sejarah keluarga yang bisa dicetak. Mendukung impor dan ekspor GEDCOM serta cadangan lengkap. Data tetap di browser Anda tanpa akun; keluarga contoh fiktif yang diberi label jelas menunjukkan cara kerjanya."
+  },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "React Flow",
+    "Dexie",
+    "IndexedDB",
+    "Zustand",
+    "Zod"
+  ],
+  "tags": [
+    "family",
+    "genealogy",
+    "local-first",
+    "web-app"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/yoreline/thumbnail.webp"
+  }
+}

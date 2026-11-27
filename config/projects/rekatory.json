@@ -1,0 +1,48 @@
+{
+  "id": "rekatory",
+  "name": "Rekatory",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "tools",
+  "repository": "web-rekatory",
+  "repositoryVisibility": "private",
+  "tagline": {
+    "en": "The factory of imagination.",
+    "id": "Pabrik imajinasi."
+  },
+  "description": {
+    "en": "A local-first studio for fictional mockups and synthetic data, in early development: 52 generators across chat, social, device, dataset, developer-tool and simulation modules make fictional chat, social-post and phone-screen mockups, Faker-seeded datasets, and developer files such as JSON, CSV and SQL seeds. Image mockups always carry a visible \"Fictional mockup\" label, and generated emails, phone numbers and addresses use reserved example values. Projects stay in the browser with no account.",
+    "id": "Studio local-first untuk mockup fiktif dan data sintetis, dalam tahap awal pengembangan: 52 generator di modul obrolan, media sosial, perangkat, dataset, alat pengembang, dan simulasi menghasilkan mockup obrolan, unggahan sosial, dan layar ponsel yang fiktif, dataset berbasis Faker, serta berkas pengembang seperti JSON, CSV, dan seed SQL. Mockup gambar selalu membawa label \"Fictional mockup\" yang terlihat, dan email, nomor telepon, serta alamat yang dihasilkan memakai nilai contoh yang dicadangkan. Proyek tetap di browser tanpa akun."
+  },
+  "deployments": {
+    "main": {
+      "name": "rekatory",
+      "subdomain": "rekatory"
+    }
+  },
+  "technologies": [
+    "SvelteKit",
+    "Svelte",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS",
+    "Dexie",
+    "IndexedDB",
+    "Zod",
+    "Faker",
+    "PWA"
+  ],
+  "tags": [
+    "mockups",
+    "synthetic-data",
+    "generators",
+    "developer-tools",
+    "local-first",
+    "pwa",
+    "in-development"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/rekatory/thumbnail.webp"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "xcess",
+  "name": "Xcess",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "tools",
+  "repository": "app-xcess",
+  "repositoryVisibility": "private",
+  "tagline": {
+    "en": "Less excess. More space.",
+    "id": "Less excess. More space."
+  },
+  "description": {
+    "en": "A local-first macOS utility in early development for understanding and reclaiming storage. The current desktop app is its foundation: an overview and settings in English and Indonesian, with light and dark themes. It cannot scan or clean anything yet. A read-only scanning engine is in development; cleanup, which is designed to move items to the Trash only after your review, is not built. Not released.",
+    "id": "Utilitas macOS local-first dalam tahap awal pengembangan untuk memahami dan mengosongkan ruang penyimpanan. Aplikasi desktop saat ini adalah fondasinya: ringkasan dan pengaturan dalam bahasa Inggris dan Indonesia, dengan tema terang dan gelap. Aplikasi ini belum bisa memindai atau membersihkan apa pun. Mesin pemindai yang hanya membaca sedang dikembangkan; pembersihan, yang dirancang hanya memindahkan item ke Tempat Sampah setelah Anda tinjau, belum dibuat. Belum dirilis."
+  },
+  "technologies": [
+    "Rust",
+    "Tauri",
+    "React",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS"
+  ],
+  "tags": [
+    "macos",
+    "storage",
+    "desktop-app",
+    "local-first",
+    "in-development"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/xcess/thumbnail.webp"
+  }
+}
