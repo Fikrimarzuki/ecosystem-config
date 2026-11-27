@@ -1,0 +1,35 @@
+{
+  "id": "vibecade",
+  "name": "Vibecade",
+  "status": "active",
+  "listing": "hidden",
+  "destination": "games",
+  "repository": "web-vibecade",
+  "repositoryVisibility": "private",
+  "deployments": {
+    "main": {
+      "name": "vibecade",
+      "subdomain": "vibecade"
+    }
+  },
+  "description": {
+    "en": "A collection of 40 playable browser games behind a keyboard-first launcher, with favorites and saves kept in your browser. Play is designed mainly around the keyboard.",
+    "id": "Koleksi 40 gim browser yang bisa dimainkan dengan peluncur yang mengutamakan keyboard, dengan favorit dan simpanan permainan tersimpan di browser. Permainannya dirancang terutama untuk keyboard."
+  },
+  "technologies": [
+    "JavaScript",
+    "React",
+    "Vite",
+    "Three.js",
+    "HTML Canvas",
+    "Web Audio"
+  ],
+  "tags": [
+    "browser-games",
+    "arcade",
+    "game-collection"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/vibecade/thumbnail.webp"
+  }
+}

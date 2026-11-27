@@ -1,0 +1,43 @@
+{
+  "id": "wargamaya",
+  "name": "Wargamaya",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "public",
+  "destination": "games",
+  "repository": "game-wargamaya",
+  "repositoryVisibility": "private",
+  "deployments": {
+    "main": {
+      "name": "wargamaya",
+      "subdomain": "wargamaya"
+    }
+  },
+  "tagline": {
+    "en": "One world. Many lives.",
+    "id": "Satu dunia, banyak kehidupan."
+  },
+  "description": {
+    "en": "An early Godot prototype of shared-world business simulators in a fictional Indonesian-inspired town, with a playable motorcycle workshop and food stall. Tested on desktop; early mobile exports are not yet validated on physical phones, multiplayer has no networking, and nothing is released.",
+    "id": "Prototipe awal Godot untuk kumpulan simulator usaha dalam satu dunia di kota fiktif bernuansa Indonesia, dengan bengkel motor dan warung yang sudah bisa dimainkan. Diuji di desktop; ekspor mobile awal belum divalidasi di ponsel fisik, multiplayer belum memakai jaringan, dan belum dirilis."
+  },
+  "technologies": [
+    "Godot",
+    "GDScript",
+    "Blender",
+    "glTF",
+    "React",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS"
+  ],
+  "tags": [
+    "game",
+    "simulation",
+    "prototype",
+    "indonesian"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/wargamaya/thumbnail.webp"
+  }
+}

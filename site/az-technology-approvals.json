@@ -1,0 +1,720 @@
+[
+  {
+    "kind": "project",
+    "id": "ageOfMages",
+    "surface": "az",
+    "technologies": [
+      "RPG Maker MV",
+      "JavaScript"
+    ],
+    "fingerprint": "sha256:0d9fd653093e0d1772b1167a94b1ac8a0fe0cda1a67d63c2950c6c6770b5356d"
+  },
+  {
+    "kind": "project",
+    "id": "aiLab",
+    "surface": "az",
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Dexie",
+      "IndexedDB",
+      "KaTeX"
+    ],
+    "fingerprint": "sha256:3a3d4690aa5e482be28d53d8f850522493d5c81217eff8108d72fd89f804c37a"
+  },
+  {
+    "kind": "project",
+    "id": "beacon",
+    "surface": "az",
+    "technologies": [
+      "TypeScript",
+      "Fastify",
+      "PostgreSQL",
+      "Drizzle ORM",
+      "React",
+      "Astro",
+      "Docker"
+    ],
+    "fingerprint": "sha256:c77d29135680376eeca57bdfafaab91d6d1c307f5d5eeb50181b55ba51720e54"
+  },
+  {
+    "kind": "project",
+    "id": "blog",
+    "surface": "az",
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Shiki"
+    ],
+    "fingerprint": "sha256:c9ec7aa44f19e9e61839a1879d6e4cbf7ff5c621976235888f879b3df5e0ad7a"
+  },
+  {
+    "kind": "project",
+    "id": "buddyChamp",
+    "surface": "az",
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "PostgreSQL",
+      "Drizzle ORM"
+    ],
+    "fingerprint": "sha256:88b1e79cae715b15d73c71d0fdb6763e67b5ac821bf636f0154aa107c0209c11"
+  },
+  {
+    "kind": "project",
+    "id": "codyssey",
+    "surface": "az",
+    "technologies": [
+      "Expo",
+      "React Native",
+      "TypeScript",
+      "SQLite",
+      "Next.js"
+    ],
+    "fingerprint": "sha256:0ff1e6d855994a9f3d279747398b9e163a76ad42a7bc3445fdc35d31a12c95d3"
+  },
+  {
+    "kind": "project",
+    "id": "courses",
+    "surface": "az",
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Shiki"
+    ],
+    "fingerprint": "sha256:5ec24c3886b9a34284b416c4c221a998718303b4490f5f31789cf6f4e195800f"
+  },
+  {
+    "kind": "project",
+    "id": "ecosystemAssets",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS"
+    ],
+    "fingerprint": "sha256:bc47cdbef190c679974b296369b2de462d5d16ddd819c942a3e7b7ffe3f7303b"
+  },
+  {
+    "kind": "project",
+    "id": "ecosystemIdeas",
+    "surface": "az",
+    "technologies": [
+      "TypeScript",
+      "Next.js",
+      "React",
+      "Three.js",
+      "Dexie",
+      "IndexedDB"
+    ],
+    "fingerprint": "sha256:f45c9801cbc6fbe0dbca84b271033af8325895d0de3cd1e0601df6bc36b38fe9"
+  },
+  {
+    "kind": "project",
+    "id": "fmAuth",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Dexie",
+      "IndexedDB"
+    ],
+    "fingerprint": "sha256:40a730029ad0f7cc854155bb32b918002ed431bb1d08421355c97bb340876c05"
+  },
+  {
+    "kind": "project",
+    "id": "fmCode",
+    "surface": "az",
+    "technologies": [
+      "Electron",
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "SQLite",
+      "Monaco Editor"
+    ],
+    "fingerprint": "sha256:a7c6727cde2361c361b306bb947129140ec4240144b4e09607129306784b2b50"
+  },
+  {
+    "kind": "project",
+    "id": "fmLogs",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Dexie",
+      "IndexedDB"
+    ],
+    "fingerprint": "sha256:307d77052c33e716531d7f98b83d99a2f88da7c05044035b8bad931815459402"
+  },
+  {
+    "kind": "project",
+    "id": "fmMail",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Zustand",
+      "Dexie",
+      "IndexedDB"
+    ],
+    "fingerprint": "sha256:8d6a3dded3a8518f180767ca9e30a7f6754d586b647ea4855acd4dc584bf680c"
+  },
+  {
+    "kind": "project",
+    "id": "fmStudios",
+    "surface": "az",
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Fastify",
+      "Drizzle ORM",
+      "SQLite",
+      "NextAuth.js",
+      "Three.js",
+      "React Three Fiber"
+    ],
+    "fingerprint": "sha256:3688c2f513d6d6c76fc0c5fa31a5ef7ccd16c74556629c925c23147750b0c329"
+  },
+  {
+    "kind": "project",
+    "id": "forgebox",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Three.js",
+      "React Three Fiber",
+      "Tailwind CSS",
+      "IndexedDB"
+    ],
+    "fingerprint": "sha256:c48b674d78da71be4d5a8108eb429860ab20536bbe32547db14771b5affb4ce5"
+  },
+  {
+    "kind": "project",
+    "id": "frontendLab",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS"
+    ],
+    "fingerprint": "sha256:5c5d8bfe2f14e4a6e53dcf0c8b239751f71dcf83b3e770d09bb403709c982fea"
+  },
+  {
+    "kind": "project",
+    "id": "havernia",
+    "surface": "az",
+    "technologies": [
+      "TypeScript",
+      "React",
+      "Vite",
+      "Chrome Extension (Manifest V3)",
+      "IndexedDB"
+    ],
+    "fingerprint": "sha256:e68c2d3c7806265f019e7936d016215321c38713fb1eee917e75d43a7c4621db"
+  },
+  {
+    "kind": "project",
+    "id": "hearthside",
+    "surface": "az",
+    "technologies": [
+      "Nuxt.js",
+      "Vue.js",
+      "TypeScript",
+      "Node.js",
+      "Fastify",
+      "Socket.IO",
+      "Drizzle ORM",
+      "PostgreSQL",
+      "Phaser"
+    ],
+    "fingerprint": "sha256:ed6f0baf951752777d4751901b02cc4801dde3106a1f58013c52d44a8a814f99"
+  },
+  {
+    "kind": "project",
+    "id": "ilyst",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Dexie",
+      "IndexedDB",
+      "PWA"
+    ],
+    "fingerprint": "sha256:c0e2b2212ba849ddd0f3a50e693b056d67bdb05884f42592354b5750ebe68479"
+  },
+  {
+    "kind": "project",
+    "id": "interaya",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Zustand",
+      "Dexie",
+      "IndexedDB",
+      "PWA"
+    ],
+    "fingerprint": "sha256:e1dc792cbfb997ce302f1a177dbee3df969df60a7ee75898fc752195da25fba6"
+  },
+  {
+    "kind": "project",
+    "id": "jejakara",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "MapLibre GL JS",
+      "Protomaps",
+      "PMTiles",
+      "OPFS",
+      "PWA"
+    ],
+    "fingerprint": "sha256:e282e072709ecd20758ad74abdaf2096858355e54a2bbd2e12ee1353bc7b6604"
+  },
+  {
+    "kind": "project",
+    "id": "journigo",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "React Router",
+      "Dexie",
+      "IndexedDB"
+    ],
+    "fingerprint": "sha256:bf35eda5bcdfe0d96dcb0a4a652f726f0a807bdfb54decff104b3368fd6645ea"
+  },
+  {
+    "kind": "project",
+    "id": "kenali",
+    "surface": "az",
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Zod"
+    ],
+    "fingerprint": "sha256:e067aa73a38c0d9e6cec1a36953feaae9e74dd3d480d0b417feb247b784eebdb"
+  },
+  {
+    "kind": "project",
+    "id": "keranjoo",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Zustand",
+      "Dexie",
+      "IndexedDB"
+    ],
+    "fingerprint": "sha256:9514308bd2fa214c0db21ecca6ec144163c6d201bd4c4b16b5270e5435d63eed"
+  },
+  {
+    "kind": "project",
+    "id": "links",
+    "surface": "az",
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Notion API"
+    ],
+    "fingerprint": "sha256:49e60201499620e0ae6f6b9d03a319362bc30961c8ed4a0ec47a8cf7612cee4f"
+  },
+  {
+    "kind": "project",
+    "id": "linstem",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Zustand",
+      "Dexie",
+      "IndexedDB"
+    ],
+    "fingerprint": "sha256:b836fc7505b2df7cb540bbfd6bf4da41ea2c19a0cc2dfac1794eebce58164765"
+  },
+  {
+    "kind": "project",
+    "id": "littleRoars",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Phaser"
+    ],
+    "fingerprint": "sha256:1d68b64355a82b1c4e2c57cf184847180f2630f678eb6bee13ad0924ddbadeda"
+  },
+  {
+    "kind": "project",
+    "id": "momee",
+    "surface": "az",
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Phaser",
+      "Turborepo"
+    ],
+    "fingerprint": "sha256:3ca5a51bf5638e64a01d672b031594e21b06ac3afba3ec762d3c0b71d92104b7"
+  },
+  {
+    "kind": "project",
+    "id": "ohBabyGrow",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "IndexedDB"
+    ],
+    "fingerprint": "sha256:125c514f34bf4ed36658c021edd0100e93c4887f750d0a3bce769a5ca726c55d"
+  },
+  {
+    "kind": "project",
+    "id": "orynth",
+    "surface": "az",
+    "technologies": [
+      "Godot",
+      "GDScript"
+    ],
+    "fingerprint": "sha256:f852d0f14b44486494328a573fa4746be5b4190f52f181b0832c00dee0a2ece9"
+  },
+  {
+    "kind": "project",
+    "id": "platformLab",
+    "surface": "az",
+    "technologies": [
+      "TypeScript",
+      "Next.js",
+      "React",
+      "MDX",
+      "Dexie",
+      "IndexedDB"
+    ],
+    "fingerprint": "sha256:f0004350232f31b56ae34a82dad189610f1f714fd6c6377a4fc82d119aef19bc"
+  },
+  {
+    "kind": "project",
+    "id": "quibiq",
+    "surface": "az",
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "fingerprint": "sha256:395ea2bbd56ff96b18b60efe77a6e4e23b264b6af973fdbf42882b17369fbe2d"
+  },
+  {
+    "kind": "project",
+    "id": "quillio",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "React Router",
+      "Hono"
+    ],
+    "fingerprint": "sha256:432e50410f2f978fc62b0d70df41343b3c39130115e977f7f17b1370e38aa62d"
+  },
+  {
+    "kind": "project",
+    "id": "qwikpad",
+    "surface": "az",
+    "technologies": [
+      "TypeScript",
+      "React",
+      "Vite",
+      "Socket.IO",
+      "Phaser",
+      "Babylon.js"
+    ],
+    "fingerprint": "sha256:271e504e15be5573fab30c781e438b04cfd221e87b102ebfc6d23668f7019886"
+  },
+  {
+    "kind": "project",
+    "id": "reelfrym",
+    "surface": "az",
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Dexie",
+      "IndexedDB"
+    ],
+    "fingerprint": "sha256:0036f3b6a99a08b76f31b5df97460f58f66f313c12b04475e611389f85922ceb"
+  },
+  {
+    "kind": "project",
+    "id": "relyxee",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Three.js",
+      "React Three Fiber",
+      "IndexedDB"
+    ],
+    "fingerprint": "sha256:25f9d9575aab0bf2012c29267e53ed1dd9811e0fce9122dc5d695e83c3482611"
+  },
+  {
+    "kind": "project",
+    "id": "securityLab",
+    "surface": "az",
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "fingerprint": "sha256:51a12c9d2b845f65b90f14d0c76c48edd8a707ed6f5483f17916dd21b7503717"
+  },
+  {
+    "kind": "project",
+    "id": "templates",
+    "surface": "az",
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "next-intl"
+    ],
+    "fingerprint": "sha256:f64de888c2d638eaf6d0fc042fdd323a6af6baca2f9c7941f415098b9fbff179"
+  },
+  {
+    "kind": "project",
+    "id": "urchinRelay",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Tauri"
+    ],
+    "fingerprint": "sha256:fa83c9fd2729a2ff99362f0249afe3369ac87ce007115d3bddf025088721cd14"
+  },
+  {
+    "kind": "project",
+    "id": "urusaha",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Zustand",
+      "Dexie",
+      "IndexedDB"
+    ],
+    "fingerprint": "sha256:f65aa43f63659e3a8e3621349641f4308887693dd1543733d4a6e3b84a84367f"
+  },
+  {
+    "kind": "project",
+    "id": "vaults",
+    "surface": "az",
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "fingerprint": "sha256:45259d11e4a2b9db50f902cda0024c223a77d55e0a53ccb202f70ea2fe77eeb7"
+  },
+  {
+    "kind": "project",
+    "id": "vibecade",
+    "surface": "az",
+    "technologies": [
+      "JavaScript",
+      "React",
+      "Vite",
+      "Three.js",
+      "HTML Canvas",
+      "Web Audio"
+    ],
+    "fingerprint": "sha256:db7303edd3161866895c69840fe0101a7cf55f2de7594d20f65a93598a2cdcaf"
+  },
+  {
+    "kind": "project",
+    "id": "vynote",
+    "surface": "az",
+    "technologies": [
+      "Tauri",
+      "Rust",
+      "React",
+      "TypeScript",
+      "whisper.cpp",
+      "Swift"
+    ],
+    "fingerprint": "sha256:c997779c044f38ff1b4e75b542c3cc6c30e3334b036d301a7d043f2d79036695"
+  },
+  {
+    "kind": "project",
+    "id": "watch",
+    "surface": "az",
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "fingerprint": "sha256:39a7d5b5274eadd77d86eab9b4c555a0fd43ec4046afb72428b89af28592ddf5"
+  },
+  {
+    "kind": "project",
+    "id": "weddingVendorScraper",
+    "surface": "az",
+    "technologies": [
+      "Python",
+      "Playwright",
+      "Beautiful Soup"
+    ],
+    "fingerprint": "sha256:775014d883f3a01e8b3a6b285e27f6ee5a84fc1aa45c13ad72379fbff92ea13f"
+  },
+  {
+    "kind": "project",
+    "id": "xpenz",
+    "surface": "az",
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Three.js",
+      "IndexedDB"
+    ],
+    "fingerprint": "sha256:174a78c41ec740e89389210f6b9d995325664945e84c996a7d3e1f3b174cf788"
+  },
+  {
+    "kind": "project",
+    "id": "xyz",
+    "surface": "az",
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "CodeMirror"
+    ],
+    "fingerprint": "sha256:a2838037560a1c5d5b555d0c00e4f001e33c69a8ad71c34747ce101247f6d344"
+  },
+  {
+    "kind": "project",
+    "id": "yourSpace",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Zustand",
+      "Dexie",
+      "IndexedDB",
+      "React Router",
+      "Socket.IO",
+      "Three.js"
+    ],
+    "fingerprint": "sha256:9265fba2199cccb606d6296c8244b547c1172539718b37ba6398367e2acca5b0"
+  },
+  {
+    "kind": "project",
+    "id": "yunivisi",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Dexie",
+      "IndexedDB"
+    ],
+    "fingerprint": "sha256:c12e730043b865f934f9fe46d3f599be5ed00b2722f7c57020e4670f7bacbcac"
+  },
+  {
+    "kind": "project",
+    "id": "zentralynk",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "React Router",
+      "Dexie",
+      "IndexedDB"
+    ],
+    "fingerprint": "sha256:6072ce01904baf321bd7be5889f5350ca96544ce12462d1b45bd9038abac2447"
+  },
+  {
+    "kind": "project",
+    "id": "zevorama",
+    "surface": "az",
+    "technologies": [
+      "Tauri",
+      "Rust",
+      "React",
+      "TypeScript",
+      "Three.js",
+      "Next.js"
+    ],
+    "fingerprint": "sha256:8ac2b8749b122748b4aeaed3288b6aa7aeed147e0a9998d3f4766bc4e09ffcbd"
+  },
+  {
+    "kind": "project",
+    "id": "zketchly",
+    "surface": "az",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "IndexedDB",
+      "React Flow",
+      "Tiptap"
+    ],
+    "fingerprint": "sha256:e89244ef3a3079ddb36d9b1c568c3c79e77a51f5c498bf5e99d935dc67329c3d"
+  }
+]

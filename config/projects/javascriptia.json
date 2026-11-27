@@ -12,6 +12,13 @@
       "subdomain": "javascriptia"
     }
   },
+  "technologies": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "Phaser",
+    "Zustand"
+  ],
   "assets": {
     "thumbnail": "assets/projects/javascriptia/thumbnail.webp"
   }

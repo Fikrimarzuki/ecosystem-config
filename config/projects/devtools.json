@@ -12,6 +12,13 @@
       "subdomain": "devtools"
     }
   },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "next-intl"
+  ],
   "assets": {
     "icon": "assets/projects/devtools/icon.png",
     "thumbnail": "assets/projects/devtools/thumbnail.webp"

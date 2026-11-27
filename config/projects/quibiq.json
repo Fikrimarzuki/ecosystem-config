@@ -4,6 +4,8 @@
   "status": "paused",
   "listing": "hidden",
   "destination": "learning",
+  "repository": "web-quibiq",
+  "repositoryVisibility": "private",
   "deployments": {
     "main": {
       "name": "quibiq",
@@ -14,6 +16,12 @@
     "en": "A quiz platform in development, with a local quiz editor and solo play, plus simulated sign-in and host-led live sessions.",
     "id": "Platform kuis yang sedang dikembangkan, dengan editor kuis dan permainan solo lokal, serta simulasi masuk akun dan sesi langsung yang dipandu pembawa acara."
   },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS"
+  ],
   "assets": {
     "thumbnail": "assets/projects/quibiq/thumbnail.webp"
   }

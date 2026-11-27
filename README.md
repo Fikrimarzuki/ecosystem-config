@@ -51,6 +51,7 @@ Website (Vite + React, in [site/](site/)): `pnpm site:dev` while editing, then `
 | Shared files | [assets/](assets/) |
 | Career publication grants | [config/career-publication.json](config/career-publication.json) |
 | Concepts title publication grants | [config/concepts-publication.json](config/concepts-publication.json) |
+| Website-only A–Z technology approvals | [site/az-technology-approvals.json](site/az-technology-approvals.json) |
 
 Collection sources (projects, career, origins, concepts) are JSON files, one per record, whose `id` matches the file name. Assets are PNG, JPEG, WebP, SVG, AVIF or GIF images and a PDF resume, referenced by repository-root-relative paths.
 
@@ -109,6 +110,6 @@ Everything committed here, including Git history and hidden records, should be c
 
 * `listing: hidden` controls portfolio visibility; hidden records still appear in full in both generated JSON files.
 * Private repository names are included in the JSON. Consumers link repositories only when `repositoryVisibility` is `public`.
-* Career and Concepts browser publication requires separate content-bound grants; listing or source presence never grants permission. Career grants remain empty. Exactly three Concepts title grants are active for Forgebox, Hearthside and Momee. Publication grants constrain consumer output; they do not hide canonical records or retract earlier copies.
+* Career and Concepts browser publication requires separate content-bound grants; listing or source presence never grants permission. Career grants remain empty. No Concepts title grant is currently active: Forgebox, the last one, became a hidden project in EC-W9. Publication grants constrain consumer output; they do not hide canonical records or retract earlier copies.
 * There are no automatic notifications or dependent deployments, and consumers fetch `main` rather than a pinned revision.
 * **Rename compatibility.** GitHub redirects the former repository and raw-file URLs, but use the new ones: a redirect can disappear if the old name is reused. Two identifiers deliberately keep the former name so that nothing breaks: the schema `$id` URIs (`https://config-ecosystem.invalid/...`, opaque names that consumers vendor) and the project's deployment `name` (`config-ecosystem`, a public slug). The project's `id` is still `configEcosystem`.

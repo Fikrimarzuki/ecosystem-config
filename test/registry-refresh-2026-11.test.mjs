@@ -24,10 +24,10 @@ const refreshed = {
   codyssey: { name: "Codyssey", sub: "codyssey", dest: "learning", repo: "app-codyssey" },
   platformLab: { name: "Platform Lab", sub: "platform", dest: "learning", repo: "lab-platform" },
   kenali: { name: "Kenali Academy", sub: "kenali", dest: "learning", repo: "web-kenali" },
-  // No GitHub repository exists for these three (checked 2026-11-21), so none is registered.
-  keranjoo: { name: "Keranjoo", sub: "keranjoo", dest: "platforms" },
-  urusaha: { name: "Urusaha", sub: "urusaha", dest: "platforms" },
-  yunivisi: { name: "Yunivisi", sub: "yunivisi", dest: "platforms" },
+  // No GitHub repository existed for these three on 2026-11-21; the private repositories were verified and recorded in EC-W10.2.
+  keranjoo: { name: "Keranjoo", sub: "keranjoo", dest: "platforms", repo: "web-keranjoo" },
+  urusaha: { name: "Urusaha", sub: "urusaha", dest: "platforms", repo: "web-urusaha" },
+  yunivisi: { name: "Yunivisi", sub: "yunivisi", dest: "platforms", repo: "web-yunivisi" },
 };
 
 test("sixteen refreshed projects: identity, category, private repository and owner-confirmed subdomain", () => {
@@ -45,7 +45,7 @@ test("sixteen refreshed projects: identity, category, private repository and own
   }
   assert.equal(p.keranjoo.deployments.main.subdomain, "keranjoo"); // never the misspelling "keranjo"
   assert.equal(Object.values(p).some(project => project.deployments?.main?.subdomain === "keranjo"), false);
-  assert.equal(Object.keys(p).length, 68);
+  assert.equal(Object.keys(p).length, 86); // EC-UX1.6: +1 (aiLab). +7 in EC-W10; before that 78: 70 with Linstem and Oh Baby Grow, +8 in EC-W9
 });
 test("honest lifecycle: Codyssey keeps its owner-stated Paused status; Hearthside stays Paused", () => {
   assert.equal(p.codyssey.status, "paused");
@@ -83,12 +83,12 @@ test("every refreshed project has exactly one membership, one hidden eligibility
     assert.equal(decisions[0].fingerprint, showcaseEligibilityFingerprint(config, decisions[0]), id);
     assert.equal(grants[0].fingerprint, showcaseFingerprint(config, grants[0]), id);
   }
-  assert.equal(new Set(config.showcases.map(item => `${item.kind}:${item.id}`)).size, 74);
+  assert.equal(new Set(config.showcases.map(item => `${item.kind}:${item.id}`)).size, 90); // EC-UX1.6: +1 (aiLab). EC-W10: +7. EC-W9: 73 + 10 - the retired Forgebox concept
   assert.equal(validateConfig(config).ok, true);
 });
 test("no refreshed project joined a planet and none exposes a private repository or extra public field", () => {
   const publicIds = Object.entries(p).filter(([, project]) => project.listing === "public").map(([id]) => id);
-  assert.equal(publicIds.length, 32);
+  assert.equal(publicIds.length, 33); // WEB-02 (2026-12-03): wargamaya became public; Gateway keeps it catalog-only (no planet). 
   for (const id of Object.keys(refreshed)) assert.equal(publicIds.includes(id), false, id);
   for (const id of Object.keys(refreshed)) assert.equal(p[id].links, undefined, id); // no extra links beyond the registered deployment
 });

@@ -16,6 +16,13 @@
     "en": "Little Roars. Big Adventures. Your Voice!",
     "id": "Auman Kecil. Petualangan Besar. Suaramu!"
   },
+  "technologies": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS",
+    "Phaser"
+  ],
   "assets": {
     "thumbnail": "assets/projects/littleRoars/thumbnail.webp"
   }

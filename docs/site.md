@@ -12,14 +12,27 @@ The Markdown guides stay in `docs/` and remain the source: edit a guide once and
 * **Privacy by projection** (`site/scripts/projection.mjs`, tested by `test/site-projection.test.mjs`):
   * A project is described only when it is `listing: public` or has an owner-approved A–Z project grant. Any other record contributes to counts only.
   * Repository names are never emitted. A repository link appears only for `repositoryVisibility: public`.
-  * Technologies are shown for publicly listed projects only.
+  * The repository line says one of four things: View source (public), Private repository (a recorded private repository), Repository planned (listed as planned in `site/scripts/projection.mjs`), or Repository not listed (no repository recorded). A missing record is never called private.
+  * A project record shows technologies only when it is publicly listed. The A–Z Showcase also shows the names approved for it in `site/az-technology-approvals.json` ([technology approvals](showcase-publication-approvals.md#az-technology-approvals-website-only)).
   * Website links follow the registered deployments, except the ones the owner has withheld (`withheldDeploymentIds`, kept in step with Gateway's `withheldPortfolioDeploymentIds`).
 * **A–Z Showcase** (`/a-z/`) lists only entries with both a membership and a publication grant. Concepts and Career-derived case studies show exactly their granted fields; Career-derived entries share one generic type and an opaque handle, so no employer, record kind or canonical id is published.
+  * A text grant never publishes an image. A case study shows one only when the owner approved that exact file: `approvedCaseArtwork` in `site/scripts/projection.mjs` binds each approval to the file's SHA-256, and the image is served under the entry's opaque handle. After replacing an approved image, review it and update its digest.
 * **Real data only.** The Blueprint draws destinations, registry consumers, `related` links and the two relationships the documentation states:
   * Ecosystem Assets holds Gateway's 3D sources.
   * Ecosystem Assets holds the icon masters.
 
   The Health page is a build-time snapshot: the build time, the source revision, the validation result and record counts. It is not monitoring.
+
+## A–Z Showcase
+
+* Each card opens its own detail view: a drawer on wide screens, full screen on phones. The address is `a-z/?entry=<project id>`, or `?entry=<opaque handle>` for a concept or case study, so it can be shared; Back, Forward and Escape behave as expected.
+* Cards and details are built only from the public projection, so they show exactly what each grant allows. Technologies appear for publicly listed projects, for other projects with a technology approval, and for case studies whose grant selects them; the page says how many entries publish them.
+* Search and filters run in the browser (title, technology, type, category and summary in the current language) and live in the address. There is no search service. Spellings of one technology share a filter value (React and React.js, Node and Node.js, JavaScript and Vanilla JavaScript, .NET and dotnet) while related ones stay apart (React and React Native, Next.js and Nuxt.js), and one- and two-letter terms such as "go" match whole words only. The quick filters are the most common stacks in the data, never a name with no result in the current view.
+
+## Navigation and loading
+
+* Everyday pages are part of the main script. Only the Blueprint and the guide texts are downloaded on demand, with a visible loading state, and an error with a reload button if the file cannot be fetched (for example after a redeploy renamed it).
+* Scroll positions are restored per history entry after the page has rendered.
 
 ## Local development
 

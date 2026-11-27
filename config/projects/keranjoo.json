@@ -4,6 +4,8 @@
   "status": "active",
   "listing": "hidden",
   "destination": "platforms",
+  "repository": "web-keranjoo",
+  "repositoryVisibility": "private",
   "deployments": {
     "main": {
       "name": "keranjoo",

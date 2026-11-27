@@ -4,6 +4,8 @@
   "status": "active",
   "listing": "hidden",
   "destination": "platforms",
+  "repository": "web-yunivisi",
+  "repositoryVisibility": "private",
   "deployments": {
     "main": {
       "name": "yunivisi",

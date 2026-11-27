@@ -12,6 +12,15 @@
       "subdomain": "page-layr"
     }
   },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Zustand",
+    "Dexie",
+    "IndexedDB",
+    "Tiptap"
+  ],
   "assets": {
     "thumbnail": "assets/projects/pageLayr/thumbnail.webp"
   }

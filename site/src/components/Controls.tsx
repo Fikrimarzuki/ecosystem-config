@@ -3,12 +3,12 @@ import type { ReactNode } from "react";
 // One control system for the whole site: same height, radius, focus ring and chevron everywhere.
 // Native <select> is kept for its accessible, platform-appropriate menu (especially on phones).
 
-export function SelectField<T extends string>({ label, value, onChange, children }: { label: string; value: T; onChange: (value: T) => void; children: ReactNode }) {
+export function SelectField<T extends string>({ label, value, onChange, children, disabled }: { label: string; value: T; onChange: (value: T) => void; children: ReactNode; disabled?: boolean }) {
   return (
     <label className="field">
       <span className="field-label">{label}</span>
       <span className="select-wrap">
-        <select className="control" value={value} onChange={event => onChange(event.target.value as T)}>{children}</select>
+        <select className="control" value={value} disabled={disabled} onChange={event => onChange(event.target.value as T)}>{children}</select>
         <svg className="select-chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" /></svg>
       </span>
     </label>

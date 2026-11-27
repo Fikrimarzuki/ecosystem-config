@@ -22,6 +22,10 @@ export function ProjectArtwork({ project, eager = false }: { project: Project; e
   );
 }
 
+/** The link label the registry decided for this project. */
+export const linkLabel = (project: Project | undefined, copy: { visit: string; openApp: string; viewDemo: string }) =>
+  project?.websiteAction === "app" ? copy.openApp : project?.websiteAction === "demo" ? copy.viewDemo : copy.visit;
+
 export function useProjectText(project: Project) {
   const { text } = useI18n();
   return { summary: text(project.description) || text(project.tagline), tagline: text(project.tagline) };
@@ -37,7 +41,9 @@ export function ProjectFacts({ project }: { project: Project }) {
         ? project.website.map(site => <div key={site.key}><a href={site.url} rel="noopener">{site.url.replace(/^https:\/\//, "")}</a></div>)
         : project.websiteWithheld ? t.registry.withheld : t.registry.noWebsite}</dd>
       <dt>{t.registry.repository}</dt>
-      <dd>{project.repositoryUrl ? <a href={project.repositoryUrl} rel="noopener">{t.registry.source}</a> : t.registry.privateSource}</dd>
+      <dd>{project.repositoryUrl ? <a href={project.repositoryUrl} rel="noopener">{t.registry.source}</a>
+        : project.repositoryState === "private" ? t.registry.privateSource
+        : project.repositoryState === "planned" ? t.registry.plannedSource : t.registry.unlistedSource}</dd>
       <dt>{t.registry.consumer}</dt>
       <dd>{project.consumer?.artifact ? t.registry.readsRegistry(project.consumer.artifact) : t.registry.notConsumer}</dd>
       {project.technologies && <><dt>{t.registry.technologies}</dt><dd>{project.technologies.join(", ")}</dd></>}
@@ -99,7 +105,7 @@ function DialogBody({ project, tab, onTab, onClose, closeLabel }: { project: Pro
         {summary && <p>{summary}</p>}
         <ProjectFacts project={project} />
         <p className="small muted">{project.visibility === "public" ? t.registry.publicListing : t.registry.showcase}</p>
-        {project.website[0] && <div className="actions"><a className="button primary" href={project.website[0].url} rel="noopener">{t.registry.visit}</a></div>}
+        {project.website[0] && <div className="actions"><a className="button primary" href={project.website[0].url} rel="noopener">{linkLabel(project, t.registry)}</a></div>}
         </div>
         : <div id="project-panel-json" role="tabpanel" aria-labelledby="project-tab-json" className="dialog-panel"><JsonViewer project={project} /></div>}
     </div>

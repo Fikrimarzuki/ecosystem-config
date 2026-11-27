@@ -15,6 +15,18 @@
   "description": {
     "en": "A local-first virtual software studio in development: a manager supervises a team of AI employees through a private dashboard."
   },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Node.js",
+    "Fastify",
+    "Drizzle ORM",
+    "SQLite",
+    "NextAuth.js",
+    "Three.js",
+    "React Three Fiber"
+  ],
   "assets": {
     "thumbnail": "assets/projects/fmStudios/thumbnail.webp"
   }

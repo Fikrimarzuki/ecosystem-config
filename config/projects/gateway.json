@@ -15,6 +15,15 @@
       ]
     }
   },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Three.js",
+    "React Three Fiber",
+    "Framer Motion"
+  ],
   "assets": {
     "thumbnail": "assets/projects/gateway/thumbnail.webp"
   }

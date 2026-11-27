@@ -15,6 +15,14 @@
   "description": {
     "en": "Centralized project metadata, schemas, validation, and generated configuration for my developer ecosystem."
   },
+  "technologies": [
+    "Node.js",
+    "JavaScript",
+    "React",
+    "TypeScript",
+    "Vite",
+    "React Flow"
+  ],
   "assets": {
     "icon": "assets/projects/configEcosystem/icon.png",
     "thumbnail": "assets/projects/configEcosystem/thumbnail.webp"

@@ -4,6 +4,8 @@
   "status": "active",
   "listing": "hidden",
   "destination": "learning",
+  "repository": "web-yourspace",
+  "repositoryVisibility": "private",
   "deployments": {
     "main": {
       "name": "yourspace",
@@ -14,6 +16,18 @@
     "en": "A local-first study app in development, with learning plans, focus sessions and progress tracking, alongside customizable room prototypes.",
     "id": "Aplikasi belajar berbasis lokal yang sedang dikembangkan, dengan rencana belajar, sesi fokus dan pelacakan kemajuan, serta prototipe ruangan yang dapat disesuaikan."
   },
+  "technologies": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS",
+    "Zustand",
+    "Dexie",
+    "IndexedDB",
+    "React Router",
+    "Socket.IO",
+    "Three.js"
+  ],
   "assets": {
     "thumbnail": "assets/projects/yourSpace/thumbnail.webp"
   }

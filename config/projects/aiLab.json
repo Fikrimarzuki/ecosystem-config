@@ -1,0 +1,42 @@
+{
+  "id": "aiLab",
+  "name": "AI Lab",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "labs",
+  "repository": "lab-ai",
+  "repositoryVisibility": "private",
+  "deployments": {
+    "main": {
+      "name": "ai",
+      "subdomain": "ai"
+    }
+  },
+  "tagline": {
+    "en": "Learn, experiment, and build intelligence.",
+    "id": "Belajar, bereksperimen, dan bangun kecerdasan."
+  },
+  "description": {
+    "en": "A bilingual AI academy in active development, with 11 schools, 79 lessons in English and Indonesian, and five introductory interactive experiments. No account is needed, and learning progress stays in your browser. The experiments are simplified demonstrations that run no AI model.",
+    "id": "Akademi AI dwibahasa yang sedang aktif dikembangkan, dengan 11 sekolah, 79 pelajaran dalam bahasa Inggris dan Indonesia, serta lima eksperimen interaktif pengantar. Tidak perlu akun, dan progres belajar tersimpan di browsermu. Eksperimennya berupa demonstrasi sederhana yang tidak menjalankan model AI."
+  },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Dexie",
+    "IndexedDB",
+    "KaTeX"
+  ],
+  "tags": [
+    "ai",
+    "education",
+    "local-first",
+    "web-app"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/aiLab/thumbnail.webp"
+  }
+}

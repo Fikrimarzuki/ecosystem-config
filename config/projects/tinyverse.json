@@ -12,6 +12,12 @@
       "subdomain": "tinyverse"
     }
   },
+  "technologies": [
+    "TypeScript",
+    "Vite",
+    "Three.js",
+    "CodeMirror"
+  ],
   "assets": {
     "thumbnail": "assets/projects/tinyverse/thumbnail.webp"
   }

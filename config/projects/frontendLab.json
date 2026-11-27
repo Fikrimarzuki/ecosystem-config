@@ -12,6 +12,12 @@
       "subdomain": "frontend"
     }
   },
+  "technologies": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS"
+  ],
   "assets": {
     "thumbnail": "assets/projects/frontendLab/thumbnail.webp"
   }

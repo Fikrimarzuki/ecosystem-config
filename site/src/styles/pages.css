@@ -344,29 +344,139 @@
 }
 
 /* A–Z Showcase: a technical index / archive */
-.az-tools { position: sticky; top: 68px; z-index: 10; display: grid; gap: 14px; padding: 14px 16px; margin-bottom: 28px; border: 1px solid var(--rule-strong); border-radius: var(--radius-l); background: color-mix(in srgb, var(--paper-raised) 94%, transparent); backdrop-filter: blur(8px); }
-.az-filters { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 12px; }
+.az-intro { display: grid; gap: 10px; margin-bottom: 24px; max-width: 60rem; }
+.az-intro-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; min-height: 32px; font-size: 0.95rem; }
+.az-approval summary { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; color: var(--teal-ink); font-weight: 600; min-height: 32px; list-style: none; }
+.az-approval summary::-webkit-details-marker { display: none; }
+.az-approval[open] { flex-basis: 100%; }
+.az-approval p { max-width: var(--measure); padding: 10px 14px; border-left: 2px solid var(--teal); margin-top: 6px; }
+.icon { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+
+.az-tools { display: grid; gap: 12px; padding: 14px 16px; margin-bottom: 8px; border: 1px solid var(--rule-strong); border-radius: var(--radius-l); background: var(--paper-raised); }
+.az-search-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; align-items: end; }
+.az-filter-toggle { display: none; }
+.az-filter-count { min-width: 20px; height: 20px; padding: 0 5px; display: inline-grid; place-items: center; border-radius: 999px; background: var(--teal); color: var(--on-teal); font-size: 0.75rem; }
+.az-panel { display: grid; gap: 12px; }
+.az-selects { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.az-quick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.az-coverage { font-size: 0.84rem; color: var(--graphite); }
 .az-rail { display: flex; flex-wrap: wrap; gap: 4px; }
 .az-letter { min-width: 34px; height: 34px; padding: 0 8px; border: 1px solid var(--rule-strong); border-radius: 4px; background: var(--paper-raised); color: var(--ink); font-weight: 680; font-variation-settings: "wdth" 112; cursor: pointer; }
 .az-letter.all { padding: 0 12px; }
 .az-letter:hover:not(:disabled) { border-color: var(--teal); }
 .az-letter[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .az-letter:disabled { opacity: 0.3; cursor: default; }
-.az-count { font-size: 0.9rem; color: var(--graphite); }
-.az-drawer { margin-top: 40px; scroll-margin-top: 220px; }
+.az-result-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.az-count { font-size: 0.9rem; font-weight: 620; color: var(--graphite); }
+.az-results { scroll-margin-top: 80px; }
+
+.az-drawer { margin-top: 32px; scroll-margin-top: 88px; }
 .az-drawer-head { display: flex; align-items: baseline; gap: 14px; padding-bottom: 10px; margin-bottom: 18px; border-bottom: 2px solid var(--ink); }
 .az-drawer-letter { font-size: clamp(2.4rem, 5vw, 3.4rem); font-variation-settings: "wdth" 125; line-height: 0.9; font-weight: 760; }
 .az-drawer-count { color: var(--graphite); font-size: 0.92rem; }
 .az-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 18px; }
-.az-card { height: 100%; display: grid; grid-template-rows: auto 1fr; border: 1px solid var(--rule-strong); border-radius: var(--radius-m); background: var(--paper-raised); overflow: hidden; }
+
+/* One card: the whole surface opens the entry (the title link's hit area), the website button sits above it. */
+.az-card { position: relative; height: 100%; display: flex; flex-direction: column; border: 1px solid var(--rule-strong); border-radius: var(--radius-m); background: var(--paper-raised); overflow: hidden; }
 .az-card .art { border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; }
 .az-card[data-kind="concept"] .art-fallback, .az-card[data-kind="case"] .art-fallback { background-color: var(--paper-sunk); }
-.az-card-body { display: grid; gap: 9px; padding: 14px 16px 16px; align-content: start; }
+.az-card-media { position: relative; }
+.az-card-body { flex: 1; display: flex; flex-direction: column; gap: 8px; padding: 12px 14px 14px; }
 .az-card-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
 .az-number { font-size: 0.78rem; font-weight: 700; color: var(--teal-ink); font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }
-.az-card-title { font-size: 1.12rem; }
+.az-card-title { font-size: 1.12rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.az-card-link { color: inherit; text-decoration: none; }
+.az-card-link::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.az-card-link:focus-visible { outline: none; }
+.az-card-summary { color: var(--graphite); font-size: 0.93rem; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; min-height: calc(3 * 1.5em); }
+.az-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 5px; }
+.az-chips li { font-size: 0.76rem; font-weight: 600; padding: 1px 8px; border: 1px solid var(--rule-strong); border-radius: 3px; color: var(--graphite); }
+.az-chips li.more { border-style: dashed; }
+mark { background: color-mix(in srgb, var(--teal) 24%, transparent); color: inherit; border-radius: 2px; }
+.az-card-actions { margin-top: auto; padding-top: 6px; display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 42px; }
+.az-action { position: relative; z-index: 2; }
+.az-nolink { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; font-size: 0.88rem; color: var(--faint); }
+.az-cue { display: inline-flex; align-items: center; gap: 4px; margin-left: auto; font-size: 0.86rem; font-weight: 620; color: var(--teal-ink); white-space: nowrap; }
+
+/* Blueprint inspection feedback: corner brackets, teal edge, a faint grid over the drawing and a small label. */
+.az-card { transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease; }
+.az-brackets { position: absolute; inset: 5px; z-index: 1; pointer-events: none; opacity: 0; transition: opacity 0.2s ease, inset 0.2s ease;
+  --b: linear-gradient(var(--teal), var(--teal));
+  background: var(--b) top left / 14px 1.5px, var(--b) top left / 1.5px 14px, var(--b) top right / 14px 1.5px, var(--b) top right / 1.5px 14px,
+    var(--b) bottom left / 14px 1.5px, var(--b) bottom left / 1.5px 14px, var(--b) bottom right / 14px 1.5px, var(--b) bottom right / 1.5px 14px;
+  background-repeat: no-repeat; }
+.az-card-media::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity 0.2s ease;
+  background-image: linear-gradient(color-mix(in srgb, var(--teal) 22%, transparent) 1px, transparent 1px), linear-gradient(90deg, color-mix(in srgb, var(--teal) 22%, transparent) 1px, transparent 1px);
+  background-size: 24px 24px; }
+.az-inspect { position: absolute; right: 10px; bottom: 10px; z-index: 1; display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px; border: 1px solid var(--teal); border-radius: 3px; background: var(--paper-raised); color: var(--teal-ink); font-size: 0.78rem; font-weight: 650; opacity: 0; transition: opacity 0.2s ease; pointer-events: none; }
+.az-card:hover, .az-card:has(.az-card-link:focus-visible) { border-color: var(--teal); box-shadow: 0 0 0 3px color-mix(in srgb, var(--teal) 14%, transparent), var(--shadow); transform: translateY(-2px); }
+.az-card:has(.az-card-link:focus-visible) { outline: 2px solid var(--focus); outline-offset: 2px; }
+.az-card:hover .az-brackets, .az-card:has(.az-card-link:focus-visible) .az-brackets { opacity: 1; inset: 3px; }
+.az-card:hover .az-card-media::after, .az-card:has(.az-card-link:focus-visible) .az-card-media::after { opacity: 0.7; }
+.az-card:hover .az-inspect, .az-card:has(.az-card-link:focus-visible) .az-inspect { opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .az-card, .az-brackets, .az-card-media::after, .az-inspect { transition: none; }
+  .az-card:hover, .az-card:has(.az-card-link:focus-visible) { transform: none; }
+}
+
+/* Detail: a drawer on wide screens, the full screen on phones. A native modal dialog supplies focus trapping and Escape. */
+.az-detail { position: fixed; inset: 0 0 0 auto; margin: 0 0 0 auto; width: min(560px, 100%); max-width: 100%; height: 100%; max-height: 100%; padding: 0; border: 0; border-left: 1.5px solid var(--teal); color: var(--ink);
+  background-color: var(--paper-raised);
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: 24px 24px;
+  box-shadow: -24px 0 60px -30px rgb(0 0 0 / 0.5); }
+.az-detail::backdrop { background: rgb(10 22 40 / 0.5); }
+.az-detail-inner { display: flex; flex-direction: column; height: 100%; }
+.az-detail-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 20px; border-bottom: 1px solid var(--rule-strong); background: var(--paper-raised); }
+.az-detail-body { flex: 1; overflow: auto; overscroll-behavior: contain; display: flex; flex-direction: column; gap: 16px; padding: 20px; }
+.az-detail-body > * { flex-shrink: 0; }
+.az-detail-body h2 { overflow-wrap: anywhere; }
+.az-detail-tagline { font-weight: 620; }
+.az-detail-heading { font-size: 0.9rem; color: var(--graphite); margin-bottom: 8px; }
+.az-detail-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 14px 20px calc(14px + env(safe-area-inset-bottom)); border-top: 1px solid var(--rule-strong); background: var(--paper-raised); }
+.az-registry { margin-left: auto; }
+html:has(.az-detail[open]) { overflow: hidden; }
+@media (max-width: 640px) { .az-detail { width: 100%; border-left: 0; } .az-registry { margin-left: 0; } }
+@media (prefers-reduced-motion: no-preference) {
+  .az-detail[open] { animation: az-slide 0.2s ease-out; }
+  @keyframes az-slide { from { opacity: 0; transform: translateX(28px); } }
+}
 .status[data-status="planned"] { background: var(--archived-wash); color: var(--archived); }
-@media (max-width: 640px) { .az-tools { position: static; } .az-filters { grid-template-columns: 1fr; } }
+
+/* Wide screens: search and filters share one row, so the toolbar can stay in view without taking over the screen. */
+@media (min-width: 1040px) {
+  .az-tools { grid-template-columns: repeat(14, minmax(0, 1fr)); gap: 10px 12px; }
+  .az-panel { display: contents; }
+  .az-search-row { grid-column: 1 / span 4; grid-row: 1; }
+  .az-selects { grid-column: 5 / -1; grid-row: 1; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .az-rail { grid-column: 1 / -1; grid-row: 2; }
+  .az-quick { grid-column: 1 / -1; grid-row: 3; }
+  /* The count and reset take a row only once something is filtered. */
+  .az-result-bar { grid-column: 1 / -1; grid-row: 4; justify-content: flex-end; }
+  .az-result-bar:not(:has(button)) { margin-top: -10px; }
+}
+@media (min-width: 1200px) and (min-height: 780px) {
+  .az-tools { position: sticky; top: 68px; z-index: 10; background: color-mix(in srgb, var(--paper-raised) 94%, transparent); backdrop-filter: blur(8px); }
+  .az-drawer { scroll-margin-top: 316px; }
+  .az-results { scroll-margin-top: 314px; }
+}
+@media (max-width: 720px) {
+  .az-search-row { grid-template-columns: minmax(0, 1fr) auto; }
+  .az-filter-toggle { display: inline-flex; }
+  .az-panel[data-open="false"] { display: none; }
+  .az-selects { grid-template-columns: 1fr 1fr; }
+  /* One swipeable strip instead of four rows of letters. */
+  .az-rail { flex-wrap: nowrap; gap: 5px; overflow-x: auto; overscroll-behavior-x: contain; padding: 2px 2px 6px; }
+  .az-letter { flex: none; min-width: 40px; height: 40px; }
+}
+@media (max-width: 340px) { .az-selects { grid-template-columns: 1fr; } }
+
+/* Route loading and failure: always something to read, and tall enough that the footer stays below the fold. */
+.route-state { display: grid; gap: 16px; align-content: start; }
+.route-skeleton { display: grid; gap: 12px; max-width: 40rem; }
+.route-skeleton span { height: 14px; border: 1px dashed var(--rule-strong); border-radius: 3px; }
+.route-skeleton span:first-child { height: 34px; width: 60%; }
+.route-skeleton span:last-child { width: 80%; }
+#main { min-height: calc(100vh - 68px); }
 
 @media (max-width: 900px) {
   .bp-controls .field:last-child, .toolbar .field:last-child { grid-column: 1 / -1; }

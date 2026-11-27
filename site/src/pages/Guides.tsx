@@ -2,12 +2,14 @@ import { useEffect, useMemo, useState } from "react";
 import guideIndex from "../generated/guide-index.json";
 import { repositoryUrl } from "../app/data";
 import { useI18n } from "../app/i18n";
-import { guideHref, useLocation } from "../app/router";
+import { applyScroll, guideHref, useLocation } from "../app/router";
+import { RouteError } from "../components/RouteState";
 
 type Guide = (typeof guideIndex)[number] & { html: string };
 const sectionOrder = ["reference", "building", "approvals", "records"];
 let cache: Promise<Guide[]> | null = null;
-const loadGuides = () => (cache ??= import("../generated/guides.json").then(module => module.default as Guide[]));
+// A failed download must not stay cached, or the guide would show "loading" for the rest of the visit.
+const loadGuides = () => (cache ??= import("../generated/guides.json").then(module => module.default as Guide[], error => { cache = null; throw error; }));
 
 function GuideNav({ current, query }: { current?: string; query: string }) {
   const { t } = useI18n();
@@ -58,13 +60,17 @@ export function GuidePage({ slug }: { slug: string }) {
   const { t, language } = useI18n();
   const location = useLocation();
   const [guides, setGuides] = useState<Guide[] | null>(null);
-  useEffect(() => { let live = true; loadGuides().then(list => { if (live) setGuides(list); }); return () => { live = false; }; }, []);
+  const [failed, setFailed] = useState(false);
+  useEffect(() => { let live = true; loadGuides().then(list => { if (live) setGuides(list); }, () => { if (live) setFailed(true); }); return () => { live = false; }; }, []);
   const guide = useMemo(() => guides?.find(item => item.slug === slug), [guides, slug]);
   const meta = guideIndex.find(item => item.slug === slug)!;
+  // The text arrives after the page, so a pending anchor or Back position is applied again once it is there.
   useEffect(() => {
-    if (!guide || !location.hash) return;
-    document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
+    if (!guide) return;
+    applyScroll();
+    if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
   }, [guide, location.hash]);
+  if (failed) return <RouteError />;
   return (
     <div className="container page">
       <div className="guides-layout">

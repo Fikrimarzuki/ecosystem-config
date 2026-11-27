@@ -12,6 +12,13 @@
       "subdomain": "learn"
     }
   },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "IndexedDB"
+  ],
   "assets": {
     "thumbnail": "assets/projects/learning/thumbnail.webp"
   }

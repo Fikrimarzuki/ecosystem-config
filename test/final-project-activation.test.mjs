@@ -22,12 +22,15 @@ const approved = [
 ];
 // A4.14: Quibiq, XYZ and Your Space left the lifecycle path. Their canonical status and deployment now drive A–Z,
 // through the standard hidden-project grant. Narratives are byte-identical to the A4.13.14 approvals.
+// EC-UX1.5 added each stack after verifying it in the project's code.
 const current = {
-  quibiq: { status: "paused", subdomain: "quibiq" }, xyz: { status: "paused", subdomain: "xyz" }, yourSpace: { status: "active", subdomain: "yourspace" },
+  quibiq: { status: "paused", subdomain: "quibiq", technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"] },
+  xyz: { status: "paused", subdomain: "xyz", technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "CodeMirror"] },
+  yourSpace: { status: "active", subdomain: "yourspace", technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "Zustand", "Dexie", "IndexedDB", "React Router", "Socket.IO", "Three.js"] },
 };
 test("original grants are retained and the A4.13.14 projects are no longer lifecycle grants", () => {
   assert.equal(validateConfig(config).ok, true);
-  assert.equal(config.showcases.length, 74); assert.equal(config.showcasePublication.length, 74); assert.equal(config.showcaseEligibility.length, 37); // 2026-11 registry refresh: +16 projects, Vynote concept replaced by its project (59 + 16 - 1)
+  assert.equal(config.showcases.length, 90); assert.equal(config.showcasePublication.length, 90); assert.equal(config.showcaseEligibility.length, 52); // EC-UX1.6: +1 (aiLab). WEB-02: -1 (wargamaya public). EC-W10: +7. EC-W9: +10 - Forgebox concept. 2026-11 registry refresh: +16 projects, Vynote concept replaced by its project (59 + 16 - 1)
   for (const { id } of approved) {
     assert.equal(config.showcases.filter(item => item.kind === "project" && item.id === id).length, 1);
     assert.equal(config.showcasePublication.filter(item => item.kind === "project" && item.id === id).length, 1);
@@ -36,9 +39,11 @@ test("original grants are retained and the A4.13.14 projects are no longer lifec
 for (const record of approved) {
   test(`registration keeps the approved narrative, drops lifecycle and records its deployment: ${record.name}`, () => {
     const { id, ...facts } = record;
+    // EC-W10.2 recorded each existing private repository (named after the subdomain).
     assert.deepEqual(config.projects[id], { name: facts.name, status: current[id].status, listing: "hidden", destination: "learning",
+      repository: `web-${current[id].subdomain}`, repositoryVisibility: "private",
       deployments: { main: { name: current[id].subdomain, subdomain: current[id].subdomain } }, description: facts.description,
-      assets: { thumbnail: `assets/projects/${id}/thumbnail.webp` } });
+      technologies: current[id].technologies, assets: { thumbnail: `assets/projects/${id}/thumbnail.webp` } });
     const grant = config.showcasePublication.find(item => item.kind === "project" && item.id === id);
     const decision = config.showcaseEligibility.find(item => item.kind === "project" && item.id === id);
     assert.equal(grant.fields, undefined); assert.equal(decision.lifecycle, undefined);

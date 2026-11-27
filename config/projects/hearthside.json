@@ -16,6 +16,17 @@
     "en": "A virtual workspace in development, with customizable rooms and avatars for meeting and working together.",
     "id": "Ruang kerja virtual yang sedang dikembangkan, dengan ruangan dan avatar yang dapat disesuaikan untuk bertemu dan bekerja bersama."
   },
+  "technologies": [
+    "Nuxt.js",
+    "Vue.js",
+    "TypeScript",
+    "Node.js",
+    "Fastify",
+    "Socket.IO",
+    "Drizzle ORM",
+    "PostgreSQL",
+    "Phaser"
+  ],
   "assets": {
     "thumbnail": "assets/projects/hearthside/thumbnail.webp"
   }

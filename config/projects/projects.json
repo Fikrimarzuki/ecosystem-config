@@ -19,5 +19,14 @@
   "description": {
     "en": "A curated collection of smaller applications, utilities, experiments, and showcases.",
     "id": "Koleksi pilihan aplikasi kecil, utilitas, eksperimen, dan showcase."
-  }
+  },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Zustand",
+    "Three.js",
+    "Leaflet"
+  ]
 }

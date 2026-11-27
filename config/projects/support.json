@@ -12,6 +12,10 @@
       "subdomain": "support"
     }
   },
+  "technologies": [
+    "TypeScript",
+    "Vite"
+  ],
   "assets": {
     "icon": "assets/projects/support/icon.png",
     "thumbnail": "assets/projects/support/thumbnail.webp"

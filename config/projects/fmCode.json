@@ -1,0 +1,34 @@
+{
+  "id": "fmCode",
+  "name": "FMCode",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "tools",
+  "tagline": {
+    "en": "One workspace. Any agent. Your way.",
+    "id": "Satu ruang kerja. Agen apa pun. Sesuai cara Anda."
+  },
+  "description": {
+    "en": "A desktop-first AI development environment for macOS, in development, with Agent, Editor, Hybrid and Focus workflows around a real code editor and modules you can switch off. Live AI providers are not connected yet; the agent workspace runs on a scripted test provider.",
+    "id": "Lingkungan pengembangan AI berbasis desktop untuk macOS, sedang dikembangkan, dengan alur kerja Agent, Editor, Hybrid, dan Focus di sekitar editor kode serta modul yang bisa dimatikan. Penyedia AI asli belum terhubung; ruang kerja agen berjalan dengan penyedia uji berskrip."
+  },
+  "technologies": [
+    "Electron",
+    "React",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS",
+    "SQLite",
+    "Monaco Editor"
+  ],
+  "tags": [
+    "desktop-app",
+    "developer-tools",
+    "ai-agents",
+    "in-development"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/fmCode/thumbnail.webp"
+  }
+}

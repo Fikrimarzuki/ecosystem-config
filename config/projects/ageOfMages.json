@@ -1,0 +1,25 @@
+{
+  "id": "ageOfMages",
+  "name": "Age of Mages",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "games",
+  "description": {
+    "en": "A classic 2D fantasy JRPG in development, with exploration, dialogue and turn-based combat. A collaborative indie project made together with a friend in RPG Maker MV; there is no public release yet.",
+    "id": "JRPG fantasi 2D klasik yang sedang dikembangkan, dengan eksplorasi, dialog, dan pertarungan berbasis giliran. Proyek indie kolaboratif yang dibuat bersama seorang teman dengan RPG Maker MV; belum ada rilis publik."
+  },
+  "technologies": [
+    "RPG Maker MV",
+    "JavaScript"
+  ],
+  "tags": [
+    "game",
+    "rpg",
+    "collaboration",
+    "in-development"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/ageOfMages/thumbnail.webp"
+  }
+}

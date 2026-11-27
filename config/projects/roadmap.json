@@ -12,6 +12,13 @@
       "subdomain": "roadmap"
     }
   },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Shiki"
+  ],
   "assets": {
     "thumbnail": "assets/projects/roadmap/thumbnail.webp"
   }

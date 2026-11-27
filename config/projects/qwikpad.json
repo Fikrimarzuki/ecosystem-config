@@ -1,0 +1,32 @@
+{
+  "id": "qwikpad",
+  "name": "Qwikpad",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "platforms",
+  "tagline": {
+    "en": "One screen. Everyone plays.",
+    "id": "Satu layar, semua main."
+  },
+  "description": {
+    "en": "A party arcade in development: one shared screen hosts the game and two to four players join by QR or room code, using their phones as controllers. Bomb Tag, Mini Kart and Trivia Battle run on a local network, and current work is on game flow from pairing to rematch; physical phones and TVs are not yet tested.",
+    "id": "Arkade pesta yang sedang dikembangkan: satu layar bersama menjadi host dan dua sampai empat pemain bergabung lewat QR atau kode ruang, memakai ponsel sebagai pengontrol. Bomb Tag, Mini Kart, dan Trivia Battle berjalan di jaringan lokal, dengan fokus saat ini pada alur permainan dari pemasangan hingga tanding ulang; ponsel dan TV fisik belum diuji."
+  },
+  "technologies": [
+    "TypeScript",
+    "React",
+    "Vite",
+    "Socket.IO",
+    "Phaser",
+    "Babylon.js"
+  ],
+  "tags": [
+    "multiplayer-party-gaming-platform",
+    "local-multiplayer",
+    "letter-q"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/qwikpad/thumbnail.webp"
+  }
+}
