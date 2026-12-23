@@ -3,18 +3,21 @@ import guideIndex from "./generated/guide-index.json";
 import { Footer, Header, OfflineNotice } from "./components/Shell";
 import { DraftingBackground } from "./components/DraftingBackground";
 import { useI18n } from "./app/i18n";
+import { RouteBoundary, RouteLoading, ScrollSync } from "./components/RouteState";
 import { onLinkClick, parseRoute, useLocation, type Route } from "./app/router";
 import Overview from "./pages/Overview";
+import Registry from "./pages/Registry";
+import AZ from "./pages/AZ";
+import Connections from "./pages/Connections";
+import Health from "./pages/Health";
+import About from "./pages/About";
+import NotFound from "./pages/NotFound";
 
+// Everyday pages are part of the app itself, so moving between them needs no download. Only the two heavy sections
+// (the Blueprint drawing library and the guide texts) are fetched on demand, with visible loading and failure states.
 const Blueprint = lazy(() => import("./pages/Blueprint"));
-const Registry = lazy(() => import("./pages/Registry"));
-const AZ = lazy(() => import("./pages/AZ"));
-const Connections = lazy(() => import("./pages/Connections"));
-const Health = lazy(() => import("./pages/Health"));
-const About = lazy(() => import("./pages/About"));
 const GuidesIndex = lazy(() => import("./pages/Guides").then(module => ({ default: module.GuidesIndex })));
 const GuidePage = lazy(() => import("./pages/Guides").then(module => ({ default: module.GuidePage })));
-const NotFound = lazy(() => import("./pages/NotFound"));
 
 const guideSlugs = new Set(guideIndex.map(guide => guide.slug));
 
@@ -57,9 +60,12 @@ export default function App() {
       <OfflineNotice />
       <Header route={route} />
       <main id="main" tabIndex={-1} style={{ outline: "none" }}>
-        <Suspense fallback={<div className="container page" aria-busy="true" />}>
-          <Page route={route} />
-        </Suspense>
+        <RouteBoundary resetKey={location.pathname}>
+          <Suspense fallback={<RouteLoading />}>
+            <Page route={route} />
+            <ScrollSync location={location} />
+          </Suspense>
+        </RouteBoundary>
       </main>
       <Footer />
     </div>

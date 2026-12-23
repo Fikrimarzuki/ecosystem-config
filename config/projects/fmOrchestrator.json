@@ -1,0 +1,47 @@
+{
+  "id": "fmOrchestrator",
+  "name": "FM Orchestrator",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "tools",
+  "repository": "tool-fm-orchestrator",
+  "repositoryVisibility": "private",
+  "deployments": {
+    "main": {
+      "name": "fm-orchestrator",
+      "subdomain": "orchestrator"
+    }
+  },
+  "tagline": {
+    "en": "One ecosystem. Coordinated.",
+    "id": "Satu ekosistem. Terkoordinasi."
+  },
+  "description": {
+    "en": "A private, self-hosted orchestration service in early development for the FM Work ecosystem. It turns requests that mention projects into reviewable plans and visual workflows, finds affected applications from project relationships, runs read-only checks on enrolled machines through FM Runner, schedules automations from templates and can draft plans with an optional AI planner or coordinated AI agents under token and cost budgets. An Integration Hub connects MCP servers, A2A agents, REST APIs and webhooks, all disabled until authorised, and a dashboard shows runs, queues and observability. Restricted operations such as commits, pushes and deploys are only rehearsed after a scoped owner approval. A production container setup has been verified only on a local machine. Only its landing page is public; the service itself is not deployed.",
+    "id": "Layanan orkestrasi privat yang di-host sendiri, dalam tahap awal pengembangan untuk ekosistem FM Work. Ia mengubah permintaan yang menyebut proyek menjadi rencana yang bisa ditinjau dan alur kerja visual, menemukan aplikasi terdampak dari relasi antarproyek, menjalankan pemeriksaan hanya-baca di mesin terdaftar melalui FM Runner, menjadwalkan otomatisasi dari templat, dan bisa menyusun rencana dengan perencana AI opsional atau agen AI terkoordinasi dengan batas token dan biaya. Integration Hub menghubungkan server MCP, agen A2A, API REST, dan webhook, semuanya nonaktif sampai diizinkan, dan dasbor menampilkan eksekusi, antrean, serta observabilitas. Operasi terbatas seperti commit, push, dan deploy hanya disimulasikan setelah persetujuan pemilik yang terlingkup. Susunan kontainer produksi baru diverifikasi di satu mesin lokal. Hanya halaman landasnya yang publik; layanannya sendiri belum di-deploy."
+  },
+  "technologies": [
+    "TypeScript",
+    "Node.js",
+    "Fastify",
+    "PostgreSQL",
+    "PGlite",
+    "Drizzle ORM",
+    "Zod",
+    "React",
+    "React Flow",
+    "Vite",
+    "Tailwind CSS"
+  ],
+  "tags": [
+    "orchestration",
+    "developer-tools",
+    "self-hosted",
+    "in-development",
+    "landing-page"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/fmOrchestrator/thumbnail.webp"
+  }
+}

@@ -12,6 +12,13 @@
       "subdomain": "courses"
     }
   },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Shiki"
+  ],
   "assets": {
     "thumbnail": "assets/projects/courses/thumbnail.webp"
   }

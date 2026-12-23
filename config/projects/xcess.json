@@ -1,0 +1,36 @@
+{
+  "id": "xcess",
+  "name": "Xcess",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "tools",
+  "repository": "app-xcess",
+  "repositoryVisibility": "private",
+  "tagline": {
+    "en": "Less excess. More space.",
+    "id": "Less excess. More space."
+  },
+  "description": {
+    "en": "A local-first macOS utility in early development for understanding and reclaiming storage. The current desktop app has an Overview of the startup disk's capacity, available and used space as macOS reports them, and Smart Scan, which measures one folder you choose, read-only, with exact byte counts, progress, cancel and a report of anything it could not read, in English and Indonesian with light and dark themes. The scanner has been checked against system tools on synthetic test folders on one busy Mac and awaits owner review; protected folders and cloud-only files are untested. It cannot clean anything: cleanup, which is designed to move items to the Trash only after your review, is not built. Not released.",
+    "id": "Utilitas macOS local-first dalam tahap awal pengembangan untuk memahami dan mengosongkan ruang penyimpanan. Aplikasi desktop saat ini memiliki Ringkasan kapasitas, ruang tersedia, dan ruang terpakai pada disk startup seperti dilaporkan macOS, serta Smart Scan yang mengukur satu folder pilihan Anda, hanya membaca, dengan jumlah byte yang tepat, kemajuan, pembatalan, dan laporan hal yang tidak bisa dibaca, dalam bahasa Inggris dan Indonesia, dengan tema terang dan gelap. Pemindai sudah dibandingkan dengan alat sistem pada folder uji sintetis di satu Mac yang sedang sibuk dan menunggu tinjauan pemilik; folder yang dilindungi dan berkas khusus cloud belum diuji. Aplikasi ini belum bisa membersihkan apa pun: pembersihan, yang dirancang hanya memindahkan item ke Tong Sampah setelah Anda tinjau, belum dibuat. Belum dirilis."
+  },
+  "technologies": [
+    "Rust",
+    "Tauri",
+    "React",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS"
+  ],
+  "tags": [
+    "macos",
+    "storage",
+    "desktop-app",
+    "local-first",
+    "in-development"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/xcess/thumbnail.webp"
+  }
+}

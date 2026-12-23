@@ -17,8 +17,8 @@
     "id": "Transkripsi offline untuk Mac."
   },
   "description": {
-    "en": "A macOS desktop app that transcribes recordings on your device with whisper.cpp; live meeting capture is experimental. A local evaluation build exists, but there is no public installer yet.",
-    "id": "Aplikasi desktop macOS yang mentranskripsikan rekaman di perangkat Anda dengan whisper.cpp; perekaman rapat langsung masih eksperimental. Build evaluasi lokal sudah ada, tetapi belum ada installer publik."
+    "en": "A macOS desktop app for Apple silicon that transcribes recordings on your device with whisper.cpp, with transcript editing, highlights, TXT, Markdown and SRT export, workspaces and collections with a searchable library, backups, local AI summaries and speaker detection on imported recordings. Speaker detection has been measured on English meetings only, and live meeting capture is experimental. Version 0.3.1 is an unsigned personal beta built locally; there is no public installer yet.",
+    "id": "Aplikasi desktop macOS untuk Apple silicon yang mentranskripsikan rekaman di perangkat Anda dengan whisper.cpp, dilengkapi penyuntingan transkrip, sorotan, ekspor TXT, Markdown, dan SRT, workspace dan koleksi dengan pustaka yang bisa dicari, cadangan, ringkasan AI lokal, serta deteksi pembicara pada rekaman impor. Deteksi pembicara baru diukur pada rapat berbahasa Inggris, dan perekaman rapat langsung masih eksperimental. Versi 0.3.1 adalah beta pribadi tanpa tanda tangan yang dibuat secara lokal; belum ada installer publik."
   },
   "technologies": [
     "Tauri",
@@ -26,13 +26,19 @@
     "React",
     "TypeScript",
     "whisper.cpp",
-    "Swift"
+    "Swift",
+    "llama.cpp",
+    "sherpa-onnx",
+    "Next.js",
+    "Tailwind CSS"
   ],
   "tags": [
     "desktop-app",
     "transcription",
     "local-first",
-    "landing-page"
+    "landing-page",
+    "ai-summaries",
+    "speaker-detection"
   ],
   "assets": {
     "thumbnail": "assets/projects/vynote/thumbnail.webp"

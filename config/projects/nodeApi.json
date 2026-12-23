@@ -5,5 +5,10 @@
   "listing": "public",
   "destination": "labs",
   "repository": "lab-node-api",
-  "repositoryVisibility": "public"
+  "repositoryVisibility": "public",
+  "technologies": [
+    "Node.js",
+    "JavaScript",
+    "Swagger UI"
+  ]
 }

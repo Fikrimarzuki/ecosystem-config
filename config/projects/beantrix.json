@@ -1,0 +1,36 @@
+{
+  "id": "beantrix",
+  "name": "Beantrix",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "games",
+  "repository": "game-beantrix",
+  "repositoryVisibility": "private",
+  "tagline": {
+    "en": "Small beans. Big battles.",
+    "id": "Kacang kecil. Pertempuran besar."
+  },
+  "description": {
+    "en": "A Rust and Bevy first-person shooter and tower-defense game in early development, built around a Beans vs. Bugs concept. It has one playable garden prototype: plant Seed Turrets on six build pads, survive three waves of 27 Horned Beetles in total, shoot them in first person or watch from a commander view, defend the Heartseed, and win, lose or play again, in English and Indonesian. It runs natively and in browsers with WebGPU or WebGL2, but it has been checked with automated tests and scripted runs only: no person has played it yet. There is one map, one tower and one enemy type, no audio, upgrades or progression, and the art is procedural and provisional.",
+    "id": "Game first-person shooter dan tower defense berbasis Rust dan Bevy dalam tahap awal pengembangan, dengan konsep Beans vs. Bugs. Saat ini ada satu prototipe kebun yang bisa dimainkan: menanam menara benih di enam landasan, bertahan dari tiga gelombang dengan total 27 kumbang bertanduk, menembak dari sudut pandang orang pertama atau mengamati dari tampilan komandan, mempertahankan Heartseed, lalu menang, kalah, atau bermain lagi, dalam bahasa Inggris dan Indonesia. Berjalan secara native dan di browser dengan WebGPU atau WebGL2, tetapi baru diperiksa lewat uji otomatis dan skrip: belum ada orang yang memainkannya. Baru ada satu peta, satu jenis menara, dan satu jenis musuh, tanpa audio, peningkatan, atau progres, dan seninya masih prosedural serta sementara."
+  },
+  "technologies": [
+    "Rust",
+    "Bevy",
+    "WebAssembly",
+    "WebGPU",
+    "WebGL2"
+  ],
+  "tags": [
+    "game",
+    "fps",
+    "tower-defense",
+    "rust",
+    "bevy",
+    "in-development"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/beantrix/thumbnail.webp"
+  }
+}

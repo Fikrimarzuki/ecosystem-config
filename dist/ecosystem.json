@@ -27,6 +27,71 @@
     "supportUrl": "https://support.fikrimarzuki.work/"
   },
   "projects": {
+    "ageOfMages": {
+      "name": "Age of Mages",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "hidden",
+      "destination": "games",
+      "description": {
+        "en": "A classic 2D fantasy JRPG in development, with exploration, dialogue and turn-based combat. A collaborative indie project made together with a friend in RPG Maker MV; there is no public release yet.",
+        "id": "JRPG fantasi 2D klasik yang sedang dikembangkan, dengan eksplorasi, dialog, dan pertarungan berbasis giliran. Proyek indie kolaboratif yang dibuat bersama seorang teman dengan RPG Maker MV; belum ada rilis publik."
+      },
+      "technologies": [
+        "RPG Maker MV",
+        "JavaScript"
+      ],
+      "tags": [
+        "game",
+        "rpg",
+        "collaboration",
+        "in-development"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/ageOfMages/thumbnail.webp"
+      }
+    },
+    "aiLab": {
+      "name": "AI Lab",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "hidden",
+      "destination": "labs",
+      "repository": "lab-ai",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "ai",
+          "subdomain": "ai"
+        }
+      },
+      "tagline": {
+        "en": "Learn, experiment, and build intelligence.",
+        "id": "Belajar, bereksperimen, dan bangun kecerdasan."
+      },
+      "description": {
+        "en": "A bilingual AI academy in active development, with 11 schools, 79 lessons in English and Indonesian, and five introductory interactive experiments. No account is needed, and learning progress stays in your browser. The experiments are simplified demonstrations that run no AI model.",
+        "id": "Akademi AI dwibahasa yang sedang aktif dikembangkan, dengan 11 sekolah, 79 pelajaran dalam bahasa Inggris dan Indonesia, serta lima eksperimen interaktif pengantar. Tidak perlu akun, dan progres belajar tersimpan di browsermu. Eksperimennya berupa demonstrasi sederhana yang tidak menjalankan model AI."
+      },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Dexie",
+        "IndexedDB",
+        "KaTeX"
+      ],
+      "tags": [
+        "ai",
+        "education",
+        "local-first",
+        "web-app"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/aiLab/thumbnail.webp"
+      }
+    },
     "beacon": {
       "name": "Beacon",
       "status": "active",
@@ -64,6 +129,41 @@
       ],
       "assets": {
         "thumbnail": "assets/projects/beacon/thumbnail.webp"
+      }
+    },
+    "beantrix": {
+      "name": "Beantrix",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "hidden",
+      "destination": "games",
+      "repository": "game-beantrix",
+      "repositoryVisibility": "private",
+      "tagline": {
+        "en": "Small beans. Big battles.",
+        "id": "Kacang kecil. Pertempuran besar."
+      },
+      "description": {
+        "en": "A Rust and Bevy first-person shooter and tower-defense game in early development, built around a Beans vs. Bugs concept. It has one playable garden prototype: plant Seed Turrets on six build pads, survive three waves of 27 Horned Beetles in total, shoot them in first person or watch from a commander view, defend the Heartseed, and win, lose or play again, in English and Indonesian. It runs natively and in browsers with WebGPU or WebGL2, but it has been checked with automated tests and scripted runs only: no person has played it yet. There is one map, one tower and one enemy type, no audio, upgrades or progression, and the art is procedural and provisional.",
+        "id": "Game first-person shooter dan tower defense berbasis Rust dan Bevy dalam tahap awal pengembangan, dengan konsep Beans vs. Bugs. Saat ini ada satu prototipe kebun yang bisa dimainkan: menanam menara benih di enam landasan, bertahan dari tiga gelombang dengan total 27 kumbang bertanduk, menembak dari sudut pandang orang pertama atau mengamati dari tampilan komandan, mempertahankan Heartseed, lalu menang, kalah, atau bermain lagi, dalam bahasa Inggris dan Indonesia. Berjalan secara native dan di browser dengan WebGPU atau WebGL2, tetapi baru diperiksa lewat uji otomatis dan skrip: belum ada orang yang memainkannya. Baru ada satu peta, satu jenis menara, dan satu jenis musuh, tanpa audio, peningkatan, atau progres, dan seninya masih prosedural serta sementara."
+      },
+      "technologies": [
+        "Rust",
+        "Bevy",
+        "WebAssembly",
+        "WebGPU",
+        "WebGL2"
+      ],
+      "tags": [
+        "game",
+        "fps",
+        "tower-defense",
+        "rust",
+        "bevy",
+        "in-development"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/beantrix/thumbnail.webp"
       }
     },
     "blog": {
@@ -143,6 +243,21 @@
       "destination": "tools",
       "repository": "app-career-lens",
       "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "careerlens",
+          "subdomain": "careerlens"
+        }
+      },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Zustand",
+        "Dexie",
+        "IndexedDB"
+      ],
       "assets": {
         "thumbnail": "assets/projects/careerLens/thumbnail.webp"
       }
@@ -200,6 +315,14 @@
       "description": {
         "en": "Centralized project metadata, schemas, validation, and generated configuration for my developer ecosystem."
       },
+      "technologies": [
+        "Node.js",
+        "JavaScript",
+        "React",
+        "TypeScript",
+        "Vite",
+        "React Flow"
+      ],
       "assets": {
         "icon": "assets/projects/configEcosystem/icon.png",
         "thumbnail": "assets/projects/configEcosystem/thumbnail.webp"
@@ -218,6 +341,13 @@
           "subdomain": "courses"
         }
       },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Shiki"
+      ],
       "assets": {
         "thumbnail": "assets/projects/courses/thumbnail.webp"
       }
@@ -235,6 +365,12 @@
           "url": "https://fikrimarzuki.github.io/lab-css-tricks/"
         }
       },
+      "technologies": [
+        "HTML",
+        "CSS",
+        "Sass",
+        "JavaScript"
+      ],
       "assets": {
         "thumbnail": "assets/projects/cssTricks/thumbnail.webp"
       }
@@ -252,9 +388,63 @@
           "subdomain": "cv"
         }
       },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "styled-components",
+        "Framer Motion",
+        "next-intl"
+      ],
       "assets": {
         "icon": "assets/projects/cv/icon.png",
         "thumbnail": "assets/projects/cv/thumbnail.webp"
+      }
+    },
+    "dawai": {
+      "name": "Dawai",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "hidden",
+      "destination": "products",
+      "repository": "app-dawai",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "dawai",
+          "subdomain": "dawai"
+        }
+      },
+      "tagline": {
+        "en": "Your way to connect.",
+        "id": "Caramu untuk terhubung."
+      },
+      "description": {
+        "en": "A private, local-first messenger in early web preview: chats, groups with topics, channels, communities, stories, voice messages, polls, stickers and files, stored in your browser as an installable app that works offline. Local profiles stand in for subscribers, members and story viewers, plus an optional simulated Ecosystem workspace. Messages are not delivered to other people yet and end-to-end encryption is planned.",
+        "id": "Messenger privat berbasis lokal dalam pratinjau web awal: obrolan, grup dengan topik, kanal, komunitas, cerita, pesan suara, polling, stiker, dan berkas, tersimpan di browser Anda sebagai aplikasi yang bisa dipasang dan berfungsi offline. Profil lokal berperan sebagai pelanggan, anggota, dan penonton cerita, serta ada ruang kerja Ekosistem simulasi yang opsional. Pesan belum dikirim ke orang lain dan enkripsi end-to-end masih direncanakan."
+      },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Dexie",
+        "IndexedDB",
+        "Zustand",
+        "Zod",
+        "PWA"
+      ],
+      "tags": [
+        "messaging",
+        "local-first",
+        "browser-demo",
+        "landing-page",
+        "pwa",
+        "indonesian"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/dawai/thumbnail.webp"
       }
     },
     "developerRoadmap": {
@@ -284,6 +474,13 @@
           "subdomain": "devtools"
         }
       },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "next-intl"
+      ],
       "assets": {
         "icon": "assets/projects/devtools/icon.png",
         "thumbnail": "assets/projects/devtools/thumbnail.webp"
@@ -359,6 +556,8 @@
       "status": "active",
       "listing": "public",
       "destination": "central-station",
+      "repository": "ecosystem-skills",
+      "repositoryVisibility": "public",
       "deployments": {
         "main": {
           "name": "skills",
@@ -369,8 +568,170 @@
         "en": "Shared ecosystem infrastructure for reusable AI-agent skills, reviewed capabilities, and project integrations.",
         "id": "Infrastruktur bersama ekosistem untuk keterampilan agen AI yang dapat digunakan ulang, kapabilitas yang ditinjau, dan integrasi proyek."
       },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS"
+      ],
       "assets": {
         "thumbnail": "assets/projects/ecosystemSkills/thumbnail.webp"
+      }
+    },
+    "fmAuth": {
+      "name": "FM Auth",
+      "status": "active",
+      "listing": "hidden",
+      "destination": "platforms",
+      "repository": "web-fm-auth",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "fm-auth",
+          "subdomain": "fm-auth"
+        }
+      },
+      "tagline": {
+        "en": "Your identity, locally.",
+        "id": "Identitas Anda, secara lokal."
+      },
+      "description": {
+        "en": "A browser-local identity hub with local accounts, per-app identities, a consent window and a developer SDK for integration demos. Sessions and verification codes are simulated and stay in your browser; it is not a hosted authentication service.",
+        "id": "Pusat identitas lokal di browser dengan akun lokal, identitas per aplikasi, jendela persetujuan, dan SDK pengembang untuk demo integrasi. Sesi dan kode verifikasi disimulasikan dan tetap di browser Anda; ini bukan layanan autentikasi daring."
+      },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Dexie",
+        "IndexedDB"
+      ],
+      "tags": [
+        "identity",
+        "local-first",
+        "sdk",
+        "browser-demo"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/fmAuth/thumbnail.webp"
+      }
+    },
+    "fmCode": {
+      "name": "FMCode",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "hidden",
+      "destination": "tools",
+      "tagline": {
+        "en": "One workspace. Any agent. Your way.",
+        "id": "Satu ruang kerja. Agen apa pun. Sesuai cara Anda."
+      },
+      "description": {
+        "en": "A desktop-first AI development environment for macOS, in development, with Agent, Editor, Hybrid and Focus workflows around a real code editor and modules you can switch off. Live AI providers are not connected yet; the agent workspace runs on a scripted test provider.",
+        "id": "Lingkungan pengembangan AI berbasis desktop untuk macOS, sedang dikembangkan, dengan alur kerja Agent, Editor, Hybrid, dan Focus di sekitar editor kode serta modul yang bisa dimatikan. Penyedia AI asli belum terhubung; ruang kerja agen berjalan dengan penyedia uji berskrip."
+      },
+      "deployments": {
+        "main": {
+          "name": "fmcode",
+          "subdomain": "fmcode"
+        }
+      },
+      "technologies": [
+        "Electron",
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "SQLite",
+        "Monaco Editor"
+      ],
+      "tags": [
+        "desktop-app",
+        "developer-tools",
+        "ai-agents",
+        "in-development"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/fmCode/thumbnail.webp"
+      }
+    },
+    "fmLogs": {
+      "name": "FM Logs",
+      "status": "active",
+      "listing": "hidden",
+      "destination": "tools",
+      "repository": "web-fm-logs",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "fm-logs",
+          "subdomain": "fm-logs"
+        }
+      },
+      "tagline": {
+        "en": "A clearer record of what happened.",
+        "id": "Catatan lebih jelas tentang yang terjadi."
+      },
+      "description": {
+        "en": "A browser-local event logging workspace with a filtered timeline, developer and security views, retention controls and an SDK with a playground for integration demos. Events stay in your browser; it is not a hosted monitoring service.",
+        "id": "Ruang kerja pencatatan peristiwa lokal di browser dengan linimasa berfilter, tampilan pengembang dan keamanan, pengaturan retensi, serta SDK dan playground untuk demo integrasi. Peristiwa tetap di browser Anda; ini bukan layanan pemantauan daring."
+      },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Dexie",
+        "IndexedDB"
+      ],
+      "tags": [
+        "logging",
+        "local-first",
+        "sdk",
+        "developer-tool"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/fmLogs/thumbnail.webp"
+      }
+    },
+    "fmMail": {
+      "name": "FM Mail",
+      "status": "active",
+      "listing": "hidden",
+      "destination": "tools",
+      "repository": "web-fm-mail",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "fm-mail",
+          "subdomain": "fm-mail"
+        }
+      },
+      "tagline": {
+        "en": "Every email your app sends. None of it leaves the browser.",
+        "id": "Setiap email dari aplikasimu. Tak satu pun keluar dari browser."
+      },
+      "description": {
+        "en": "A browser-local email simulator with a mailbox, templates, local identities and an SDK that lets demo apps deliver messages into it. Delivery is simulated: no real email is ever sent.",
+        "id": "Simulator email lokal di browser dengan kotak surat, templat, identitas lokal, dan SDK agar aplikasi demo dapat mengirim pesan ke dalamnya. Pengirimannya disimulasikan: tidak ada email sungguhan yang dikirim."
+      },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Zustand",
+        "Dexie",
+        "IndexedDB"
+      ],
+      "tags": [
+        "email-simulator",
+        "local-first",
+        "sdk",
+        "developer-tool"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/fmMail/thumbnail.webp"
       }
     },
     "fmMonorepo": {
@@ -384,9 +745,134 @@
         "en": "A completed, reusable monorepo architecture for learning, isolated experiments, shared documentation tooling, and application implementations.",
         "id": "Arsitektur monorepo yang telah selesai dan dapat digunakan ulang untuk pembelajaran, eksperimen terisolasi, perkakas dokumentasi bersama, dan implementasi aplikasi."
       },
+      "deployments": {
+        "main": {
+          "name": "monorepo",
+          "subdomain": "monorepo"
+        }
+      },
+      "technologies": [
+        "Next.js",
+        "Astro",
+        "Nuxt.js",
+        "SvelteKit",
+        "TypeScript",
+        "Python",
+        "FastAPI",
+        "C#",
+        ".NET",
+        "Deno",
+        "Bun",
+        "Turborepo"
+      ],
       "assets": {
         "thumbnail": "assets/projects/fmMonorepo/thumbnail.webp"
       }
+    },
+    "fmOrchestrator": {
+      "name": "FM Orchestrator",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "hidden",
+      "destination": "tools",
+      "repository": "tool-fm-orchestrator",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "fm-orchestrator",
+          "subdomain": "orchestrator"
+        }
+      },
+      "tagline": {
+        "en": "One ecosystem. Coordinated.",
+        "id": "Satu ekosistem. Terkoordinasi."
+      },
+      "description": {
+        "en": "A private, self-hosted orchestration service in early development for the FM Work ecosystem. It turns requests that mention projects into reviewable plans and visual workflows, finds affected applications from project relationships, runs read-only checks on enrolled machines through FM Runner, schedules automations from templates and can draft plans with an optional AI planner or coordinated AI agents under token and cost budgets. An Integration Hub connects MCP servers, A2A agents, REST APIs and webhooks, all disabled until authorised, and a dashboard shows runs, queues and observability. Restricted operations such as commits, pushes and deploys are only rehearsed after a scoped owner approval. A production container setup has been verified only on a local machine. Only its landing page is public; the service itself is not deployed.",
+        "id": "Layanan orkestrasi privat yang di-host sendiri, dalam tahap awal pengembangan untuk ekosistem FM Work. Ia mengubah permintaan yang menyebut proyek menjadi rencana yang bisa ditinjau dan alur kerja visual, menemukan aplikasi terdampak dari relasi antarproyek, menjalankan pemeriksaan hanya-baca di mesin terdaftar melalui FM Runner, menjadwalkan otomatisasi dari templat, dan bisa menyusun rencana dengan perencana AI opsional atau agen AI terkoordinasi dengan batas token dan biaya. Integration Hub menghubungkan server MCP, agen A2A, API REST, dan webhook, semuanya nonaktif sampai diizinkan, dan dasbor menampilkan eksekusi, antrean, serta observabilitas. Operasi terbatas seperti commit, push, dan deploy hanya disimulasikan setelah persetujuan pemilik yang terlingkup. Susunan kontainer produksi baru diverifikasi di satu mesin lokal. Hanya halaman landasnya yang publik; layanannya sendiri belum di-deploy."
+      },
+      "technologies": [
+        "TypeScript",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "PGlite",
+        "Drizzle ORM",
+        "Zod",
+        "React",
+        "React Flow",
+        "Vite",
+        "Tailwind CSS"
+      ],
+      "tags": [
+        "orchestration",
+        "developer-tools",
+        "self-hosted",
+        "in-development",
+        "landing-page"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/fmOrchestrator/thumbnail.webp"
+      }
+    },
+    "fmOs": {
+      "name": "FM OS",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "hidden",
+      "destination": "central-station",
+      "repository": "app-fm-os",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "fm-os",
+          "subdomain": "os"
+        }
+      },
+      "tagline": {
+        "en": "Everything connected. One workspace.",
+        "id": "Semua terhubung. Satu ruang kerja."
+      },
+      "description": {
+        "en": "A local-first workspace environment for the FM Work ecosystem, in early access in the browser: a desktop with windows, workspaces, Spotlight search, notifications, widgets and built-in apps for files with ZIP backups, the ecosystem's public projects and its skills. Data stays in the browser and it works offline once loaded. There is no FM OS server, account or sync. An Apple Silicon Mac edition exists in the source as a local build that is not distributed, and mobile apps are only planned.",
+        "id": "Lingkungan ruang kerja local-first untuk ekosistem FM Work, dalam akses awal di browser: desktop dengan jendela, ruang kerja, pencarian Spotlight, notifikasi, widget, dan aplikasi bawaan untuk berkas dengan cadangan ZIP, proyek publik ekosistem, serta skill-nya. Data tetap di browser dan bisa dipakai offline setelah dimuat. Tidak ada server, akun, atau sinkronisasi FM OS. Edisi Mac untuk Apple Silicon baru ada di kode sumber sebagai build lokal yang belum dibagikan, dan aplikasi seluler baru direncanakan."
+      },
+      "technologies": [
+        "TypeScript",
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "Zustand",
+        "Dexie",
+        "IndexedDB",
+        "Zod",
+        "PWA"
+      ],
+      "tags": [
+        "workspace",
+        "local-first",
+        "pwa",
+        "ecosystem",
+        "early-access"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/fmOs/thumbnail.webp"
+      }
+    },
+    "fmRecap": {
+      "name": "FM Recap",
+      "status": "active",
+      "lifecycle": "planned",
+      "listing": "hidden",
+      "destination": "tools",
+      "description": {
+        "en": "A planned, playful animated retrospective of the FM Work ecosystem. It is an idea only: no repository, code or website exists yet, and the tooling has not been chosen.",
+        "id": "Retrospektif animasi yang menyenangkan untuk ekosistem FM Work, masih direncanakan. Baru berupa gagasan: belum ada repositori, kode, atau situs web, dan perangkat yang akan dipakai belum dipilih."
+      },
+      "tags": [
+        "planned",
+        "retrospective"
+      ]
     },
     "fmStudios": {
       "name": "FM Studios",
@@ -404,6 +890,18 @@
       "description": {
         "en": "A local-first virtual software studio in development: a manager supervises a team of AI employees through a private dashboard."
       },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Fastify",
+        "Drizzle ORM",
+        "SQLite",
+        "NextAuth.js",
+        "Three.js",
+        "React Three Fiber"
+      ],
       "assets": {
         "thumbnail": "assets/projects/fmStudios/thumbnail.webp"
       }
@@ -422,8 +920,99 @@
           "subdomain": "foodie-map"
         }
       },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Leaflet"
+      ],
       "assets": {
         "thumbnail": "assets/projects/foodieMap/thumbnail.webp"
+      }
+    },
+    "forgebox": {
+      "name": "Forgebox",
+      "status": "active",
+      "listing": "hidden",
+      "destination": "tools",
+      "repository": "app-forgebox",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "forgebox",
+          "subdomain": "forgebox"
+        }
+      },
+      "tagline": {
+        "en": "Make worlds. Make games.",
+        "id": "Bangun dunia. Ciptakan gim."
+      },
+      "description": {
+        "en": "A browser-based 3D game creation studio: build and paint worlds, add characters, quests and visual When/If/Then logic, play-test them and export a standalone web game. Projects stay on your device.",
+        "id": "Studio pembuatan gim 3D berbasis browser: bangun dan lukis dunia, tambahkan karakter, misi, dan logika visual Ketika/Jika/Maka, uji mainkan, lalu ekspor menjadi gim web mandiri. Proyek tetap di perangkat Anda."
+      },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Three.js",
+        "React Three Fiber",
+        "Tailwind CSS",
+        "IndexedDB"
+      ],
+      "tags": [
+        "game-creation",
+        "3d",
+        "local-first",
+        "pwa"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/forgebox/thumbnail.webp"
+      }
+    },
+    "frequenora": {
+      "name": "Frequenora",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "hidden",
+      "destination": "products",
+      "repository": "app-frequenora",
+      "repositoryVisibility": "private",
+      "tagline": {
+        "en": "Where sound carries data.",
+        "id": "Saat suara membawa data."
+      },
+      "description": {
+        "en": "An experimental, local-first web app that sends small pieces of data between nearby devices as sound, in early development. Its Lab encodes a short text message (up to 140 bytes) into audible tones played through a device's speaker and decodes it from a microphone, using the open-source ggwave engine running in WebAssembly, with a live spectrum and receiver diagnostics, in English and Indonesian. Round trips are verified only by automated tests with simulated audio and a test microphone: transfer between two physical devices has not been confirmed yet. Messages are not encrypted.",
+        "id": "Aplikasi web eksperimental yang mengutamakan perangkat lokal untuk mengirim data kecil antarperangkat di dekatnya melalui suara, dalam tahap awal pengembangan. Lab-nya mengubah pesan teks singkat (hingga 140 byte) menjadi nada yang terdengar lewat speaker perangkat dan mendekodenya dari mikrofon, memakai mesin sumber terbuka ggwave yang berjalan di WebAssembly, lengkap dengan spektrum langsung dan diagnostik penerima, dalam bahasa Inggris dan Indonesia. Pengiriman bolak-balik baru diverifikasi lewat uji otomatis dengan audio simulasi dan mikrofon uji: transfer antara dua perangkat fisik belum dikonfirmasi. Pesan tidak dienkripsi."
+      },
+      "deployments": {
+        "main": {
+          "name": "frequenora",
+          "subdomain": "frequenora"
+        }
+      },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "ggwave",
+        "WebAssembly",
+        "Web Audio API",
+        "Web Workers"
+      ],
+      "tags": [
+        "acoustic",
+        "data-over-sound",
+        "audio",
+        "local-first",
+        "experimental",
+        "in-development"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/frequenora/thumbnail.webp"
       }
     },
     "frontendLab": {
@@ -439,6 +1028,12 @@
           "subdomain": "frontend"
         }
       },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS"
+      ],
       "assets": {
         "thumbnail": "assets/projects/frontendLab/thumbnail.webp"
       }
@@ -456,6 +1051,14 @@
           "subdomain": "games"
         }
       },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Three.js",
+        "React Three Fiber"
+      ],
       "assets": {
         "thumbnail": "assets/projects/games/thumbnail.webp"
       }
@@ -476,8 +1079,62 @@
           ]
         }
       },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Three.js",
+        "React Three Fiber",
+        "Framer Motion"
+      ],
       "assets": {
         "thumbnail": "assets/projects/gateway/thumbnail.webp"
+      }
+    },
+    "gemira": {
+      "name": "Gemira",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "hidden",
+      "destination": "learning",
+      "repository": "web-gemira",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "gemira",
+          "subdomain": "gemira"
+        }
+      },
+      "tagline": {
+        "en": "Find your rhythm.",
+        "id": "Temukan iramamu."
+      },
+      "description": {
+        "en": "A local-first music platform in the browser to learn, play and create: synthesized guitar, piano, bass, ukulele and drums, chord and scale lessons, theory, ear training, a tuner and metronome, a songbook, and a lightweight composer, studio and recorder. MIDI keyboard input and the microphone tuner and recorder have been checked in automated browsers but not yet on real devices. Everything stays on the device, with no account, and it works offline once loaded.",
+        "id": "Platform musik local-first di browser untuk belajar, bermain, dan berkarya: gitar, piano, bas, ukulele, dan drum yang disintesis, pelajaran akor dan tangga nada, teori, latihan pendengaran, penyetem dan metronom, buku lagu, serta komposer, studio, dan perekam ringan. Input keyboard MIDI serta penyetem dan perekam mikrofon sudah diperiksa di browser otomatis tetapi belum di perangkat nyata. Semua tersimpan di perangkat tanpa akun, dan bisa dipakai offline setelah dimuat."
+      },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Zustand",
+        "Dexie",
+        "IndexedDB",
+        "Web Audio API",
+        "Web MIDI API",
+        "PWA"
+      ],
+      "tags": [
+        "music",
+        "learning",
+        "local-first",
+        "pwa",
+        "audio"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/gemira/thumbnail.webp"
       }
     },
     "havernia": {
@@ -534,8 +1191,59 @@
         "en": "A virtual workspace in development, with customizable rooms and avatars for meeting and working together.",
         "id": "Ruang kerja virtual yang sedang dikembangkan, dengan ruangan dan avatar yang dapat disesuaikan untuk bertemu dan bekerja bersama."
       },
+      "technologies": [
+        "Nuxt.js",
+        "Vue.js",
+        "TypeScript",
+        "Node.js",
+        "Fastify",
+        "Socket.IO",
+        "Drizzle ORM",
+        "PostgreSQL",
+        "Phaser"
+      ],
       "assets": {
         "thumbnail": "assets/projects/hearthside/thumbnail.webp"
+      }
+    },
+    "hexraft": {
+      "name": "Hexraft",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "hidden",
+      "destination": "products",
+      "repository": "web-hexraft",
+      "repositoryVisibility": "private",
+      "tagline": {
+        "en": "Build work your way.",
+        "id": "Bangun pekerjaan dengan cara Anda."
+      },
+      "description": {
+        "en": "An adaptive, local-first project and work manager in development: workspaces started from templates, boards, lists, backlogs, sprints, epics, releases and burndown reports, custom fields and workflow rules, planning with goals, milestones, dependencies, recurring work, calendars, timelines, Gantt charts, roadmaps and a portfolio view, plus documents with revisions, local attachments, time tracking, dashboards with advanced reports, automation rules that run while the app is open, and GitHub issue links with CSV import and Markdown export, in four appearance presets with light and dark modes. Data stays in the browser with JSON backup and restore; there is no account, sync or team collaboration, the GitHub features have only been tested against mocked responses, and it is not deployed yet.",
+        "id": "Pengelola proyek dan pekerjaan yang adaptif dan berbasis lokal, sedang dikembangkan: ruang kerja yang dimulai dari templat, papan, daftar, backlog, sprint, epik, rilis, dan laporan burndown, kolom kustom dan aturan alur kerja, perencanaan dengan tujuan, tonggak, dependensi, pekerjaan berulang, kalender, lini masa, bagan Gantt, peta jalan, dan tampilan portofolio, serta dokumen dengan revisi, lampiran lokal, pelacakan waktu, dasbor dengan laporan lanjutan, aturan otomatisasi yang berjalan selama aplikasi terbuka, dan tautan isu GitHub dengan impor CSV dan ekspor Markdown, dalam empat preset tampilan dengan mode terang dan gelap. Data tetap di browser dengan cadangan dan pemulihan JSON; belum ada akun, sinkronisasi, atau kolaborasi tim, fitur GitHub baru diuji dengan respons tiruan, dan belum di-deploy."
+      },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "TanStack Router",
+        "Zustand",
+        "Zod",
+        "Dexie",
+        "IndexedDB",
+        "Tailwind CSS",
+        "PWA"
+      ],
+      "tags": [
+        "project-management",
+        "productivity",
+        "kanban",
+        "local-first",
+        "pwa",
+        "in-development"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/hexraft/thumbnail.webp"
       }
     },
     "ilyst": {
@@ -576,6 +1284,100 @@
         "thumbnail": "assets/projects/ilyst/thumbnail.webp"
       }
     },
+    "inksight": {
+      "name": "Inksight",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "hidden",
+      "destination": "tools",
+      "repository": "app-inksight",
+      "repositoryVisibility": "private",
+      "tagline": {
+        "en": "Insight in every word.",
+        "id": "Wawasan dalam setiap kata."
+      },
+      "description": {
+        "en": "A privacy-first, local-first writing assistant for macOS in early development. The committed code has local documents stored in SQLite with automatic saving, a rich-text editor, plain-text and Markdown import and export, eight writing profiles, a personal dictionary and protection that keeps code, commands, paths and links from being changed. It also contains offline rule-based grammar and spelling checking with inline suggestions (Harper for English, its own engine for Indonesian), an offline English dictionary and thesaurus, a vocabulary notebook, a model manager with an optional on-device AI helper for rewriting and translation, a Chrome and Edge extension and an offline web editor that is not hosted. Most of this has passed only automated checks: on the Mac app only documents, themes, the dictionary and read-aloud have been confirmed by hand, and the system-wide panel and local AI have not been run with a real model. In English and Indonesian with light and dark themes. No account and no cloud. Not released: no signed app, download or store listing.",
+        "id": "Asisten menulis untuk macOS yang mengutamakan privasi dan berjalan lokal, masih dalam tahap awal pengembangan. Kode yang sudah di-commit memiliki dokumen lokal yang tersimpan di SQLite dengan penyimpanan otomatis, editor teks kaya, impor dan ekspor teks biasa dan Markdown, delapan profil menulis, kamus pribadi, serta perlindungan agar kode, perintah, path, dan tautan tidak diubah. Kode itu juga berisi pemeriksaan tata bahasa dan ejaan offline berbasis aturan dengan saran langsung (Harper untuk bahasa Inggris, mesin sendiri untuk bahasa Indonesia), kamus dan tesaurus bahasa Inggris offline, buku kosakata, pengelola model dengan pembantu AI opsional di perangkat untuk menulis ulang dan menerjemahkan, ekstensi Chrome dan Edge, serta editor web offline yang belum di-host. Sebagian besar fitur ini baru lolos pemeriksaan otomatis: di aplikasi Mac baru dokumen, tema, kamus, dan bacaan suara yang dikonfirmasi secara manual, sedangkan panel di seluruh sistem dan AI lokal belum dijalankan dengan model sungguhan. Dalam bahasa Inggris dan Indonesia dengan tema terang dan gelap. Tanpa akun dan tanpa cloud. Belum dirilis: belum ada aplikasi bertanda tangan, unduhan, atau listing toko."
+      },
+      "deployments": {
+        "main": {
+          "name": "inksight",
+          "subdomain": "inksight"
+        }
+      },
+      "technologies": [
+        "Tauri",
+        "Rust",
+        "React",
+        "TypeScript",
+        "Vite",
+        "Next.js",
+        "Tailwind CSS",
+        "Tiptap",
+        "Zustand",
+        "Zod",
+        "SQLite",
+        "Harper",
+        "llama.cpp",
+        "Dexie",
+        "WebAssembly"
+      ],
+      "tags": [
+        "writing",
+        "macos",
+        "desktop-app",
+        "local-first",
+        "privacy",
+        "in-development",
+        "grammar",
+        "on-device-ai"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/inksight/thumbnail.webp"
+      }
+    },
+    "interaya": {
+      "name": "Interaya CRM",
+      "status": "active",
+      "listing": "hidden",
+      "destination": "platforms",
+      "repository": "web-interaya",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "interaya",
+          "subdomain": "interaya"
+        }
+      },
+      "tagline": {
+        "en": "Every interaction, connected.",
+        "id": "Setiap interaksi, saling terhubung."
+      },
+      "description": {
+        "en": "A local-first all-in-one CRM showcase with Customer 360, sales, marketing, support, automation and analytics in one workspace, with data kept in your browser. Email sending, campaign engagement and customer replies are simulated, with no account or sync.",
+        "id": "Showcase CRM local-first serbaguna dengan Customer 360, penjualan, pemasaran, dukungan, otomatisasi, dan analitik dalam satu ruang kerja, dengan data tersimpan di browser. Pengiriman email, interaksi kampanye, dan balasan pelanggan hanya simulasi, tanpa akun atau sinkronisasi."
+      },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Zustand",
+        "Dexie",
+        "IndexedDB",
+        "PWA"
+      ],
+      "tags": [
+        "crm",
+        "local-first",
+        "portfolio",
+        "browser-demo"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/interaya/thumbnail.webp"
+      }
+    },
     "inventory": {
       "name": "Inventory",
       "status": "paused",
@@ -592,6 +1394,17 @@
       "description": {
         "en": "A demo inventory management application that uses mock data."
       },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Ant Design",
+        "Node.js",
+        "Express.js",
+        "Sequelize",
+        "MySQL"
+      ],
       "assets": {
         "thumbnail": "assets/projects/inventory/thumbnail.webp"
       }
@@ -609,8 +1422,100 @@
           "subdomain": "javascriptia"
         }
       },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Phaser",
+        "Zustand"
+      ],
       "assets": {
         "thumbnail": "assets/projects/javascriptia/thumbnail.webp"
+      }
+    },
+    "jejakara": {
+      "name": "Jejakara",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "hidden",
+      "destination": "tools",
+      "repository": "web-jejakara",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "jejakara",
+          "subdomain": "jejakara"
+        }
+      },
+      "tagline": {
+        "en": "Your places. Your journey.",
+        "id": "Tempatmu. Perjalananmu."
+      },
+      "description": {
+        "en": "A local-first maps PWA in development for saved places and collections, with search by name or coordinates, JSON backup and GeoJSON import and export, and offline map packs that are cut in the browser or imported as PMTiles files. Online tiles and region downloads need a self-hosted map archive that is not live yet, so they are not available on the public site; there is no navigation or routing yet.",
+        "id": "PWA peta local-first yang sedang dikembangkan untuk tempat tersimpan dan koleksi, dengan pencarian nama atau koordinat, cadangan JSON serta impor dan ekspor GeoJSON, dan paket peta offline yang dipotong di browser atau diimpor sebagai berkas PMTiles. Peta online dan unduhan wilayah memerlukan arsip peta yang di-host sendiri dan belum aktif, sehingga belum tersedia di situs publik; belum ada navigasi atau rute."
+      },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "MapLibre GL JS",
+        "Protomaps",
+        "PMTiles",
+        "OPFS",
+        "PWA",
+        "Tailwind CSS",
+        "Zustand",
+        "Zod"
+      ],
+      "tags": [
+        "maps",
+        "offline",
+        "pwa",
+        "local-first"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/jejakara/thumbnail.webp"
+      }
+    },
+    "journigo": {
+      "name": "Journigo",
+      "status": "active",
+      "listing": "hidden",
+      "destination": "products",
+      "repository": "web-journigo",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "journigo",
+          "subdomain": "journigo"
+        }
+      },
+      "tagline": {
+        "en": "Your journey starts here.",
+        "id": "Perjalananmu dimulai di sini."
+      },
+      "description": {
+        "en": "A travel marketplace showcase for stays, flights, activities, transport, events and packages, with customer, host, partner and admin views. Listings are sample data and bookings and payments are simulated: nothing is reserved or charged.",
+        "id": "Showcase marketplace perjalanan untuk penginapan, penerbangan, aktivitas, transportasi, acara, dan paket, dengan tampilan pelanggan, tuan rumah, mitra, dan admin. Daftarnya adalah data contoh; pemesanan dan pembayaran disimulasikan: tidak ada yang benar-benar dipesan atau ditagih."
+      },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "React Router",
+        "Dexie",
+        "IndexedDB"
+      ],
+      "tags": [
+        "travel",
+        "marketplace",
+        "portfolio",
+        "browser-demo"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/journigo/thumbnail.webp"
       }
     },
     "kenali": {
@@ -631,8 +1536,8 @@
         "id": "Ruang untuk rasa ingin tahu."
       },
       "description": {
-        "en": "A prototype learning platform for Indonesian students from early childhood to senior high, with four age-based worlds and fictional learner profiles. No lessons are released yet.",
-        "id": "Prototipe platform belajar untuk siswa Indonesia dari PAUD hingga SMA, dengan empat dunia belajar berdasarkan usia dan profil siswa fiktif. Belum ada pelajaran yang dirilis."
+        "en": "A prototype learning platform for Indonesian students from early childhood to senior high, with four age-based worlds and fictional learner profiles. Two illustrative early-childhood games are playable; the other worlds are previews.",
+        "id": "Prototipe platform belajar untuk siswa Indonesia dari PAUD hingga SMA, dengan empat dunia belajar berdasarkan usia dan profil siswa fiktif. Dua gim ilustratif untuk anak usia dini sudah bisa dimainkan; dunia lainnya masih berupa pratinjau."
       },
       "technologies": [
         "Next.js",
@@ -655,6 +1560,8 @@
       "status": "active",
       "listing": "hidden",
       "destination": "platforms",
+      "repository": "web-keranjoo",
+      "repositoryVisibility": "private",
       "deployments": {
         "main": {
           "name": "keranjoo",
@@ -701,6 +1608,15 @@
           "subdomain": "kodestep"
         }
       },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "React Router",
+        "CodeMirror",
+        "PWA"
+      ],
       "assets": {
         "thumbnail": "assets/projects/kodeStep/thumbnail.webp"
       }
@@ -718,6 +1634,23 @@
           "subdomain": "learn"
         }
       },
+      "tagline": {
+        "en": "English, one step at a time.",
+        "id": "Bahasa Inggris, selangkah demi selangkah."
+      },
+      "description": {
+        "en": "A local-first English learning site with no account and no server: five learning paths, 15 grammar lessons, 110 flashcard words in 8 decks with spaced review, six games, six branching conversations, five listening exercises, 17 writing tasks and one IELTS Reading practice set. Up to eight local profiles each get a daily plan built from their own progress, and the site installs as an app. Progress stays in the browser; the content is authored and not yet reviewed by a teacher, writing feedback is rule-based, and installed use on real phones is not yet tested.",
+        "id": "Situs belajar bahasa Inggris berbasis lokal tanpa akun dan tanpa server: lima jalur belajar, 15 pelajaran tata bahasa, 110 kata kartu belajar dalam 8 dek dengan pengulangan berjarak, enam permainan, enam percakapan bercabang, lima latihan menyimak, 17 tugas menulis, dan satu set latihan IELTS Reading. Hingga delapan profil lokal masing-masing mendapat rencana harian dari kemajuannya sendiri, dan situs dapat dipasang sebagai aplikasi. Kemajuan tersimpan di peramban; materi ditulis sendiri dan belum ditinjau guru, umpan balik menulis berbasis aturan, dan pemakaian terpasang di ponsel sungguhan belum diuji."
+      },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "IndexedDB",
+        "PWA",
+        "Zod"
+      ],
       "assets": {
         "thumbnail": "assets/projects/learning/thumbnail.webp"
       }
@@ -760,6 +1693,46 @@
         "thumbnail": "assets/projects/links/thumbnail.webp"
       }
     },
+    "linstem": {
+      "name": "Linstem",
+      "status": "active",
+      "listing": "hidden",
+      "destination": "platforms",
+      "repository": "web-linstem",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "linstem",
+          "subdomain": "linstem"
+        }
+      },
+      "tagline": {
+        "en": "One system. Every business flow.",
+        "id": "Satu sistem. Setiap alur bisnis."
+      },
+      "description": {
+        "en": "A browser-local ERP for small and medium businesses, with sales, purchasing, inventory, invoicing, payments and returns connected end to end. All data stays in your browser.",
+        "id": "ERP lokal di browser untuk usaha kecil dan menengah, dengan penjualan, pembelian, inventaris, faktur, pembayaran, dan retur yang terhubung dari awal hingga akhir. Semua data tetap di browser."
+      },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Zustand",
+        "Dexie",
+        "IndexedDB"
+      ],
+      "tags": [
+        "erp",
+        "local-first",
+        "portfolio",
+        "browser-demo"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/linstem/thumbnail.webp"
+      }
+    },
     "littleRoars": {
       "name": "Little Roars",
       "status": "active",
@@ -777,6 +1750,19 @@
         "en": "Little Roars. Big Adventures. Your Voice!",
         "id": "Auman Kecil. Petualangan Besar. Suaramu!"
       },
+      "description": {
+        "en": "A voice-based animal collecting game for young children, in personal beta preparation: find hiding animals, solve a short puzzle with each, then record your own voice as its roar. The collection has 20 animals across six adventure worlds, a zoo with seven habitats to arrange, an animal circus and a Guess That Roar! game. Recordings stay in the browser. English and Indonesian; not yet tested on real phones or reviewed by a native Indonesian speaker, and the art is temporary.",
+        "id": "Permainan mengoleksi hewan berbasis suara untuk anak kecil, dalam persiapan uji beta pribadi: temukan hewan yang bersembunyi, selesaikan teka-teki singkat bersamanya, lalu rekam suaramu sendiri sebagai auman hewan itu. Koleksinya berisi 20 hewan di enam dunia petualangan, kebun binatang dengan tujuh habitat yang bisa ditata, sirkus hewan, dan permainan Tebak Suaranya!. Rekaman tersimpan di peramban. Tersedia dalam bahasa Inggris dan Indonesia; belum diuji di ponsel sungguhan atau ditinjau penutur asli bahasa Indonesia, dan gambarnya masih sementara."
+      },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Phaser",
+        "IndexedDB",
+        "Web Audio API"
+      ],
       "assets": {
         "thumbnail": "assets/projects/littleRoars/thumbnail.webp"
       }
@@ -798,6 +1784,14 @@
         "en": "An interactive bilingual storybook adventure in development for parents and young children.",
         "id": "Petualangan buku cerita interaktif dwibahasa yang sedang dikembangkan untuk orang tua dan anak kecil."
       },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Phaser",
+        "Turborepo"
+      ],
       "assets": {
         "thumbnail": "assets/projects/momee/thumbnail.webp"
       }
@@ -809,6 +1803,10 @@
       "destination": "tools",
       "repository": "tool-multiple-git-clone",
       "repositoryVisibility": "public",
+      "technologies": [
+        "Bash",
+        "Git"
+      ],
       "assets": {
         "thumbnail": "assets/projects/multiRepoClone/thumbnail.webp"
       }
@@ -842,6 +1840,14 @@
           "subdomain": "neuran-social"
         }
       },
+      "technologies": [
+        "Next.js",
+        "Astro",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Zustand"
+      ],
       "assets": {
         "thumbnail": "assets/projects/neuran/thumbnail.webp"
       }
@@ -860,6 +1866,12 @@
           "subdomain": "nikahkuy"
         }
       },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
       "assets": {
         "thumbnail": "assets/projects/nikahkuy/thumbnail.webp"
       }
@@ -877,6 +1889,13 @@
           "subdomain": "nikahyuk"
         }
       },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "next-intl"
+      ],
       "assets": {
         "thumbnail": "assets/projects/nikahyuk/thumbnail.webp"
       }
@@ -895,6 +1914,12 @@
           "subdomain": "nikahyuk-prototype"
         }
       },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
       "assets": {
         "thumbnail": "assets/projects/nikahyukPrototype/thumbnail.webp"
       }
@@ -905,7 +1930,51 @@
       "listing": "public",
       "destination": "labs",
       "repository": "lab-node-api",
-      "repositoryVisibility": "public"
+      "repositoryVisibility": "public",
+      "technologies": [
+        "Node.js",
+        "JavaScript",
+        "Swagger UI"
+      ]
+    },
+    "ohBabyGrow": {
+      "name": "Oh Baby Grow",
+      "status": "active",
+      "listing": "hidden",
+      "destination": "products",
+      "repository": "app-oh-baby-grow",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "oh-baby-grow",
+          "subdomain": "ohbabygrow"
+        }
+      },
+      "tagline": {
+        "en": "Learn together. Grow together.",
+        "id": "Belajar bersama. Tumbuh bersama."
+      },
+      "description": {
+        "en": "A local-first, bilingual app for parents of children aged 0–36 months: growth records on WHO standard charts, 127 milestone observations, 21 guides, 35 play activities, a photo journal and in-app reminders, stored on your device. For learning and observation, not medical diagnosis. Independent medical and translation reviews are pending, so the public site shows only an informational landing page; the full app is an access-protected preview.",
+        "id": "Aplikasi dwibahasa yang mengutamakan penyimpanan lokal untuk orang tua anak usia 0–36 bulan: catatan pertumbuhan pada grafik standar WHO, 127 pengamatan tonggak perkembangan, 21 panduan, 35 aktivitas bermain, jurnal foto, dan pengingat dalam aplikasi, disimpan di perangkat Anda. Untuk belajar dan mengamati, bukan diagnosis medis. Tinjauan medis dan terjemahan independen masih menunggu, sehingga situs publik hanya menampilkan halaman pengantar; aplikasi lengkap berupa pratinjau dengan akses terbatas."
+      },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "IndexedDB",
+        "Tailwind CSS",
+        "Dexie"
+      ],
+      "tags": [
+        "baby-tracking",
+        "parenting-education",
+        "local-first",
+        "pwa"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/ohBabyGrow/thumbnail.webp"
+      }
     },
     "orynth": {
       "name": "Orynth",
@@ -929,7 +1998,8 @@
         "id": "Gim eksplorasi misteri 3D orang ketiga tentang peradaban yang terlupakan dan Echo Lens. Sedang dikembangkan; situsnya berupa teaser, belum ada demo atau unduhan publik."
       },
       "technologies": [
-        "Godot"
+        "Godot",
+        "GDScript"
       ],
       "tags": [
         "3d-game",
@@ -953,6 +2023,15 @@
           "subdomain": "page-layr"
         }
       },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Zustand",
+        "Dexie",
+        "IndexedDB",
+        "Tiptap"
+      ],
       "assets": {
         "thumbnail": "assets/projects/pageLayr/thumbnail.webp"
       }
@@ -1038,6 +2117,17 @@
           "subdomain": "play"
         }
       },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase",
+        "Three.js",
+        "Leaflet",
+        "Framer Motion",
+        "next-intl"
+      ],
       "assets": {
         "icon": "assets/projects/playground/icon.png",
         "thumbnail": "assets/projects/playground/thumbnail.webp"
@@ -1094,6 +2184,51 @@
       "description": {
         "en": "A curated collection of smaller applications, utilities, experiments, and showcases.",
         "id": "Koleksi pilihan aplikasi kecil, utilitas, eksperimen, dan showcase."
+      },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Zustand",
+        "Three.js",
+        "Leaflet"
+      ]
+    },
+    "qala": {
+      "name": "Qala",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "hidden",
+      "destination": "products",
+      "repository": "app-qala",
+      "repositoryVisibility": "private",
+      "tagline": {
+        "en": "Faith, knowledge, and everyday life.",
+        "id": "Iman, ilmu, dan kehidupan sehari-hari."
+      },
+      "description": {
+        "en": "A local-first Islamic application suite in early development: an umbrella website and seven independently deployable web apps for the Quran and prayer times, Quran learning, children's stories, Hajj and Umrah preparation, Arabic-script games, sadaqah and qurban records, and a personal reading library. Each app keeps its data on the device with no account, in English and Bahasa Indonesia, with light and dark themes, and installs with an offline shell. No reviewed religious content is included yet: Quran text, translations, recitation, lessons, stories, duas, pilgrimage guidance and zakat rules are withheld until qualified reviewers are named, so the apps currently offer planning, record-keeping and clearly labelled sample showcases. Not deployed yet.",
+        "id": "Rangkaian aplikasi Islami berbasis lokal dalam pengembangan awal: situs payung dan tujuh aplikasi web yang dapat di-deploy terpisah untuk Al-Quran dan jadwal salat, belajar Al-Quran, cerita anak, persiapan haji dan umrah, permainan aksara Arab, catatan sedekah dan kurban, serta perpustakaan bacaan pribadi. Setiap aplikasi menyimpan datanya di perangkat tanpa akun, dalam bahasa Inggris dan Indonesia, dengan tema terang dan gelap, dan dipasang dengan cangkang offline. Belum ada konten keagamaan yang telah ditinjau: teks Al-Quran, terjemahan, murattal, pelajaran, cerita, doa, panduan haji dan umrah, serta aturan zakat ditahan sampai peninjau yang berkualifikasi ditetapkan, sehingga aplikasi saat ini menawarkan perencanaan, pencatatan, dan etalase contoh yang berlabel jelas. Belum di-deploy."
+      },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "React Router",
+        "IndexedDB",
+        "PWA"
+      ],
+      "tags": [
+        "islamic",
+        "local-first",
+        "pwa",
+        "offline",
+        "indonesian",
+        "in-development"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/qala/thumbnail.webp"
       }
     },
     "quibiq": {
@@ -1101,6 +2236,8 @@
       "status": "paused",
       "listing": "hidden",
       "destination": "learning",
+      "repository": "web-quibiq",
+      "repositoryVisibility": "private",
       "deployments": {
         "main": {
           "name": "quibiq",
@@ -1111,6 +2248,12 @@
         "en": "A quiz platform in development, with a local quiz editor and solo play, plus simulated sign-in and host-led live sessions.",
         "id": "Platform kuis yang sedang dikembangkan, dengan editor kuis dan permainan solo lokal, serta simulasi masuk akun dan sesi langsung yang dipandu pembawa acara."
       },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
       "assets": {
         "thumbnail": "assets/projects/quibiq/thumbnail.webp"
       }
@@ -1153,6 +2296,176 @@
         "thumbnail": "assets/projects/quillio/thumbnail.webp"
       }
     },
+    "qwikpad": {
+      "name": "Qwikpad",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "hidden",
+      "destination": "platforms",
+      "tagline": {
+        "en": "One screen. Everyone plays.",
+        "id": "Satu layar, semua main."
+      },
+      "description": {
+        "en": "A party arcade in development: one shared screen hosts the game and one to four players join by QR or room code, using their phones as full-screen gamepads that can be installed as an app. Bomb Tag, Mini Kart and Trivia Battle can be played together or alone against computer players, in English and Indonesian. It runs on a local network; a hosted trial is best effort and can fail to reach a room, and physical phones and TVs are not yet tested.",
+        "id": "Arkade pesta yang sedang dikembangkan: satu layar bersama menjadi host dan satu sampai empat pemain bergabung lewat QR atau kode ruang, memakai ponsel sebagai gamepad layar penuh yang bisa dipasang sebagai aplikasi. Bomb Tag, Mini Kart, dan Trivia Battle bisa dimainkan bersama atau sendirian melawan pemain komputer, dalam bahasa Inggris dan Indonesia. Berjalan di jaringan lokal; versi hosting hanya uji coba dengan upaya terbaik dan bisa gagal menjangkau ruang, dan ponsel serta TV fisik belum diuji."
+      },
+      "deployments": {
+        "main": {
+          "name": "qwikpad",
+          "subdomain": "qwikpad"
+        }
+      },
+      "technologies": [
+        "TypeScript",
+        "React",
+        "Vite",
+        "Socket.IO",
+        "Phaser",
+        "Babylon.js",
+        "Tailwind CSS",
+        "Zustand",
+        "Zod",
+        "PWA"
+      ],
+      "tags": [
+        "multiplayer-party-gaming-platform",
+        "local-multiplayer",
+        "letter-q"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/qwikpad/thumbnail.webp"
+      }
+    },
+    "reelfrym": {
+      "name": "Reelfrym",
+      "status": "active",
+      "listing": "hidden",
+      "destination": "tools",
+      "repository": "web-reelfrym",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "reelfrym",
+          "subdomain": "reelfrym"
+        }
+      },
+      "tagline": {
+        "en": "Every frame in motion.",
+        "id": "Setiap bingkai bergerak."
+      },
+      "description": {
+        "en": "A browser-based motion graphics editor with templates, scenes, text and shapes, entrance effects, a timeline and one audio track, exporting WebM video and PNG frames. Projects stay on your device. Video clip editing, MP4 export and AI features are not available.",
+        "id": "Editor grafis gerak berbasis browser dengan templat, adegan, teks dan bentuk, efek masuk, linimasa, dan satu trek audio, dengan ekspor video WebM dan bingkai PNG. Proyek tetap di perangkat Anda. Pengeditan klip video, ekspor MP4, dan fitur AI belum tersedia."
+      },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Dexie",
+        "IndexedDB"
+      ],
+      "tags": [
+        "motion-graphics",
+        "video-editor",
+        "local-first",
+        "pwa"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/reelfrym/thumbnail.webp"
+      }
+    },
+    "rekatory": {
+      "name": "Rekatory",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "hidden",
+      "destination": "tools",
+      "repository": "web-rekatory",
+      "repositoryVisibility": "private",
+      "tagline": {
+        "en": "The factory of imagination.",
+        "id": "Pabrik imajinasi."
+      },
+      "description": {
+        "en": "A local-first studio for fictional mockups and synthetic data, in early development: 104 generators in six studios (chat, social, device, data, developer and simulation) make fictional chat, social-post and phone-screen mockups, Faker-seeded and relational datasets and developer files such as JSON, CSV and SQL seeds, with built-in templates, a visual design editor, a Scene Composer timeline with GIF export, custom generators, and importable plugin and template packs. Optional drafting with a small AI model runs in the browser and needs an approved model download and WebGPU. Image mockups always carry a visible \"Fictional mockup\" label, and generated emails, phone numbers, URLs and IP addresses use reserved example values. Projects stay in the browser with no account. Much of this is newly built and has not yet had a full browser and device test.",
+        "id": "Studio local-first untuk mockup fiktif dan data sintetis, dalam tahap awal pengembangan: 104 generator di enam studio (obrolan, media sosial, perangkat, data, alat pengembang, dan simulasi) menghasilkan mockup obrolan, unggahan sosial, dan layar ponsel yang fiktif, dataset berbasis Faker dan relasional, serta berkas pengembang seperti JSON, CSV, dan seed SQL, dengan templat bawaan, editor desain visual, lini masa Scene Composer dengan ekspor GIF, generator kustom, dan paket plugin serta paket templat yang dapat diimpor. Penyusunan draf dengan model AI kecil bersifat opsional, berjalan di browser, dan memerlukan unduhan model yang disetujui serta WebGPU. Mockup gambar selalu membawa label \"Fictional mockup\" yang terlihat, dan email, nomor telepon, URL, serta alamat IP yang dihasilkan memakai nilai contoh yang dicadangkan. Proyek tetap di browser tanpa akun. Sebagian besar fitur ini baru dibuat dan belum melalui pengujian penuh di browser dan perangkat."
+      },
+      "deployments": {
+        "main": {
+          "name": "rekatory",
+          "subdomain": "rekatory"
+        }
+      },
+      "technologies": [
+        "SvelteKit",
+        "Svelte",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Dexie",
+        "IndexedDB",
+        "Zod",
+        "Faker",
+        "PWA",
+        "WebLLM",
+        "WebGPU",
+        "Web Workers"
+      ],
+      "tags": [
+        "mockups",
+        "synthetic-data",
+        "generators",
+        "developer-tools",
+        "local-first",
+        "pwa",
+        "in-development",
+        "local-ai"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/rekatory/thumbnail.webp"
+      }
+    },
+    "relyxee": {
+      "name": "Relyxee",
+      "status": "active",
+      "listing": "hidden",
+      "destination": "products",
+      "repository": "web-relyxee",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "relyxee",
+          "subdomain": "relyxee"
+        }
+      },
+      "tagline": {
+        "en": "Capture reality. Create in 3D. Preserve memories.",
+        "id": "Tangkap realitas. Berkreasi dalam 3D. Abadikan kenangan."
+      },
+      "description": {
+        "en": "A local-first creative space for collecting photos and video frames, turning an image into a 2.5D relief, arranging 3D scenes and keeping memory galleries with tours. It does not reconstruct 3D models by photogrammetry or Gaussian splatting.",
+        "id": "Ruang kreatif yang menyimpan data di perangkat untuk mengumpulkan foto dan bingkai video, mengubah gambar menjadi relief 2,5D, menata adegan 3D, dan menyimpan galeri kenangan dengan tur. Tidak merekonstruksi model 3D lewat fotogrametri atau Gaussian splatting."
+      },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Three.js",
+        "React Three Fiber",
+        "IndexedDB"
+      ],
+      "tags": [
+        "3d",
+        "memory-gallery",
+        "local-first",
+        "pwa"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/relyxee/thumbnail.webp"
+      }
+    },
     "roadmap": {
       "name": "FM Roadmap",
       "status": "active",
@@ -1166,17 +2479,45 @@
           "subdomain": "roadmap"
         }
       },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Shiki"
+      ],
       "assets": {
         "thumbnail": "assets/projects/roadmap/thumbnail.webp"
       }
     },
     "scriptoria": {
       "name": "Scriptoria",
-      "status": "paused",
+      "status": "active",
+      "lifecycle": "in-progress",
       "listing": "public",
       "destination": "games",
       "repository": "game-scriptoria",
-      "repositoryVisibility": "private"
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "scriptoria",
+          "subdomain": "scriptoria"
+        }
+      },
+      "description": {
+        "en": "Scriptoria: Debug Protocol is a first-person sci-fi coding adventure in development. Learn JavaScript through exploration, training challenges, and encounters with Bugs in a playable browser demo. Its website also has Target Protocol, a short practice range separate from the main game.",
+        "id": "Scriptoria: Debug Protocol adalah petualangan koding fiksi ilmiah sudut pandang orang pertama yang sedang dikembangkan. Pelajari JavaScript lewat eksplorasi, tantangan latihan, dan pertemuan dengan Bug dalam demo browser yang bisa dimainkan. Situs webnya juga memiliki Target Protocol, arena latihan singkat yang terpisah dari gim utama."
+      },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Babylon.js",
+        "Zustand"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/scriptoria/thumbnail.webp"
+      }
     },
     "securityLab": {
       "name": "Security Lab",
@@ -1191,8 +2532,59 @@
           "subdomain": "security"
         }
       },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
       "assets": {
         "thumbnail": "assets/projects/securityLab/thumbnail.webp"
+      }
+    },
+    "siara": {
+      "name": "Siara Studio",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "hidden",
+      "destination": "tools",
+      "repository": "app-siara",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "siara",
+          "subdomain": "siara"
+        }
+      },
+      "tagline": {
+        "en": "Your stage. Your story.",
+        "id": "Panggungmu. Ceritamu."
+      },
+      "description": {
+        "en": "A local-first streaming and recording studio for the Mac, inspired by OBS and in pre-release development: scenes and sources, display capture with system audio, hardware-encoded recording with pause and resume, a replay buffer, clip trimming and vertical reframing. Live streaming, filters and many other tools are built but experimental: they have been checked only with synthetic sources and a local test server, or not at all. There is no downloadable build yet.",
+        "id": "Studio streaming dan perekaman local-first untuk Mac, terinspirasi OBS dan masih dalam pengembangan pra-rilis: adegan dan sumber, tangkapan layar dengan audio sistem, perekaman dengan enkode perangkat keras yang bisa dijeda dan dilanjutkan, buffer tayang ulang, pemangkasan klip, dan pembingkaian ulang vertikal. Siaran langsung, filter, dan banyak alat lain sudah dibuat tetapi masih eksperimental: baru diperiksa dengan sumber sintetis dan server uji lokal, atau belum sama sekali. Belum ada build yang bisa diunduh."
+      },
+      "technologies": [
+        "Swift",
+        "Rust",
+        "TypeScript",
+        "Tauri",
+        "React",
+        "Vite",
+        "Next.js",
+        "Tailwind CSS",
+        "Zustand",
+        "SQLite"
+      ],
+      "tags": [
+        "streaming",
+        "recording",
+        "macos",
+        "desktop-app",
+        "in-development"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/siara/thumbnail.webp"
       }
     },
     "support": {
@@ -1208,6 +2600,10 @@
           "subdomain": "support"
         }
       },
+      "technologies": [
+        "TypeScript",
+        "Vite"
+      ],
       "assets": {
         "icon": "assets/projects/support/icon.png",
         "thumbnail": "assets/projects/support/thumbnail.webp"
@@ -1227,6 +2623,12 @@
           "subdomain": "tcg-hub"
         }
       },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
       "assets": {
         "thumbnail": "assets/projects/tcgHub/thumbnail.webp"
       }
@@ -1283,6 +2685,12 @@
           "subdomain": "tinyverse"
         }
       },
+      "technologies": [
+        "TypeScript",
+        "Vite",
+        "Three.js",
+        "CodeMirror"
+      ],
       "assets": {
         "thumbnail": "assets/projects/tinyverse/thumbnail.webp"
       }
@@ -1300,6 +2708,12 @@
           "subdomain": "tools"
         }
       },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
       "assets": {
         "icon": "assets/projects/tools/icon.png",
         "thumbnail": "assets/projects/tools/thumbnail.webp"
@@ -1342,6 +2756,8 @@
       "status": "active",
       "listing": "hidden",
       "destination": "platforms",
+      "repository": "web-urusaha",
+      "repositoryVisibility": "private",
       "deployments": {
         "main": {
           "name": "urusaha",
@@ -1373,6 +2789,50 @@
       ],
       "assets": {
         "thumbnail": "assets/projects/urusaha/thumbnail.webp"
+      }
+    },
+    "uvixel": {
+      "name": "Uvixel",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "hidden",
+      "destination": "tools",
+      "repository": "app-uvixel",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "uvixel",
+          "subdomain": "uvixel"
+        }
+      },
+      "tagline": {
+        "en": "Beyond every pixel.",
+        "id": "Beyond every pixel."
+      },
+      "description": {
+        "en": "A local-first raster image editor in the browser, in early development: layers with blend modes, rectangle and ellipse selections, crop and transform, brush, eraser, fill, text and shapes, adjustments such as exposure, colour, blur and sharpen with a live preview, undo history, and PNG, JPEG and WebP export. Projects are saved as .uvx files or in the browser, and images are never uploaded. Masks, curves and RAW support are not built yet.",
+        "id": "Editor gambar raster local-first di browser, dalam tahap awal pengembangan: lapisan dengan mode campuran, seleksi persegi dan elips, pangkas dan transformasi, kuas, penghapus, isian, teks dan bentuk, penyesuaian seperti eksposur, warna, blur, dan penajaman dengan pratinjau langsung, riwayat urungkan, serta ekspor PNG, JPEG, dan WebP. Proyek disimpan sebagai berkas .uvx atau di browser, dan gambar tidak pernah diunggah. Masker, kurva, dan dukungan RAW belum dibuat."
+      },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Zustand",
+        "Dexie",
+        "IndexedDB",
+        "HTML Canvas",
+        "PWA"
+      ],
+      "tags": [
+        "image-editor",
+        "graphics",
+        "local-first",
+        "pwa",
+        "in-development"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/uvixel/thumbnail.webp"
       }
     },
     "vaults": {
@@ -1412,6 +2872,40 @@
         "thumbnail": "assets/projects/vaults/thumbnail.webp"
       }
     },
+    "vibecade": {
+      "name": "Vibecade",
+      "status": "active",
+      "listing": "hidden",
+      "destination": "games",
+      "repository": "web-vibecade",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "vibecade",
+          "subdomain": "vibecade"
+        }
+      },
+      "description": {
+        "en": "A collection of 40 playable browser games behind a keyboard-first launcher, with favorites and saves kept in your browser. Play is designed mainly around the keyboard.",
+        "id": "Koleksi 40 gim browser yang bisa dimainkan dengan peluncur yang mengutamakan keyboard, dengan favorit dan simpanan permainan tersimpan di browser. Permainannya dirancang terutama untuk keyboard."
+      },
+      "technologies": [
+        "JavaScript",
+        "React",
+        "Vite",
+        "Three.js",
+        "HTML Canvas",
+        "Web Audio"
+      ],
+      "tags": [
+        "browser-games",
+        "arcade",
+        "game-collection"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/vibecade/thumbnail.webp"
+      }
+    },
     "vynote": {
       "name": "Vynote",
       "status": "active",
@@ -1430,8 +2924,8 @@
         "id": "Transkripsi offline untuk Mac."
       },
       "description": {
-        "en": "A macOS desktop app that transcribes recordings on your device with whisper.cpp; live meeting capture is experimental. A local evaluation build exists, but there is no public installer yet.",
-        "id": "Aplikasi desktop macOS yang mentranskripsikan rekaman di perangkat Anda dengan whisper.cpp; perekaman rapat langsung masih eksperimental. Build evaluasi lokal sudah ada, tetapi belum ada installer publik."
+        "en": "A macOS desktop app for Apple silicon that transcribes recordings on your device with whisper.cpp, with transcript editing, highlights, TXT, Markdown and SRT export, workspaces and collections with a searchable library, backups, local AI summaries and speaker detection on imported recordings. Speaker detection has been measured on English meetings only, and live meeting capture is experimental. Version 0.3.1 is an unsigned personal beta built locally; there is no public installer yet.",
+        "id": "Aplikasi desktop macOS untuk Apple silicon yang mentranskripsikan rekaman di perangkat Anda dengan whisper.cpp, dilengkapi penyuntingan transkrip, sorotan, ekspor TXT, Markdown, dan SRT, workspace dan koleksi dengan pustaka yang bisa dicari, cadangan, ringkasan AI lokal, serta deteksi pembicara pada rekaman impor. Deteksi pembicara baru diukur pada rapat berbahasa Inggris, dan perekaman rapat langsung masih eksperimental. Versi 0.3.1 adalah beta pribadi tanpa tanda tangan yang dibuat secara lokal; belum ada installer publik."
       },
       "technologies": [
         "Tauri",
@@ -1439,16 +2933,64 @@
         "React",
         "TypeScript",
         "whisper.cpp",
-        "Swift"
+        "Swift",
+        "llama.cpp",
+        "sherpa-onnx",
+        "Next.js",
+        "Tailwind CSS"
       ],
       "tags": [
         "desktop-app",
         "transcription",
         "local-first",
-        "landing-page"
+        "landing-page",
+        "ai-summaries",
+        "speaker-detection"
       ],
       "assets": {
         "thumbnail": "assets/projects/vynote/thumbnail.webp"
+      }
+    },
+    "wargamaya": {
+      "name": "Wargamaya",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "public",
+      "destination": "games",
+      "repository": "game-wargamaya",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "wargamaya",
+          "subdomain": "wargamaya"
+        }
+      },
+      "tagline": {
+        "en": "One world. Many lives.",
+        "id": "Satu dunia, banyak kehidupan."
+      },
+      "description": {
+        "en": "An early Godot prototype of shared-world business simulators in a fictional Indonesian-inspired town, with a playable motorcycle workshop and food stall. Tested on desktop; early mobile exports are not yet validated on physical phones, multiplayer has no networking, and nothing is released.",
+        "id": "Prototipe awal Godot untuk kumpulan simulator usaha dalam satu dunia di kota fiktif bernuansa Indonesia, dengan bengkel motor dan warung yang sudah bisa dimainkan. Diuji di desktop; ekspor mobile awal belum divalidasi di ponsel fisik, multiplayer belum memakai jaringan, dan belum dirilis."
+      },
+      "technologies": [
+        "Godot",
+        "GDScript",
+        "Blender",
+        "glTF",
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS"
+      ],
+      "tags": [
+        "game",
+        "simulation",
+        "prototype",
+        "indonesian"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/wargamaya/thumbnail.webp"
       }
     },
     "watch": {
@@ -1503,13 +3045,62 @@
       "destination": "labs",
       "repository": "lab-wedding-vendor-scraper",
       "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "wedding-vendor-scraper",
+          "subdomain": "wedding-vendor-scrapper"
+        }
+      },
       "description": {
         "en": "A local tool for collecting wedding vendor profiles, packages, and reviews from supported directories, with resumable runs and CSV/JSON exports.",
         "id": "Alat lokal untuk mengumpulkan profil vendor pernikahan, paket, dan ulasan dari direktori yang didukung, dengan proses yang dapat dilanjutkan serta ekspor CSV/JSON."
       },
+      "technologies": [
+        "Python",
+        "Playwright",
+        "Beautiful Soup"
+      ],
       "related": [
         "nikahyuk"
-      ]
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/weddingVendorScraper/thumbnail.webp"
+      }
+    },
+    "xcess": {
+      "name": "Xcess",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "hidden",
+      "destination": "tools",
+      "repository": "app-xcess",
+      "repositoryVisibility": "private",
+      "tagline": {
+        "en": "Less excess. More space.",
+        "id": "Less excess. More space."
+      },
+      "description": {
+        "en": "A local-first macOS utility in early development for understanding and reclaiming storage. The current desktop app has an Overview of the startup disk's capacity, available and used space as macOS reports them, and Smart Scan, which measures one folder you choose, read-only, with exact byte counts, progress, cancel and a report of anything it could not read, in English and Indonesian with light and dark themes. The scanner has been checked against system tools on synthetic test folders on one busy Mac and awaits owner review; protected folders and cloud-only files are untested. It cannot clean anything: cleanup, which is designed to move items to the Trash only after your review, is not built. Not released.",
+        "id": "Utilitas macOS local-first dalam tahap awal pengembangan untuk memahami dan mengosongkan ruang penyimpanan. Aplikasi desktop saat ini memiliki Ringkasan kapasitas, ruang tersedia, dan ruang terpakai pada disk startup seperti dilaporkan macOS, serta Smart Scan yang mengukur satu folder pilihan Anda, hanya membaca, dengan jumlah byte yang tepat, kemajuan, pembatalan, dan laporan hal yang tidak bisa dibaca, dalam bahasa Inggris dan Indonesia, dengan tema terang dan gelap. Pemindai sudah dibandingkan dengan alat sistem pada folder uji sintetis di satu Mac yang sedang sibuk dan menunggu tinjauan pemilik; folder yang dilindungi dan berkas khusus cloud belum diuji. Aplikasi ini belum bisa membersihkan apa pun: pembersihan, yang dirancang hanya memindahkan item ke Tong Sampah setelah Anda tinjau, belum dibuat. Belum dirilis."
+      },
+      "technologies": [
+        "Rust",
+        "Tauri",
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS"
+      ],
+      "tags": [
+        "macos",
+        "storage",
+        "desktop-app",
+        "local-first",
+        "in-development"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/xcess/thumbnail.webp"
+      }
     },
     "xpenz": {
       "name": "Xpenz",
@@ -1550,11 +3141,59 @@
         "thumbnail": "assets/projects/xpenz/thumbnail.webp"
       }
     },
+    "xymulate": {
+      "name": "Xymulate",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "hidden",
+      "destination": "tools",
+      "repository": "app-xymulate",
+      "repositoryVisibility": "private",
+      "tagline": {
+        "en": "Beyond physical devices.",
+        "id": "Melampaui perangkat fisik."
+      },
+      "description": {
+        "en": "A local-first workspace in the browser for testing apps on virtual devices, in early development. It inspects APK files and shows compatibility estimates (estimates, not runs), keeps generic virtual-device profiles and sessions, and previews websites in phone, tablet and laptop frames, in English and Indonesian. Real Android 17 runs in a third-party open-source WebAssembly engine that Xymulate neither bundles nor hosts. With that engine running on the user's own computer (its local host is not published yet) and a Chromium-based browser, Android runs inside the workspace as an experimental feature: apps are installed, opened and managed through a restricted bridge, and the whole phone can be saved and continued. Otherwise the engine opens in its own window. It is not a complete device emulator: iOS, desktop and wearables are planned, and no physical device has been tested.",
+        "id": "Ruang kerja local-first di browser untuk menguji aplikasi pada perangkat virtual, dalam tahap awal pengembangan. Ia memeriksa berkas APK dan menampilkan estimasi kompatibilitas (estimasi, bukan hasil menjalankan), menyimpan profil perangkat virtual generik beserta sesinya, dan menampilkan pratinjau situs web dalam bingkai ponsel, tablet, dan laptop, dalam bahasa Inggris dan Indonesia. Android 17 yang sebenarnya berjalan di mesin WebAssembly sumber terbuka pihak ketiga yang tidak dibundel maupun di-host oleh Xymulate. Dengan mesin itu berjalan di komputer pengguna sendiri (host lokalnya belum dipublikasikan) dan browser berbasis Chromium, Android berjalan di dalam ruang kerja sebagai fitur eksperimental: aplikasi dipasang, dibuka, dan dikelola melalui jembatan terbatas, dan seluruh ponsel dapat disimpan lalu dilanjutkan. Selain itu, mesin terbuka di jendelanya sendiri. Ini bukan emulator perangkat yang lengkap: iOS, desktop, dan perangkat wearable masih direncanakan, dan belum ada perangkat fisik yang diuji."
+      },
+      "deployments": {
+        "main": {
+          "name": "xymulate",
+          "subdomain": "xymulate"
+        }
+      },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Zustand",
+        "Dexie",
+        "IndexedDB",
+        "OPFS",
+        "Web Workers",
+        "PWA"
+      ],
+      "tags": [
+        "android",
+        "device-testing",
+        "web-preview",
+        "local-first",
+        "pwa",
+        "in-development"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/xymulate/thumbnail.webp"
+      }
+    },
     "xyz": {
       "name": "XYZ",
       "status": "paused",
       "listing": "hidden",
       "destination": "learning",
+      "repository": "web-xyz",
+      "repositoryVisibility": "private",
       "deployments": {
         "main": {
           "name": "xyz",
@@ -1565,8 +3204,58 @@
         "en": "A multi-skill learning platform in development, starting with interactive JavaScript challenges and local progress, with learning paths and more skill areas planned.",
         "id": "Platform belajar berbagai keterampilan yang sedang dikembangkan, dimulai dengan tantangan JavaScript interaktif dan kemajuan yang disimpan secara lokal, dengan jalur belajar dan bidang keterampilan lain yang direncanakan."
       },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "CodeMirror"
+      ],
       "assets": {
         "thumbnail": "assets/projects/xyz/thumbnail.webp"
+      }
+    },
+    "yoreline": {
+      "name": "Yoreline",
+      "status": "active",
+      "lifecycle": "in-progress",
+      "listing": "hidden",
+      "destination": "products",
+      "repository": "web-yoreline",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "yoreline",
+          "subdomain": "yoreline"
+        }
+      },
+      "tagline": {
+        "en": "Your roots. Your story. Your legacy.",
+        "id": "Akar Anda. Kisah Anda. Warisan Anda."
+      },
+      "description": {
+        "en": "A private, local-first family tree and heritage app in the browser: ten tree views including fan, hourglass and pedigree charts, a relationship explorer with English and Indonesian kinship terms, a timeline, memories, a family archive and map, and a printable family history book. It imports and exports GEDCOM and keeps full backups. Data stays in your browser, with no account; a clearly labelled fictional sample family shows how it works.",
+        "id": "Aplikasi pohon keluarga dan warisan keluarga yang privat dan local-first di browser: sepuluh tampilan pohon termasuk bagan kipas, jam pasir, dan silsilah, penjelajah hubungan dengan istilah kekerabatan bahasa Inggris dan Indonesia, lini masa, kenangan, arsip dan peta keluarga, serta buku sejarah keluarga yang bisa dicetak. Mendukung impor dan ekspor GEDCOM serta cadangan lengkap. Data tetap di browser Anda tanpa akun; keluarga contoh fiktif yang diberi label jelas menunjukkan cara kerjanya."
+      },
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "React Flow",
+        "Dexie",
+        "IndexedDB",
+        "Zustand",
+        "Zod"
+      ],
+      "tags": [
+        "family",
+        "genealogy",
+        "local-first",
+        "web-app"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/yoreline/thumbnail.webp"
       }
     },
     "yourSpace": {
@@ -1574,6 +3263,8 @@
       "status": "active",
       "listing": "hidden",
       "destination": "learning",
+      "repository": "web-yourspace",
+      "repositoryVisibility": "private",
       "deployments": {
         "main": {
           "name": "yourspace",
@@ -1584,6 +3275,18 @@
         "en": "A local-first study app in development, with learning plans, focus sessions and progress tracking, alongside customizable room prototypes.",
         "id": "Aplikasi belajar berbasis lokal yang sedang dikembangkan, dengan rencana belajar, sesi fokus dan pelacakan kemajuan, serta prototipe ruangan yang dapat disesuaikan."
       },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Zustand",
+        "Dexie",
+        "IndexedDB",
+        "React Router",
+        "Socket.IO",
+        "Three.js"
+      ],
       "assets": {
         "thumbnail": "assets/projects/yourSpace/thumbnail.webp"
       }
@@ -1593,6 +3296,8 @@
       "status": "active",
       "listing": "hidden",
       "destination": "platforms",
+      "repository": "web-yunivisi",
+      "repositoryVisibility": "private",
       "deployments": {
         "main": {
           "name": "yunivisi",
@@ -1623,6 +3328,46 @@
       ],
       "assets": {
         "thumbnail": "assets/projects/yunivisi/thumbnail.webp"
+      }
+    },
+    "zentralynk": {
+      "name": "Zentralynk",
+      "status": "active",
+      "listing": "hidden",
+      "destination": "platforms",
+      "repository": "web-zentralynk",
+      "repositoryVisibility": "private",
+      "deployments": {
+        "main": {
+          "name": "zentralynk",
+          "subdomain": "zentralynk"
+        }
+      },
+      "tagline": {
+        "en": "Where enterprise systems connect.",
+        "id": "Tempat sistem perusahaan terhubung."
+      },
+      "description": {
+        "en": "A standalone SAP-inspired enterprise suite showcase covering procurement, sales, manufacturing, inventory, finance, HR, assets, quality, projects and approvals with demo companies. SAP and Odoo connectors are simulated; it is not affiliated with either vendor and is not a production ERP.",
+        "id": "Showcase mandiri suite perusahaan yang terinspirasi SAP: pengadaan, penjualan, manufaktur, inventaris, keuangan, SDM, aset, mutu, proyek, dan persetujuan dengan perusahaan demo. Konektor SAP dan Odoo disimulasikan; tidak berafiliasi dengan kedua vendor dan bukan ERP untuk produksi."
+      },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "React Router",
+        "Dexie",
+        "IndexedDB"
+      ],
+      "tags": [
+        "enterprise",
+        "erp",
+        "portfolio",
+        "browser-demo"
+      ],
+      "assets": {
+        "thumbnail": "assets/projects/zentralynk/thumbnail.webp"
       }
     },
     "zevorama": {
@@ -1681,8 +3426,8 @@
         "id": "Bentuk ide. Hubungkan semuanya."
       },
       "description": {
-        "en": "A local-first visual workspace for diagrams, ERDs, mind maps, documents and whiteboards that stay connected.",
-        "id": "Ruang kerja visual berbasis lokal untuk diagram, ERD, peta pikiran, dokumen, dan papan tulis yang saling terhubung."
+        "en": "A local-first visual workspace for flowcharts, mind maps, ERDs and architecture diagrams, rich-text documents and whiteboards that stay connected through live embeds and links. It is frontend only: there is no account, work is saved in the browser, and backups are manual files with recovery for unsaved edits. English and Indonesian, Light and Dark. No sync or image export yet, and not tested on physical phones.",
+        "id": "Ruang kerja visual berbasis lokal untuk diagram alur, peta pikiran, ERD, diagram arsitektur, dokumen teks kaya, dan papan tulis yang tetap terhubung lewat sematan dan tautan langsung. Hanya sisi depan: tanpa akun, pekerjaan tersimpan di peramban, cadangan berupa berkas manual, dan ada pemulihan untuk suntingan yang belum tersimpan. Tersedia dalam bahasa Inggris dan Indonesia, mode Terang dan Gelap. Belum ada sinkronisasi atau ekspor gambar, dan belum diuji di ponsel sungguhan."
       },
       "technologies": [
         "React",
@@ -1691,7 +3436,11 @@
         "Tailwind CSS",
         "IndexedDB",
         "React Flow",
-        "Tiptap"
+        "Tiptap",
+        "Dexie",
+        "Zustand",
+        "Zod",
+        "React Router"
       ],
       "assets": {
         "thumbnail": "assets/projects/zketchly/thumbnail.webp"
@@ -1732,7 +3481,10 @@
               "Vue.js",
               "Nuxt.js"
             ],
-            "kind": "product"
+            "kind": "product",
+            "assets": {
+              "thumbnail": "assets/career/experience/pixelHouseStudio/managix-page-builder/thumbnail.webp"
+            }
           },
           {
             "id": "nodejs-data-converter",
@@ -2108,7 +3860,10 @@
           "Sequelize",
           "MySQL"
         ],
-        "engagement": "freelance"
+        "engagement": "freelance",
+        "assets": {
+          "thumbnail": "assets/career/freelance/automotiveInventorySystem/thumbnail.webp"
+        }
       },
       {
         "id": "shipMonitoringPlatform",
@@ -2129,7 +3884,10 @@
           "Material UI",
           "Tailwind CSS"
         ],
-        "engagement": "freelance"
+        "engagement": "freelance",
+        "assets": {
+          "thumbnail": "assets/career/freelance/shipMonitoringPlatform/thumbnail.webp"
+        }
       },
       {
         "id": "tradingCommunityPlatform",
@@ -2173,7 +3931,10 @@
           "Vitest"
         ],
         "repository": "test-ai-session-manager",
-        "repositoryVisibility": "public"
+        "repositoryVisibility": "public",
+        "assets": {
+          "thumbnail": "assets/career/assessments/aiSessionManager/thumbnail.webp"
+        }
       },
       {
         "id": "evermosFrontend",
@@ -2438,33 +4199,10 @@
   ],
   "concepts": [
     {
-      "id": "forgebox",
-      "title": "Forgebox",
-      "kind": "concept",
-      "order": 10,
-      "status": "planned",
-      "destination": "tools",
-      "description": {
-        "en": "A planned creative sandbox for building 3D worlds and designing playable game experiences.",
-        "id": "Sandbox kreatif yang direncanakan untuk membangun dunia 3D dan merancang pengalaman permainan yang dapat dimainkan."
-      }
-    },
-    {
       "id": "comingSoon",
       "title": "Coming Soon",
       "kind": "placeholder",
       "order": 40
-    },
-    {
-      "id": "ohBabyGrow",
-      "title": "Oh Baby Grow",
-      "kind": "concept",
-      "order": 50,
-      "status": "planned",
-      "description": {
-        "en": "A planned app for tracking a baby's growth and development and exploring parenting education.",
-        "id": "Aplikasi yang direncanakan untuk memantau pertumbuhan dan perkembangan bayi serta mempelajari pengasuhan anak."
-      }
     }
   ],
   "careerPublication": {
@@ -2792,19 +4530,7 @@
       }
     ]
   },
-  "conceptsPublication": [
-    {
-      "id": "forgebox",
-      "fields": [
-        "title"
-      ],
-      "fingerprints": {
-        "fields": {
-          "title": "sha256:af534a918ea0fdfa392c6c267c640288d5e9a978fbc10d49e7cda86f14559ef2"
-        }
-      }
-    }
-  ],
+  "conceptsPublication": [],
   "showcases": [
     {
       "kind": "assessment",
@@ -2997,20 +4723,12 @@
       "id": "weddingVendorScraper"
     },
     {
-      "kind": "concept",
-      "id": "forgebox"
-    },
-    {
       "kind": "project",
       "id": "hearthside"
     },
     {
       "kind": "project",
       "id": "momee"
-    },
-    {
-      "kind": "concept",
-      "id": "ohBabyGrow"
     },
     {
       "kind": "project",
@@ -3103,6 +4821,138 @@
     {
       "kind": "project",
       "id": "yunivisi"
+    },
+    {
+      "kind": "project",
+      "id": "fmAuth"
+    },
+    {
+      "kind": "project",
+      "id": "fmMail"
+    },
+    {
+      "kind": "project",
+      "id": "fmLogs"
+    },
+    {
+      "kind": "project",
+      "id": "journigo"
+    },
+    {
+      "kind": "project",
+      "id": "zentralynk"
+    },
+    {
+      "kind": "project",
+      "id": "reelfrym"
+    },
+    {
+      "kind": "project",
+      "id": "relyxee"
+    },
+    {
+      "kind": "project",
+      "id": "forgebox"
+    },
+    {
+      "kind": "project",
+      "id": "ohBabyGrow"
+    },
+    {
+      "kind": "project",
+      "id": "linstem"
+    },
+    {
+      "kind": "project",
+      "id": "fmCode"
+    },
+    {
+      "kind": "project",
+      "id": "qwikpad"
+    },
+    {
+      "kind": "project",
+      "id": "wargamaya"
+    },
+    {
+      "kind": "project",
+      "id": "interaya"
+    },
+    {
+      "kind": "project",
+      "id": "jejakara"
+    },
+    {
+      "kind": "project",
+      "id": "vibecade"
+    },
+    {
+      "kind": "project",
+      "id": "ageOfMages"
+    },
+    {
+      "kind": "project",
+      "id": "aiLab"
+    },
+    {
+      "kind": "project",
+      "id": "dawai"
+    },
+    {
+      "kind": "project",
+      "id": "fmOrchestrator"
+    },
+    {
+      "kind": "project",
+      "id": "fmOs"
+    },
+    {
+      "kind": "project",
+      "id": "xcess"
+    },
+    {
+      "kind": "project",
+      "id": "hexraft"
+    },
+    {
+      "kind": "project",
+      "id": "gemira"
+    },
+    {
+      "kind": "project",
+      "id": "yoreline"
+    },
+    {
+      "kind": "project",
+      "id": "uvixel"
+    },
+    {
+      "kind": "project",
+      "id": "siara"
+    },
+    {
+      "kind": "project",
+      "id": "rekatory"
+    },
+    {
+      "kind": "project",
+      "id": "inksight"
+    },
+    {
+      "kind": "project",
+      "id": "xymulate"
+    },
+    {
+      "kind": "project",
+      "id": "frequenora"
+    },
+    {
+      "kind": "project",
+      "id": "beantrix"
+    },
+    {
+      "kind": "project",
+      "id": "qala"
     }
   ],
   "showcasePublication": [
@@ -3126,8 +4976,8 @@
       "kind": "project",
       "id": "careerLens",
       "surface": "az",
-      "fingerprint": "sha256:4b15350f31f4e1728c32cd8b12320c5fee9621801c6c2f38a02890a087d3d3b4",
-      "presentationFingerprint": "sha256:6573ace152c4451ba02f939b5858024a9e6a43fda8ac875e37c1ac99d5d4599a"
+      "fingerprint": "sha256:4920ce2c053b69327d867b2203087e2521ddddbc6fde59a4f569c65eeb580bd2",
+      "presentationFingerprint": "sha256:06ca26d602f49207c2aebaff5b9db7048d07daf7ce4db03a0bdc461d15f6238d"
     },
     {
       "kind": "project",
@@ -3254,8 +5104,8 @@
       "kind": "project",
       "id": "ecosystemSkills",
       "surface": "az",
-      "fingerprint": "sha256:69fa64ef9c4942581e64239bd05d728ec9531998711d37ccb7646f4e0d517b97",
-      "presentationFingerprint": "sha256:4614f99cf3eaf4d29e099083f014ae90960ece8d1cf9e5fa624634788000bb60"
+      "fingerprint": "sha256:65494fab27093d10a4a659d1a81d237133a0272ebab281f7a2fe4ffa155c5a17",
+      "presentationFingerprint": "sha256:b69a0d37c8e61577fb10e84d9b92e9455ef31d4754e5fa40b5a983eeda27f4e4"
     },
     {
       "kind": "project",
@@ -3268,8 +5118,8 @@
       "kind": "project",
       "id": "fmMonorepo",
       "surface": "az",
-      "fingerprint": "sha256:c45806c2a2b2c34a90447372749635ede55db038ba6f56e118821a3ef490b7a4",
-      "presentationFingerprint": "sha256:53baa93d26d0268d3ed717ce0a067cc3a9d76be220be6688339e4155e033fefc"
+      "fingerprint": "sha256:8f1ca24ae902de70c93f6b9b7a15a14e4a1da2b183c711af2bb0875d9f8c9459",
+      "presentationFingerprint": "sha256:68d8ce4a7742843d0748ef228db543d7dc6537353fc48c718857ab65f9985b8d"
     },
     {
       "kind": "project",
@@ -3332,7 +5182,7 @@
       "id": "learning",
       "surface": "az",
       "fingerprint": "sha256:71e2f5d76d9ff89aacec08c48688348ee586eac367c90f4cd15246c36992c1d0",
-      "presentationFingerprint": "sha256:ac6c9e78e7c1180d064b93712c7a4d913ecf8adf73774a25d1e1734fc922bf0a"
+      "presentationFingerprint": "sha256:e892b5f06b1abb89dbc5da62f08aa2643230f910ca32e681a7fcd232250d38ba"
     },
     {
       "kind": "project",
@@ -3394,8 +5244,8 @@
       "kind": "project",
       "id": "scriptoria",
       "surface": "az",
-      "fingerprint": "sha256:fdcb93be104a1836bedea1ed3d020a6e6030f921fc074287392d0cd71dbd1931",
-      "presentationFingerprint": "sha256:fa6cc69db22fba23fe7bbb0ebea132dd3c63f32ad10d9008b71674a27df7143b"
+      "fingerprint": "sha256:3a1cc62d56f7914b089dbae8b9feac1a3e3e89772aefe013e93876e2043ef0ab",
+      "presentationFingerprint": "sha256:80fdb0b3ca097653e9a4511f9a2b130fa84e99a788a28d597d3b3812f3d19447"
     },
     {
       "kind": "project",
@@ -3451,7 +5301,7 @@
       "id": "watch",
       "surface": "az",
       "fingerprint": "sha256:2f78b5f53dbff78c313bca288bcf5b396a0de9cc833b7b363c2034e960bea8bc",
-      "presentationFingerprint": "sha256:b6d53d054a66aef86ce6d155511b9709ecfb734f59421c0aa80b50415ec70d2f"
+      "presentationFingerprint": "sha256:cef0dd28e489c7abbde97007b99015d2cb4bf9cddf1c7eef615c0922df436eea"
     },
     {
       "kind": "project",
@@ -3465,7 +5315,7 @@
       "id": "littleRoars",
       "surface": "az",
       "fingerprint": "sha256:6cb741a22297a96490da871b2bebfbd6970f305dd3ce78a14bd73c03ba661784",
-      "presentationFingerprint": "sha256:a1e48d69c559208997d34abf78668520ecbc010ae8184a4404ac9a51eff3cdf8"
+      "presentationFingerprint": "sha256:bb3f7d551c23ad78bad0755786666adb62043d450d44864dbfb0501eb07d8569"
     },
     {
       "kind": "project",
@@ -3478,21 +5328,8 @@
       "kind": "project",
       "id": "weddingVendorScraper",
       "surface": "az",
-      "fingerprint": "sha256:3c0f6998458ef617b3379a932667c4600bac1ee93a6ddad775a41a89b7d46c4f",
-      "presentationFingerprint": "sha256:09a72c4f53b2917294dc6c991de24cd6a74af822105dec59afd128748536c37b"
-    },
-    {
-      "kind": "concept",
-      "id": "forgebox",
-      "surface": "az",
-      "fields": [
-        "title",
-        "description.en",
-        "description.id",
-        "status"
-      ],
-      "fingerprint": "sha256:a29d71c50532c410f3390fa3ec7ee4243a99dab088af3948786d0eb0c6943e1a",
-      "presentationFingerprint": "sha256:a5d383e53980effe79980f742521129500100e6922b6d44f324c8afd1eb6078a"
+      "fingerprint": "sha256:1bc58f2e154cd9f0ce595ccfd6bc66d16cd15dfbe3933986ceb63f4598ad7e88",
+      "presentationFingerprint": "sha256:27dee65a5136854d285eddf059975a5b315aea456f868c8ef65ed09791b40d85"
     },
     {
       "kind": "project",
@@ -3506,27 +5343,14 @@
       "id": "momee",
       "surface": "az",
       "fingerprint": "sha256:affc191993992166c2949081b93e7371b51d74b66d5ab5a83a11a9bc6c48fc19",
-      "presentationFingerprint": "sha256:a36de7604f1b7440cd2e9f3040c2e5b2a64567365d6c75cf8071258dc3d06d6d"
-    },
-    {
-      "kind": "concept",
-      "id": "ohBabyGrow",
-      "surface": "az",
-      "fields": [
-        "title",
-        "description.en",
-        "description.id",
-        "status"
-      ],
-      "fingerprint": "sha256:09366966450ad27d4936ce861ac0fc66e9686393aa0a97722a44378c1445d411",
-      "presentationFingerprint": "sha256:fecfaa0bc2e791dd930c62184d06904a395bf8d4b533e864611c9c1aa526d0f4"
+      "presentationFingerprint": "sha256:e7899e60011382bf57b1e3a4abaffc09980a41fc0694b06eecb08f788dd2ab2f"
     },
     {
       "kind": "project",
       "id": "quibiq",
       "surface": "az",
       "fingerprint": "sha256:92c4d5ae82e3b18108678d89177d9fb288d51d2a8b5c78f6d087ce3e41caa24d",
-      "presentationFingerprint": "sha256:f95333b3489b33fb44fbb082dded87cf4ce0238774eba34820567018b79acd0c"
+      "presentationFingerprint": "sha256:1963f93dac6583a70b67d901855172eb18800bfadb6a83ea9c44854417701b60"
     },
     {
       "kind": "project",
@@ -3554,7 +5378,7 @@
       "id": "zketchly",
       "surface": "az",
       "fingerprint": "sha256:563c4440022802a73d90cf5802fd634731cbb6172a2d21f6067bb266d911ea28",
-      "presentationFingerprint": "sha256:0498e1ca326c5c6f14062cc5c17d0000929b1a15551c49e451b9901bec2d3423"
+      "presentationFingerprint": "sha256:0b0ea202b4b0548186db2c82ceb787402f2bddd23689d032b323b9e26fea35e0"
     },
     {
       "kind": "project",
@@ -3638,7 +5462,7 @@
       "id": "vynote",
       "surface": "az",
       "fingerprint": "sha256:f666e0cc3b4f21cf768ecc59308aeab680e384c7e5e3a4dd2fae9cf18cfe5b2d",
-      "presentationFingerprint": "sha256:ee51198ee90f9b6da69e921e1f109528e70b5b542802feef71e6bd4c5735b2d1"
+      "presentationFingerprint": "sha256:b4c8ae15c65dc165cfd73b2d891b1a1c55a608953d0321ddeff29e14e1174ef5"
     },
     {
       "kind": "project",
@@ -3659,28 +5483,259 @@
       "id": "kenali",
       "surface": "az",
       "fingerprint": "sha256:3cbd5b3948a5aa0a174284d3a1158df870c1315b8e3ce3fd94c5f2230b0be64c",
-      "presentationFingerprint": "sha256:783916f1bf08f7ad3af44252068c628d44e63379a33289338c00ff290190bb06"
+      "presentationFingerprint": "sha256:4bcfcece84eb171f6da27e35ef3675a6512d78ddfa229724df1d2623227f0438"
     },
     {
       "kind": "project",
       "id": "keranjoo",
       "surface": "az",
       "fingerprint": "sha256:3ea692c52a47afc2e10cc03d4366a3b9511e30a1f5029d9201e5e4621e03631c",
-      "presentationFingerprint": "sha256:482b80da50b729549901126dddb390f5156b0d20fdf9cfa54bfd68b26f01dc86"
+      "presentationFingerprint": "sha256:cbbc967b1ff5773d285dafe711eb8d60f5bacc59f0701719900893d635a99209"
     },
     {
       "kind": "project",
       "id": "urusaha",
       "surface": "az",
       "fingerprint": "sha256:faccc969b0b0fd3fcab49271d72cda197cbfce41626cf99343fba40d1a1bf0f0",
-      "presentationFingerprint": "sha256:8c8ebb32f54fcb52727b68422f2553bc1389c7bcf4af392bf51b5f87ebedae6d"
+      "presentationFingerprint": "sha256:d5ecc027852690598a8610b25cb7d0cb1e4e0fb4237ca2866fa469adb3e3ab80"
     },
     {
       "kind": "project",
       "id": "yunivisi",
       "surface": "az",
       "fingerprint": "sha256:c917efbcc70c595dabf382d9a748add0a9605316e0f828c98356d659413136e2",
-      "presentationFingerprint": "sha256:19d523c04e2bf29811227f1c8f0ffde98d2a594d6ab88b90d0734f5c28bdd970"
+      "presentationFingerprint": "sha256:441f39ceeca42cbfed1fdc2dad95b13a5f353ef8e5471c08867aa98a7a733274"
+    },
+    {
+      "kind": "project",
+      "id": "fmAuth",
+      "surface": "az",
+      "fingerprint": "sha256:14b9af79fd642d7001e4e3ece0328ef922f9cc73b48d70c079b010db49cf6608",
+      "presentationFingerprint": "sha256:455dcd86f6909b06da8249431f3c395d2317a470f11857d139618af6e50c2d2e"
+    },
+    {
+      "kind": "project",
+      "id": "fmMail",
+      "surface": "az",
+      "fingerprint": "sha256:397168874c983b7b206e76535f15f1b84ec85a429ce9bd6c09797c9b83788cf1",
+      "presentationFingerprint": "sha256:899238115d766a4e7d4df483c52b85bf2827539528feae6c7de9d7651c3deb26"
+    },
+    {
+      "kind": "project",
+      "id": "fmLogs",
+      "surface": "az",
+      "fingerprint": "sha256:f8cd96d3dbd97059788134f04e4f207e6b66ef6aaf9d603b0a68559542743dc2",
+      "presentationFingerprint": "sha256:39a6eb4fcb769b67589c95d691965f12bba2507ecc68ff57197ff4b9d813ac2d"
+    },
+    {
+      "kind": "project",
+      "id": "journigo",
+      "surface": "az",
+      "fingerprint": "sha256:c61d7a3c3c2e4bb4de723c485192a5090449da7bfe5bc88ff1cf846bd4960bae",
+      "presentationFingerprint": "sha256:e2b8b26a7420b3f25fbd29121b9aeeeb002b81f9d7c86e2812b3887d2fed51f4"
+    },
+    {
+      "kind": "project",
+      "id": "zentralynk",
+      "surface": "az",
+      "fingerprint": "sha256:b635dacd7d3b04d99aa9591e61d984d261a632c5349ecf859dc472758cb4836a",
+      "presentationFingerprint": "sha256:a26c57132c150154c4316e349501d3084064ffe6e48714e8189aebd2b0b0ee28"
+    },
+    {
+      "kind": "project",
+      "id": "reelfrym",
+      "surface": "az",
+      "fingerprint": "sha256:2ef2419d8dd41d89dbaa3cacf40c0c6b27f94e67fc6758a1242ee15411821d4b",
+      "presentationFingerprint": "sha256:30a75670439d6f55d9f4e1aa1d32fd135d747057408daa8e6ce306da754c9462"
+    },
+    {
+      "kind": "project",
+      "id": "relyxee",
+      "surface": "az",
+      "fingerprint": "sha256:5de226997aadda6b5d7610d24946a12e864c2c70eee605744043d8b2a6180d3b",
+      "presentationFingerprint": "sha256:120e4917de3a774321f45f9e59455683c59f479a1027b0fb82a9fc6eda0a1a31"
+    },
+    {
+      "kind": "project",
+      "id": "forgebox",
+      "surface": "az",
+      "fingerprint": "sha256:ac01e31b1ea2516c0eebf8e202c946a348360290bd1697b6472a0da2a25847d6",
+      "presentationFingerprint": "sha256:22581d29c3ccf1be38f5c44faeb6b747c07663a7e55f68575a69a44a0104a2c1"
+    },
+    {
+      "kind": "project",
+      "id": "ohBabyGrow",
+      "surface": "az",
+      "fingerprint": "sha256:26440f35ed39ca08065f04522204bcfecced1f88a91c09ee871e3c43022a4b15",
+      "presentationFingerprint": "sha256:028347b6852b77a95a44752b19a46f118bd8af456aa70b9b2fa058d3e6b7c762"
+    },
+    {
+      "kind": "project",
+      "id": "linstem",
+      "surface": "az",
+      "fingerprint": "sha256:2908635afef2cb76f5e986e4b5dad1caead67f252cb70683183770fde4476b5e",
+      "presentationFingerprint": "sha256:9f59f0a1365887c76a85eaefa7736a8175f62526ac7dc57dd30b7afb2c509600"
+    },
+    {
+      "kind": "project",
+      "id": "fmCode",
+      "surface": "az",
+      "fingerprint": "sha256:2690ecfd3b26f1005292678d7b71db5849ea1f2fd0b344666230d9a8e9c7c88a",
+      "presentationFingerprint": "sha256:3254b462e4f1e5aa496d40bec54c3dbeb731aa10cca64db09e1db279df8f7477"
+    },
+    {
+      "kind": "project",
+      "id": "qwikpad",
+      "surface": "az",
+      "fingerprint": "sha256:ed95925f2472a6b6fbbaaad274c5c4e6b0c79ac01db5d232fe37194a91dc74dd",
+      "presentationFingerprint": "sha256:59d084cd35efe7afc7d6e258d6689ee8fbcbc82efd898dca726d7bfd3b6725da"
+    },
+    {
+      "kind": "project",
+      "id": "wargamaya",
+      "surface": "az",
+      "fingerprint": "sha256:83153dec3dfd550b782a6ff1f0a4f5037ad6cb2a1940bd53ff4b930c0dbe7e0f",
+      "presentationFingerprint": "sha256:6bc2fb4dddb848e58dcc01d0b7d24c9080772c62c2ffe3a5db3941fb9c28c909"
+    },
+    {
+      "kind": "project",
+      "id": "interaya",
+      "surface": "az",
+      "fingerprint": "sha256:b6acd023cd841545ad564af30cee32a0e29edeec292a27797bb5d300ac8506d0",
+      "presentationFingerprint": "sha256:ac0bc706805f42e800647bac43a060bba2d99559b473b909f9828ca7cb8b72fc"
+    },
+    {
+      "kind": "project",
+      "id": "jejakara",
+      "surface": "az",
+      "fingerprint": "sha256:6b471f4be7b1f6cb8a3346b71bc6984c7d7eb63e3904f06d8b785f588eda237e",
+      "presentationFingerprint": "sha256:58e982597068a946be9184b0506495533c773a319a9e60c85060b6aa0e4ac4be"
+    },
+    {
+      "kind": "project",
+      "id": "vibecade",
+      "surface": "az",
+      "fingerprint": "sha256:9813ae435f1a69f013e04b27aca06954780b94df60d17ba81830819f8c13c89e",
+      "presentationFingerprint": "sha256:42d2d7a151095750bfc1d9a8b2df5d091b9526b5d1bbd9d3ab92647163bfd418"
+    },
+    {
+      "kind": "project",
+      "id": "ageOfMages",
+      "surface": "az",
+      "fingerprint": "sha256:8d529e8680a41934cc5a577c8075ad97409e40cf8df4905e084db3a431006051",
+      "presentationFingerprint": "sha256:2cd5f4a2afc6f108f43e8d4cdb002159194d44465952b5412f6ee6f908b84242"
+    },
+    {
+      "kind": "project",
+      "id": "aiLab",
+      "surface": "az",
+      "fingerprint": "sha256:4becdc470fb2b7414fb83cb24053394613d4a67cb97b4be1685ed533b6101b6a",
+      "presentationFingerprint": "sha256:47630c3551adcc540822e383456401629a20ee59270396023324cdb45ddb07d4"
+    },
+    {
+      "kind": "project",
+      "id": "dawai",
+      "surface": "az",
+      "fingerprint": "sha256:2ae3bf7ade3e7277d8424bf0773ee2f6750a70c688b5a704f1ca9d3222b9f582",
+      "presentationFingerprint": "sha256:e8043bccdc7f6ecf5abef6f135d104e2c20a60f3c1de6225e4515a9dd6d1e4df"
+    },
+    {
+      "kind": "project",
+      "id": "fmOrchestrator",
+      "surface": "az",
+      "fingerprint": "sha256:4d453fbe696daf1c07e91dacdff9dbb37059d3fddd95be5c8cdc40f6826d6d0e",
+      "presentationFingerprint": "sha256:777613d22f9168a9795e8c700db4d06447bc041f3aefc05f736b03fe24ad9493"
+    },
+    {
+      "kind": "project",
+      "id": "fmOs",
+      "surface": "az",
+      "fingerprint": "sha256:f2a90384621dd9af1a4e3ac497cdac8f4dbb2550d03dffa032ef73b65754f094",
+      "presentationFingerprint": "sha256:e3b24a92972ad72f667df040f686788ae7438163a844b9270d808b39c137c189"
+    },
+    {
+      "kind": "project",
+      "id": "xcess",
+      "surface": "az",
+      "fingerprint": "sha256:7584914d03ac911fa1dadd88da967f345fdf7b422c291859c99332ff686e87e3",
+      "presentationFingerprint": "sha256:51293c903a12ff85b11e37aa2dedcf2c506a500af7f57831254504371ab35b2a"
+    },
+    {
+      "kind": "project",
+      "id": "hexraft",
+      "surface": "az",
+      "fingerprint": "sha256:34268d962756293f7fa44bb57b739bb31ba2d3b5f06ed539cb52bc6688bd4d61",
+      "presentationFingerprint": "sha256:7326ccac142b5715758f59fec73c0e0b5d460d31b90d02eea6c9b1d57c445d81"
+    },
+    {
+      "kind": "project",
+      "id": "gemira",
+      "surface": "az",
+      "fingerprint": "sha256:a60a377c94aacfcbbb7798aae7bc239834bafb3317cda7cafc2e974ccb90da9d",
+      "presentationFingerprint": "sha256:66af18b7c461b3343d0f3e37454b890dc9c5104d3df5aea1ded6340c811eb1af"
+    },
+    {
+      "kind": "project",
+      "id": "yoreline",
+      "surface": "az",
+      "fingerprint": "sha256:877043e3bd98c410462b482423a6635a6d32487a51249cee5b46563962ddc75e",
+      "presentationFingerprint": "sha256:776b4904e134110f821a177a5e1e10b6b32fe8986839afc1d5e6de54bc350640"
+    },
+    {
+      "kind": "project",
+      "id": "uvixel",
+      "surface": "az",
+      "fingerprint": "sha256:a71e2fe09863d9ffdd95ed748af67ec3a75e7ba7fe7ed0c3a0fc4175723ed275",
+      "presentationFingerprint": "sha256:d0194eb6382d001a0aecce665f0cf2936bd5afbcef2f2a6b670116bbfa3018d3"
+    },
+    {
+      "kind": "project",
+      "id": "siara",
+      "surface": "az",
+      "fingerprint": "sha256:c38a1081147f02a12eae728686a5b50ab1a2e372dd551a38f62de81bda5f6daa",
+      "presentationFingerprint": "sha256:6baca53ca454910443f8cddf394646735625d4d952ab1220e9638f8af163e577"
+    },
+    {
+      "kind": "project",
+      "id": "rekatory",
+      "surface": "az",
+      "fingerprint": "sha256:b4e6c69c389111ffe98b2ab909c94d4c4d6926f82fd44b518c2ce96cee09984b",
+      "presentationFingerprint": "sha256:e5363e2a195344d3c1df882413ab56470a5808e2854d280c86641e2432881006"
+    },
+    {
+      "kind": "project",
+      "id": "inksight",
+      "surface": "az",
+      "fingerprint": "sha256:cd929d8eda7576f112713b483eea9cf2a62709f3302c9d9cb0e1c316f851a324",
+      "presentationFingerprint": "sha256:615b5aa4297f2256cd465a06402f4233ab4319b4d35b50f1d2a17d395f1c8a25"
+    },
+    {
+      "kind": "project",
+      "id": "xymulate",
+      "surface": "az",
+      "fingerprint": "sha256:d8fa168c5dd15b8ac948478eb13c65c3fbc13d51f59c605760c0e7d46bc61547",
+      "presentationFingerprint": "sha256:e5953a0c81b7c90fa1cc5af4bc1ca82a41973617897193b129bbe8431d487863"
+    },
+    {
+      "kind": "project",
+      "id": "frequenora",
+      "surface": "az",
+      "fingerprint": "sha256:a49f115cc1bf6fdf39dd9281d4cfc64c21e7f23692cd02a77f9c88be0e0a17cc",
+      "presentationFingerprint": "sha256:b74e0979f396de68fca414016320fdc0d1d6a00e1827ab17925d34ecd3d42342"
+    },
+    {
+      "kind": "project",
+      "id": "beantrix",
+      "surface": "az",
+      "fingerprint": "sha256:0e57b8c37cced386d8297b7bce09a7d97db35b66a2ad12f7c83f763c0f3a39c7",
+      "presentationFingerprint": "sha256:67891704e3f51073c7f8c90843a12dc38dba312ba50a9303c4b354c406d95a1e"
+    },
+    {
+      "kind": "project",
+      "id": "qala",
+      "surface": "az",
+      "fingerprint": "sha256:7971a1dfcfd2f1364a6b5ab7464fbd9b1cf688b843915581ac343e04c6688a12",
+      "presentationFingerprint": "sha256:6867e05bb5219431f09fa86497c89d8b79ec3054a43feb33ad4d4e97c1025ea1"
     }
   ],
   "showcaseEligibility": [
@@ -3752,13 +5807,7 @@
       "id": "weddingVendorScraper",
       "surface": "az",
       "listing": "hidden",
-      "fingerprint": "sha256:c6c1083fde3364f82ac2f85964ba16f0e570b5205dff0bfa50e7c066305ff321"
-    },
-    {
-      "kind": "concept",
-      "id": "forgebox",
-      "surface": "az",
-      "fingerprint": "sha256:145f306d0a24a9723cfe773ab57c20616d56f9d5ddf614c30f29aee9034819fb"
+      "fingerprint": "sha256:a447081d6416a78ab99c0223351df307e2df5e1261e8580943fd28c60a3e802f"
     },
     {
       "kind": "project",
@@ -3773,12 +5822,6 @@
       "surface": "az",
       "listing": "hidden",
       "fingerprint": "sha256:f2ac13f7184b17398ab04e2e3bdb6519e1749f0cf2401b084a3d554bddb6d393"
-    },
-    {
-      "kind": "concept",
-      "id": "ohBabyGrow",
-      "surface": "az",
-      "fingerprint": "sha256:54cdc1a3af67c44758a514913dd85c17d697e573fc03551014479b4696164f95"
     },
     {
       "kind": "project",
@@ -3940,6 +5983,600 @@
       "surface": "az",
       "listing": "hidden",
       "fingerprint": "sha256:ebd93e18be27b0694a626067c3631916e667ddd9b5cfd7de2af97114da1abfd5"
+    },
+    {
+      "kind": "project",
+      "id": "fmAuth",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:7fb25fae41a49d9d5d4715359e6306d7bf4fbf01a6713250d29108b8097ddb66"
+    },
+    {
+      "kind": "project",
+      "id": "fmMail",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:5f2fe41c15e95254e3ac4db793b9391edc2213317190edbf4785b7abddbff210"
+    },
+    {
+      "kind": "project",
+      "id": "fmLogs",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:927ce93f0915a84cb9a640626d3bb22b178dbba1047dd0d4323a6a6eb07739d7"
+    },
+    {
+      "kind": "project",
+      "id": "journigo",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:8f63bc8cf9b6b42fce298285ca45478b944a1b800388a572e42db0ef6cce2374"
+    },
+    {
+      "kind": "project",
+      "id": "zentralynk",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:47008e68cb164205673628c9180a58f39a65a74c21b6316200d3bad6892d1494"
+    },
+    {
+      "kind": "project",
+      "id": "reelfrym",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:5b4c00f7e79200949376dae508d10d96af31f79663ae94bdebd95df121fc6bac"
+    },
+    {
+      "kind": "project",
+      "id": "relyxee",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:280c4a23ead8edbaab0ad74beb42741ead94315bc9bfd98108a6b2e35ce6b016"
+    },
+    {
+      "kind": "project",
+      "id": "forgebox",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:70fab934097263aaa5ab7ec85d5fe1b1dcbc2486a33361cce886319040a8a061"
+    },
+    {
+      "kind": "project",
+      "id": "ohBabyGrow",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:b630afcbff52d5257de2b93bf0bef10cf3dc458e3966e0e3ddc30c885846b8b1"
+    },
+    {
+      "kind": "project",
+      "id": "linstem",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:8edb6ed4fad2a573c06221d15aea5e9358a6d687d9bfcf0adf668b43f88736b1"
+    },
+    {
+      "kind": "project",
+      "id": "fmCode",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:623135f1fd244116044468390aeb77850e4b50160c3336223421209941141d97"
+    },
+    {
+      "kind": "project",
+      "id": "qwikpad",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:cf264875363d819cdf517491e09c753c33c865b652f2b07f84c939f67cb74c07"
+    },
+    {
+      "kind": "project",
+      "id": "interaya",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:8e2c035ac9b363d40905085fd2a30eb142e38c4d5e956e75c8865dad7e152205"
+    },
+    {
+      "kind": "project",
+      "id": "jejakara",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:e6236807f1ed336e77918ec6e2ce1826ec2c313af15106ed6b9231952e1b5aa2"
+    },
+    {
+      "kind": "project",
+      "id": "vibecade",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:6a72c805595d8ea0a690d84becffdc308d6f56ff55350688e94c626e961ba78e"
+    },
+    {
+      "kind": "project",
+      "id": "ageOfMages",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:ef6678e6b0b7d9359003d1baf5e458bed32b7bf7f2c80d2f74a28995abe26553"
+    },
+    {
+      "kind": "project",
+      "id": "aiLab",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:fb66c9cd899093fdf15982f7ce1b7861dff0f19786d3af71da0edc438722f199"
+    },
+    {
+      "kind": "project",
+      "id": "dawai",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:388debc04911666563bb82e13dfe0b691759c8bed4cd98e7e11ee9d77b0c2374"
+    },
+    {
+      "kind": "project",
+      "id": "fmOrchestrator",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:533fe0ab348ffcbeaaa27581af433eeff5c0be33f7c02ff94aa6a27d0dfffd3f"
+    },
+    {
+      "kind": "project",
+      "id": "fmOs",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:c9d5a37e46fe738c58dbd4b69d656fa51dd18245248dbb2232a03687428a4d2b"
+    },
+    {
+      "kind": "project",
+      "id": "xcess",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:8cfadc6bd8e862004349e1b8a54534f9acfdb1038c189d225dc216c079fed1e8"
+    },
+    {
+      "kind": "project",
+      "id": "hexraft",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:a327696b30cefaa200345a0dd721536ec7607537e3bac73902fd6976a8df2576"
+    },
+    {
+      "kind": "project",
+      "id": "gemira",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:dbfe6fb2b46d0052351c6198dba5dd42630a50614c8e8f0b7b8d05beab17eb9a"
+    },
+    {
+      "kind": "project",
+      "id": "yoreline",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:1fd0d92dce22b924330b3a01e1b0d9bdf3c4012e1c8ac74d399d724d9f42ff1e"
+    },
+    {
+      "kind": "project",
+      "id": "uvixel",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:4ad98f40bb9a1074357175c016f0470928ca828bcd08e7574859be6bf31a8a4a"
+    },
+    {
+      "kind": "project",
+      "id": "siara",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:ff15884082c6d0e13372e22406f4a52e60fd6f09e62228339d07abe0f7f77019"
+    },
+    {
+      "kind": "project",
+      "id": "rekatory",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:7a70f971ee2fad06d178401177bc94914ff2db44fb52856b9ce44222a14eed8e"
+    },
+    {
+      "kind": "project",
+      "id": "inksight",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:d9b041724aba1a66830ab2cfb4a97bb2cb1c81a936ff6b925b19b49a0d4544c9"
+    },
+    {
+      "kind": "project",
+      "id": "xymulate",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:d66b1188e279dbd1d07239c602e006a99cfe58d16fa19fc5a54bc4d6bc21aca3"
+    },
+    {
+      "kind": "project",
+      "id": "frequenora",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:f492af05fae3381341fed1bb34f0d8424ba5daa85ec2cb2c42ed04fe33132283"
+    },
+    {
+      "kind": "project",
+      "id": "beantrix",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:ed97b800730d0de041210c86e756f7a1f66d3c318a3c6b48c812c2f05e46635c"
+    },
+    {
+      "kind": "project",
+      "id": "qala",
+      "surface": "az",
+      "listing": "hidden",
+      "fingerprint": "sha256:1fc0e82ae12202f5b4899631c9786f4abec4e9018eb13f0ea01a3414dcff1790"
+    }
+  ],
+  "websiteLinks": [
+    {
+      "id": "aiLab",
+      "action": "app"
+    },
+    {
+      "id": "beacon",
+      "action": "website"
+    },
+    {
+      "id": "blog",
+      "action": "website"
+    },
+    {
+      "id": "buddyChamp",
+      "action": "demo"
+    },
+    {
+      "id": "careerLens",
+      "action": "app"
+    },
+    {
+      "id": "codyssey",
+      "action": "website"
+    },
+    {
+      "id": "configEcosystem",
+      "action": "website"
+    },
+    {
+      "id": "courses",
+      "action": "website"
+    },
+    {
+      "id": "cssTricks",
+      "action": "website"
+    },
+    {
+      "id": "cv",
+      "action": "website"
+    },
+    {
+      "id": "dawai",
+      "action": "demo"
+    },
+    {
+      "id": "devtools",
+      "action": "app"
+    },
+    {
+      "id": "ecosystemAssets",
+      "action": "website"
+    },
+    {
+      "id": "ecosystemIdeas",
+      "action": "demo"
+    },
+    {
+      "id": "ecosystemSkills",
+      "action": "website"
+    },
+    {
+      "id": "fmAuth",
+      "action": "demo"
+    },
+    {
+      "id": "fmCode",
+      "action": "website"
+    },
+    {
+      "id": "fmLogs",
+      "action": "demo"
+    },
+    {
+      "id": "fmMail",
+      "action": "demo"
+    },
+    {
+      "id": "fmMonorepo",
+      "action": "website"
+    },
+    {
+      "id": "fmOrchestrator",
+      "action": "website"
+    },
+    {
+      "id": "fmOs",
+      "action": "app"
+    },
+    {
+      "id": "fmStudios",
+      "action": "demo"
+    },
+    {
+      "id": "foodieMap",
+      "action": "demo"
+    },
+    {
+      "id": "forgebox",
+      "action": "app"
+    },
+    {
+      "id": "frequenora",
+      "action": "demo"
+    },
+    {
+      "id": "frontendLab",
+      "action": "app"
+    },
+    {
+      "id": "games",
+      "action": "app"
+    },
+    {
+      "id": "gateway",
+      "action": "website"
+    },
+    {
+      "id": "gemira",
+      "action": "app"
+    },
+    {
+      "id": "havernia",
+      "action": "website"
+    },
+    {
+      "id": "hearthside",
+      "action": "demo"
+    },
+    {
+      "id": "ilyst",
+      "action": "app"
+    },
+    {
+      "id": "inksight",
+      "action": "website"
+    },
+    {
+      "id": "interaya",
+      "action": "demo"
+    },
+    {
+      "id": "inventory",
+      "action": "demo"
+    },
+    {
+      "id": "javascriptia",
+      "action": "app"
+    },
+    {
+      "id": "jejakara",
+      "action": "website"
+    },
+    {
+      "id": "journigo",
+      "action": "demo"
+    },
+    {
+      "id": "kenali",
+      "action": "demo"
+    },
+    {
+      "id": "keranjoo",
+      "action": "demo"
+    },
+    {
+      "id": "kodeStep",
+      "action": "app"
+    },
+    {
+      "id": "learning",
+      "action": "app"
+    },
+    {
+      "id": "links",
+      "action": "website"
+    },
+    {
+      "id": "linstem",
+      "action": "app"
+    },
+    {
+      "id": "littleRoars",
+      "action": "app"
+    },
+    {
+      "id": "momee",
+      "action": "demo"
+    },
+    {
+      "id": "neuran",
+      "action": "website"
+    },
+    {
+      "id": "nikahkuy",
+      "action": "demo"
+    },
+    {
+      "id": "nikahyuk",
+      "action": "website"
+    },
+    {
+      "id": "nikahyukPrototype",
+      "action": "demo"
+    },
+    {
+      "id": "ohBabyGrow",
+      "action": "website"
+    },
+    {
+      "id": "orynth",
+      "action": "website"
+    },
+    {
+      "id": "pageLayr",
+      "action": "app"
+    },
+    {
+      "id": "platformLab",
+      "action": "website"
+    },
+    {
+      "id": "playdeck",
+      "action": "app"
+    },
+    {
+      "id": "playground",
+      "action": "website"
+    },
+    {
+      "id": "playnest",
+      "action": "app"
+    },
+    {
+      "id": "projects",
+      "action": "app"
+    },
+    {
+      "id": "quibiq",
+      "action": "demo"
+    },
+    {
+      "id": "quillio",
+      "action": "website"
+    },
+    {
+      "id": "qwikpad",
+      "action": "app"
+    },
+    {
+      "id": "reelfrym",
+      "action": "app"
+    },
+    {
+      "id": "rekatory",
+      "action": "app"
+    },
+    {
+      "id": "relyxee",
+      "action": "app"
+    },
+    {
+      "id": "roadmap",
+      "action": "app"
+    },
+    {
+      "id": "scriptoria",
+      "action": "demo"
+    },
+    {
+      "id": "securityLab",
+      "action": "app"
+    },
+    {
+      "id": "siara",
+      "action": "website"
+    },
+    {
+      "id": "support",
+      "action": "website"
+    },
+    {
+      "id": "tcgHub",
+      "action": "demo"
+    },
+    {
+      "id": "templates",
+      "action": "website"
+    },
+    {
+      "id": "tinyverse",
+      "action": "app"
+    },
+    {
+      "id": "tools",
+      "action": "app"
+    },
+    {
+      "id": "urchinRelay",
+      "action": "demo"
+    },
+    {
+      "id": "urusaha",
+      "action": "demo"
+    },
+    {
+      "id": "uvixel",
+      "action": "app"
+    },
+    {
+      "id": "vaults",
+      "action": "app"
+    },
+    {
+      "id": "vibecade",
+      "action": "app"
+    },
+    {
+      "id": "vynote",
+      "action": "website"
+    },
+    {
+      "id": "wargamaya",
+      "action": "website"
+    },
+    {
+      "id": "watch",
+      "action": "app"
+    },
+    {
+      "id": "weddingVendorScraper",
+      "action": "website"
+    },
+    {
+      "id": "xpenz",
+      "action": "app"
+    },
+    {
+      "id": "xymulate",
+      "action": "demo"
+    },
+    {
+      "id": "xyz",
+      "action": "app"
+    },
+    {
+      "id": "yoreline",
+      "action": "app"
+    },
+    {
+      "id": "yourSpace",
+      "action": "app"
+    },
+    {
+      "id": "yunivisi",
+      "action": "demo"
+    },
+    {
+      "id": "zentralynk",
+      "action": "demo"
+    },
+    {
+      "id": "zevorama",
+      "action": "website"
+    },
+    {
+      "id": "zketchly",
+      "action": "app"
     }
   ]
 }

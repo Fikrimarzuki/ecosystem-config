@@ -1,0 +1,40 @@
+{
+  "id": "ohBabyGrow",
+  "name": "Oh Baby Grow",
+  "status": "active",
+  "listing": "hidden",
+  "destination": "products",
+  "repository": "app-oh-baby-grow",
+  "repositoryVisibility": "private",
+  "deployments": {
+    "main": {
+      "name": "oh-baby-grow",
+      "subdomain": "ohbabygrow"
+    }
+  },
+  "tagline": {
+    "en": "Learn together. Grow together.",
+    "id": "Belajar bersama. Tumbuh bersama."
+  },
+  "description": {
+    "en": "A local-first, bilingual app for parents of children aged 0–36 months: growth records on WHO standard charts, 127 milestone observations, 21 guides, 35 play activities, a photo journal and in-app reminders, stored on your device. For learning and observation, not medical diagnosis. Independent medical and translation reviews are pending, so the public site shows only an informational landing page; the full app is an access-protected preview.",
+    "id": "Aplikasi dwibahasa yang mengutamakan penyimpanan lokal untuk orang tua anak usia 0–36 bulan: catatan pertumbuhan pada grafik standar WHO, 127 pengamatan tonggak perkembangan, 21 panduan, 35 aktivitas bermain, jurnal foto, dan pengingat dalam aplikasi, disimpan di perangkat Anda. Untuk belajar dan mengamati, bukan diagnosis medis. Tinjauan medis dan terjemahan independen masih menunggu, sehingga situs publik hanya menampilkan halaman pengantar; aplikasi lengkap berupa pratinjau dengan akses terbatas."
+  },
+  "technologies": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "IndexedDB",
+    "Tailwind CSS",
+    "Dexie"
+  ],
+  "tags": [
+    "baby-tracking",
+    "parenting-education",
+    "local-first",
+    "pwa"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/ohBabyGrow/thumbnail.webp"
+  }
+}

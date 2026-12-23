@@ -12,6 +12,15 @@
       "subdomain": "kodestep"
     }
   },
+  "technologies": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS",
+    "React Router",
+    "CodeMirror",
+    "PWA"
+  ],
   "assets": {
     "thumbnail": "assets/projects/kodeStep/thumbnail.webp"
   }

@@ -1,0 +1,47 @@
+{
+  "id": "xymulate",
+  "name": "Xymulate",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "tools",
+  "repository": "app-xymulate",
+  "repositoryVisibility": "private",
+  "tagline": {
+    "en": "Beyond physical devices.",
+    "id": "Melampaui perangkat fisik."
+  },
+  "description": {
+    "en": "A local-first workspace in the browser for testing apps on virtual devices, in early development. It inspects APK files and shows compatibility estimates (estimates, not runs), keeps generic virtual-device profiles and sessions, and previews websites in phone, tablet and laptop frames, in English and Indonesian. Real Android 17 runs in a third-party open-source WebAssembly engine that Xymulate neither bundles nor hosts. With that engine running on the user's own computer (its local host is not published yet) and a Chromium-based browser, Android runs inside the workspace as an experimental feature: apps are installed, opened and managed through a restricted bridge, and the whole phone can be saved and continued. Otherwise the engine opens in its own window. It is not a complete device emulator: iOS, desktop and wearables are planned, and no physical device has been tested.",
+    "id": "Ruang kerja local-first di browser untuk menguji aplikasi pada perangkat virtual, dalam tahap awal pengembangan. Ia memeriksa berkas APK dan menampilkan estimasi kompatibilitas (estimasi, bukan hasil menjalankan), menyimpan profil perangkat virtual generik beserta sesinya, dan menampilkan pratinjau situs web dalam bingkai ponsel, tablet, dan laptop, dalam bahasa Inggris dan Indonesia. Android 17 yang sebenarnya berjalan di mesin WebAssembly sumber terbuka pihak ketiga yang tidak dibundel maupun di-host oleh Xymulate. Dengan mesin itu berjalan di komputer pengguna sendiri (host lokalnya belum dipublikasikan) dan browser berbasis Chromium, Android berjalan di dalam ruang kerja sebagai fitur eksperimental: aplikasi dipasang, dibuka, dan dikelola melalui jembatan terbatas, dan seluruh ponsel dapat disimpan lalu dilanjutkan. Selain itu, mesin terbuka di jendelanya sendiri. Ini bukan emulator perangkat yang lengkap: iOS, desktop, dan perangkat wearable masih direncanakan, dan belum ada perangkat fisik yang diuji."
+  },
+  "deployments": {
+    "main": {
+      "name": "xymulate",
+      "subdomain": "xymulate"
+    }
+  },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Zustand",
+    "Dexie",
+    "IndexedDB",
+    "OPFS",
+    "Web Workers",
+    "PWA"
+  ],
+  "tags": [
+    "android",
+    "device-testing",
+    "web-preview",
+    "local-first",
+    "pwa",
+    "in-development"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/xymulate/thumbnail.webp"
+  }
+}

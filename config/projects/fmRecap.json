@@ -1,0 +1,16 @@
+{
+  "id": "fmRecap",
+  "name": "FM Recap",
+  "status": "active",
+  "lifecycle": "planned",
+  "listing": "hidden",
+  "destination": "tools",
+  "description": {
+    "en": "A planned, playful animated retrospective of the FM Work ecosystem. It is an idea only: no repository, code or website exists yet, and the tooling has not been chosen.",
+    "id": "Retrospektif animasi yang menyenangkan untuk ekosistem FM Work, masih direncanakan. Baru berupa gagasan: belum ada repositori, kode, atau situs web, dan perangkat yang akan dipakai belum dipilih."
+  },
+  "tags": [
+    "planned",
+    "retrospective"
+  ]
+}

@@ -365,3 +365,59 @@ Both thumbnails were replaced with unaltered captures of the deployed, redesigne
 
 Paths are unchanged, so source fingerprints and eligibility are unchanged. The official review path re-issued exactly two presentation
 fingerprints (`configEcosystem` `656c117e…` → `4b782730…`; `ecosystemAssets` `57189039…` → `abe5c70e…`). Totals stay 74 / 74 / 37.
+
+## A–Z technology approvals (website only)
+
+The owner asked for visitors to be able to find projects by their technology stack (EC-UX1.1, 2026-12-01). A hidden project's A–Z grant publishes no technologies, so they have their own approval: [site/az-technology-approvals.json](../site/az-technology-approvals.json), one entry per project with the exact names selected.
+
+It applies to the A–Z Showcase of the Ecosystem Config website only. Project records, the Registry, the Blueprint, the generated registry and Gateway are unchanged, and no existing grant was re-issued.
+
+**Why it is not part of the registry.** The project grant has no technology field, and Gateway validates the registry against its own copy of the schemas, which reject unknown fields. Moving these approvals into the registry needs a matching Gateway change released first.
+
+**What each approval binds.** Project id, name, listing and the exact selected names. It publishes only while the project has an A–Z entry and is hidden, and every selected name is still in its record. Anything else publishes nothing and fails `pnpm test`. A technology added to a record later stays unpublished until reviewed.
+
+**Reviewing one.** Check the names against the project's own code, then print the candidate and add it by hand:
+
+```sh
+node scripts/review-showcase-technologies.mjs config/production.json /tmp/candidate.json
+```
+
+where the candidate is `{"id": "<project>", "technologies": ["Exact", "Names"]}`. The helper never writes.
+
+**Approvals.** 52 hidden projects (40 in EC-UX1.1 and 12 in EC-UX1.5, less Wargamaya, which became public, plus AI Lab in EC-UX1.6), each name confirmed in that project's code. A name is listed only when the project declares it and also uses it (an import, a framework configuration, or a file such as `project.godot`); development-only tools (linters, test runners), optional or unused packages, and planned technologies are not listed. Orynth's Godot, recorded from a teaser, was verified against its repository (a Godot 4 project with GDScript) and approved. Withheld: Developer Roadmap, a public repository of learning notes and exercises in many languages, which has no single stack to show. Projects with no technologies in their record are unaffected. Career-derived entries keep their own grants.
+
+**Completing stacks (EC-UX1.5).** 41 project records gained technologies; 29 of them are publicly listed, so the registry now shows them on those records too (the registry shows a public project's technologies whenever its record has them). Nothing but `technologies` changed in any record, no grant or fingerprint changed, and Gateway's published output is identical with and without them, so no Gateway change is needed for the stacks to take effect. To add a name later, add it to the record and, for a hidden project, review it with the helper above; the website does not publish it until then.
+
+## EC-UX1.2 and EC-UX1.3 — Scriptoria (2026-12-01)
+
+The owner confirmed Scriptoria's public website and then its final identity. The existing record gained its deployment, an EN/ID summary and its first thumbnail, and moved from Paused to **Active**, in development (`lifecycle: in-progress`). Name, ID, category, planet membership and private repository are unchanged; the current game title, Scriptoria: Debug Protocol, opens the summary. The link is offered as **View demo**.
+
+Only Scriptoria's grant was re-issued with the review helper (source `fdcb93be…` → `3a1cc62d…`, presentation `fa6cc69d…` → `80fdb0b3…`).
+
+| Thumbnail field | Value |
+| --- | --- |
+| Source | `scriptoria.fikrimarzuki.work`, the website's own playable **Target Protocol** practice range with one Bug locked and its question showing |
+| Not shown | The main game. The image carries its own "Target Protocol" title, and the summary says the range is separate from the main game |
+| Capture | 1280×720, English, signed out, no stored data, unaltered; WebP quality 82, 58,102 bytes |
+| SHA-256 | `12a43065b4d0369a59b8ed83d5303a4ea95cbc30014b2a912b0ae5e4a065cc5b` |
+
+**Release together.** The presentation fingerprint was computed with Gateway's updated copy. Publish this repository first, then Gateway with that copy and a snapshot of the published revision. In between, a Gateway build of either old combination fails closed and the previous deployment stays live.
+
+## EC-UX1.6 — AI Lab (2026-12-03)
+
+AI Lab (`aiLab`, repository `lab-ai`, private) was registered as a hidden Labs project, Active and in development, and approved for Gateway Projects and A–Z. It joins no planet. It is a separate record from the AI Session Manager assessment in Career, which is unchanged.
+
+Verified against the project's source, its static export and the live website: 11 schools, 79 lessons in each of English and Indonesian, five introductory experiments, and learning progress in IndexedDB through Dexie. **Offline use is not claimed.** The repository generates a service worker after the export, but `https://ai.fikrimarzuki.work/sw.js` returned 404 on 2026-12-03, so the public site does not work offline. Add the claim only after that file is served, which re-approves the presentation fingerprint.
+
+One membership, one eligibility decision (hidden) and one project grant were appended with the review helpers, using Gateway's catalog presentation and artwork digest. Before writing, that pipeline reproduced all 83 existing grants that have a catalog card (Quibiq is A–Z only and was not recomputed). The website link is **Open app**. One A–Z technology approval covers Next.js, React, TypeScript, Tailwind CSS, Dexie, IndexedDB and KaTeX.
+
+| Thumbnail field | Value |
+| --- | --- |
+| Path | `assets/projects/aiLab/thumbnail.webp` |
+| Source | `ai.fikrimarzuki.work/en/`, the live home page in the light appearance |
+| Capture | 1280×720, fresh browser profile with no stored data, unaltered; WebP quality 82, 35,024 bytes |
+| SHA-256 | `d5256399249d16256bdbfae43b5144b641770c9bcfc94ffe3637ceaaf1e64cd1` |
+
+Totals: 86 projects, 90 A–Z memberships and grants, 52 eligibility decisions, 52 technology approvals.
+
+**Release together.** Publish this repository first, then Gateway with its policy change and a snapshot of the published revision. A Gateway build that reads the new registry with the previous policy fails closed (AI Lab has no catalog presentation), and its previous deployment stays live.

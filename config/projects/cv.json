@@ -12,6 +12,15 @@
       "subdomain": "cv"
     }
   },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "styled-components",
+    "Framer Motion",
+    "next-intl"
+  ],
   "assets": {
     "icon": "assets/projects/cv/icon.png",
     "thumbnail": "assets/projects/cv/thumbnail.webp"

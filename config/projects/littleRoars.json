@@ -16,6 +16,19 @@
     "en": "Little Roars. Big Adventures. Your Voice!",
     "id": "Auman Kecil. Petualangan Besar. Suaramu!"
   },
+  "description": {
+    "en": "A voice-based animal collecting game for young children, in personal beta preparation: find hiding animals, solve a short puzzle with each, then record your own voice as its roar. The collection has 20 animals across six adventure worlds, a zoo with seven habitats to arrange, an animal circus and a Guess That Roar! game. Recordings stay in the browser. English and Indonesian; not yet tested on real phones or reviewed by a native Indonesian speaker, and the art is temporary.",
+    "id": "Permainan mengoleksi hewan berbasis suara untuk anak kecil, dalam persiapan uji beta pribadi: temukan hewan yang bersembunyi, selesaikan teka-teki singkat bersamanya, lalu rekam suaramu sendiri sebagai auman hewan itu. Koleksinya berisi 20 hewan di enam dunia petualangan, kebun binatang dengan tujuh habitat yang bisa ditata, sirkus hewan, dan permainan Tebak Suaranya!. Rekaman tersimpan di peramban. Tersedia dalam bahasa Inggris dan Indonesia; belum diuji di ponsel sungguhan atau ditinjau penutur asli bahasa Indonesia, dan gambarnya masih sementara."
+  },
+  "technologies": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS",
+    "Phaser",
+    "IndexedDB",
+    "Web Audio API"
+  ],
   "assets": {
     "thumbnail": "assets/projects/littleRoars/thumbnail.webp"
   }

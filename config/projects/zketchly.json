@@ -17,8 +17,8 @@
     "id": "Bentuk ide. Hubungkan semuanya."
   },
   "description": {
-    "en": "A local-first visual workspace for diagrams, ERDs, mind maps, documents and whiteboards that stay connected.",
-    "id": "Ruang kerja visual berbasis lokal untuk diagram, ERD, peta pikiran, dokumen, dan papan tulis yang saling terhubung."
+    "en": "A local-first visual workspace for flowcharts, mind maps, ERDs and architecture diagrams, rich-text documents and whiteboards that stay connected through live embeds and links. It is frontend only: there is no account, work is saved in the browser, and backups are manual files with recovery for unsaved edits. English and Indonesian, Light and Dark. No sync or image export yet, and not tested on physical phones.",
+    "id": "Ruang kerja visual berbasis lokal untuk diagram alur, peta pikiran, ERD, diagram arsitektur, dokumen teks kaya, dan papan tulis yang tetap terhubung lewat sematan dan tautan langsung. Hanya sisi depan: tanpa akun, pekerjaan tersimpan di peramban, cadangan berupa berkas manual, dan ada pemulihan untuk suntingan yang belum tersimpan. Tersedia dalam bahasa Inggris dan Indonesia, mode Terang dan Gelap. Belum ada sinkronisasi atau ekspor gambar, dan belum diuji di ponsel sungguhan."
   },
   "technologies": [
     "React",
@@ -27,7 +27,11 @@
     "Tailwind CSS",
     "IndexedDB",
     "React Flow",
-    "Tiptap"
+    "Tiptap",
+    "Dexie",
+    "Zustand",
+    "Zod",
+    "React Router"
   ],
   "assets": {
     "thumbnail": "assets/projects/zketchly/thumbnail.webp"

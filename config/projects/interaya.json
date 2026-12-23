@@ -1,0 +1,42 @@
+{
+  "id": "interaya",
+  "name": "Interaya CRM",
+  "status": "active",
+  "listing": "hidden",
+  "destination": "platforms",
+  "repository": "web-interaya",
+  "repositoryVisibility": "private",
+  "deployments": {
+    "main": {
+      "name": "interaya",
+      "subdomain": "interaya"
+    }
+  },
+  "tagline": {
+    "en": "Every interaction, connected.",
+    "id": "Setiap interaksi, saling terhubung."
+  },
+  "description": {
+    "en": "A local-first all-in-one CRM showcase with Customer 360, sales, marketing, support, automation and analytics in one workspace, with data kept in your browser. Email sending, campaign engagement and customer replies are simulated, with no account or sync.",
+    "id": "Showcase CRM local-first serbaguna dengan Customer 360, penjualan, pemasaran, dukungan, otomatisasi, dan analitik dalam satu ruang kerja, dengan data tersimpan di browser. Pengiriman email, interaksi kampanye, dan balasan pelanggan hanya simulasi, tanpa akun atau sinkronisasi."
+  },
+  "technologies": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS",
+    "Zustand",
+    "Dexie",
+    "IndexedDB",
+    "PWA"
+  ],
+  "tags": [
+    "crm",
+    "local-first",
+    "portfolio",
+    "browser-demo"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/interaya/thumbnail.webp"
+  }
+}

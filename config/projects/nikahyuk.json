@@ -12,6 +12,13 @@
       "subdomain": "nikahyuk"
     }
   },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "next-intl"
+  ],
   "assets": {
     "thumbnail": "assets/projects/nikahyuk/thumbnail.webp"
   }

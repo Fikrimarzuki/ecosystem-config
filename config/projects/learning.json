@@ -12,6 +12,23 @@
       "subdomain": "learn"
     }
   },
+  "tagline": {
+    "en": "English, one step at a time.",
+    "id": "Bahasa Inggris, selangkah demi selangkah."
+  },
+  "description": {
+    "en": "A local-first English learning site with no account and no server: five learning paths, 15 grammar lessons, 110 flashcard words in 8 decks with spaced review, six games, six branching conversations, five listening exercises, 17 writing tasks and one IELTS Reading practice set. Up to eight local profiles each get a daily plan built from their own progress, and the site installs as an app. Progress stays in the browser; the content is authored and not yet reviewed by a teacher, writing feedback is rule-based, and installed use on real phones is not yet tested.",
+    "id": "Situs belajar bahasa Inggris berbasis lokal tanpa akun dan tanpa server: lima jalur belajar, 15 pelajaran tata bahasa, 110 kata kartu belajar dalam 8 dek dengan pengulangan berjarak, enam permainan, enam percakapan bercabang, lima latihan menyimak, 17 tugas menulis, dan satu set latihan IELTS Reading. Hingga delapan profil lokal masing-masing mendapat rencana harian dari kemajuannya sendiri, dan situs dapat dipasang sebagai aplikasi. Kemajuan tersimpan di peramban; materi ditulis sendiri dan belum ditinjau guru, umpan balik menulis berbasis aturan, dan pemakaian terpasang di ponsel sungguhan belum diuji."
+  },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "IndexedDB",
+    "PWA",
+    "Zod"
+  ],
   "assets": {
     "thumbnail": "assets/projects/learning/thumbnail.webp"
   }

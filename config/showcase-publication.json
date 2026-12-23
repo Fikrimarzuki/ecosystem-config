@@ -19,8 +19,8 @@
     "kind": "project",
     "id": "careerLens",
     "surface": "az",
-    "fingerprint": "sha256:4b15350f31f4e1728c32cd8b12320c5fee9621801c6c2f38a02890a087d3d3b4",
-    "presentationFingerprint": "sha256:6573ace152c4451ba02f939b5858024a9e6a43fda8ac875e37c1ac99d5d4599a"
+    "fingerprint": "sha256:4920ce2c053b69327d867b2203087e2521ddddbc6fde59a4f569c65eeb580bd2",
+    "presentationFingerprint": "sha256:06ca26d602f49207c2aebaff5b9db7048d07daf7ce4db03a0bdc461d15f6238d"
   },
   {
     "kind": "project",
@@ -147,8 +147,8 @@
     "kind": "project",
     "id": "ecosystemSkills",
     "surface": "az",
-    "fingerprint": "sha256:69fa64ef9c4942581e64239bd05d728ec9531998711d37ccb7646f4e0d517b97",
-    "presentationFingerprint": "sha256:4614f99cf3eaf4d29e099083f014ae90960ece8d1cf9e5fa624634788000bb60"
+    "fingerprint": "sha256:65494fab27093d10a4a659d1a81d237133a0272ebab281f7a2fe4ffa155c5a17",
+    "presentationFingerprint": "sha256:b69a0d37c8e61577fb10e84d9b92e9455ef31d4754e5fa40b5a983eeda27f4e4"
   },
   {
     "kind": "project",
@@ -161,8 +161,8 @@
     "kind": "project",
     "id": "fmMonorepo",
     "surface": "az",
-    "fingerprint": "sha256:c45806c2a2b2c34a90447372749635ede55db038ba6f56e118821a3ef490b7a4",
-    "presentationFingerprint": "sha256:53baa93d26d0268d3ed717ce0a067cc3a9d76be220be6688339e4155e033fefc"
+    "fingerprint": "sha256:8f1ca24ae902de70c93f6b9b7a15a14e4a1da2b183c711af2bb0875d9f8c9459",
+    "presentationFingerprint": "sha256:68d8ce4a7742843d0748ef228db543d7dc6537353fc48c718857ab65f9985b8d"
   },
   {
     "kind": "project",
@@ -225,7 +225,7 @@
     "id": "learning",
     "surface": "az",
     "fingerprint": "sha256:71e2f5d76d9ff89aacec08c48688348ee586eac367c90f4cd15246c36992c1d0",
-    "presentationFingerprint": "sha256:ac6c9e78e7c1180d064b93712c7a4d913ecf8adf73774a25d1e1734fc922bf0a"
+    "presentationFingerprint": "sha256:e892b5f06b1abb89dbc5da62f08aa2643230f910ca32e681a7fcd232250d38ba"
   },
   {
     "kind": "project",
@@ -287,8 +287,8 @@
     "kind": "project",
     "id": "scriptoria",
     "surface": "az",
-    "fingerprint": "sha256:fdcb93be104a1836bedea1ed3d020a6e6030f921fc074287392d0cd71dbd1931",
-    "presentationFingerprint": "sha256:fa6cc69db22fba23fe7bbb0ebea132dd3c63f32ad10d9008b71674a27df7143b"
+    "fingerprint": "sha256:3a1cc62d56f7914b089dbae8b9feac1a3e3e89772aefe013e93876e2043ef0ab",
+    "presentationFingerprint": "sha256:80fdb0b3ca097653e9a4511f9a2b130fa84e99a788a28d597d3b3812f3d19447"
   },
   {
     "kind": "project",
@@ -344,7 +344,7 @@
     "id": "watch",
     "surface": "az",
     "fingerprint": "sha256:2f78b5f53dbff78c313bca288bcf5b396a0de9cc833b7b363c2034e960bea8bc",
-    "presentationFingerprint": "sha256:b6d53d054a66aef86ce6d155511b9709ecfb734f59421c0aa80b50415ec70d2f"
+    "presentationFingerprint": "sha256:cef0dd28e489c7abbde97007b99015d2cb4bf9cddf1c7eef615c0922df436eea"
   },
   {
     "kind": "project",
@@ -358,7 +358,7 @@
     "id": "littleRoars",
     "surface": "az",
     "fingerprint": "sha256:6cb741a22297a96490da871b2bebfbd6970f305dd3ce78a14bd73c03ba661784",
-    "presentationFingerprint": "sha256:a1e48d69c559208997d34abf78668520ecbc010ae8184a4404ac9a51eff3cdf8"
+    "presentationFingerprint": "sha256:bb3f7d551c23ad78bad0755786666adb62043d450d44864dbfb0501eb07d8569"
   },
   {
     "kind": "project",
@@ -371,21 +371,8 @@
     "kind": "project",
     "id": "weddingVendorScraper",
     "surface": "az",
-    "fingerprint": "sha256:3c0f6998458ef617b3379a932667c4600bac1ee93a6ddad775a41a89b7d46c4f",
-    "presentationFingerprint": "sha256:09a72c4f53b2917294dc6c991de24cd6a74af822105dec59afd128748536c37b"
-  },
-  {
-    "kind": "concept",
-    "id": "forgebox",
-    "surface": "az",
-    "fields": [
-      "title",
-      "description.en",
-      "description.id",
-      "status"
-    ],
-    "fingerprint": "sha256:a29d71c50532c410f3390fa3ec7ee4243a99dab088af3948786d0eb0c6943e1a",
-    "presentationFingerprint": "sha256:a5d383e53980effe79980f742521129500100e6922b6d44f324c8afd1eb6078a"
+    "fingerprint": "sha256:1bc58f2e154cd9f0ce595ccfd6bc66d16cd15dfbe3933986ceb63f4598ad7e88",
+    "presentationFingerprint": "sha256:27dee65a5136854d285eddf059975a5b315aea456f868c8ef65ed09791b40d85"
   },
   {
     "kind": "project",
@@ -399,27 +386,14 @@
     "id": "momee",
     "surface": "az",
     "fingerprint": "sha256:affc191993992166c2949081b93e7371b51d74b66d5ab5a83a11a9bc6c48fc19",
-    "presentationFingerprint": "sha256:a36de7604f1b7440cd2e9f3040c2e5b2a64567365d6c75cf8071258dc3d06d6d"
-  },
-  {
-    "kind": "concept",
-    "id": "ohBabyGrow",
-    "surface": "az",
-    "fields": [
-      "title",
-      "description.en",
-      "description.id",
-      "status"
-    ],
-    "fingerprint": "sha256:09366966450ad27d4936ce861ac0fc66e9686393aa0a97722a44378c1445d411",
-    "presentationFingerprint": "sha256:fecfaa0bc2e791dd930c62184d06904a395bf8d4b533e864611c9c1aa526d0f4"
+    "presentationFingerprint": "sha256:e7899e60011382bf57b1e3a4abaffc09980a41fc0694b06eecb08f788dd2ab2f"
   },
   {
     "kind": "project",
     "id": "quibiq",
     "surface": "az",
     "fingerprint": "sha256:92c4d5ae82e3b18108678d89177d9fb288d51d2a8b5c78f6d087ce3e41caa24d",
-    "presentationFingerprint": "sha256:f95333b3489b33fb44fbb082dded87cf4ce0238774eba34820567018b79acd0c"
+    "presentationFingerprint": "sha256:1963f93dac6583a70b67d901855172eb18800bfadb6a83ea9c44854417701b60"
   },
   {
     "kind": "project",
@@ -447,7 +421,7 @@
     "id": "zketchly",
     "surface": "az",
     "fingerprint": "sha256:563c4440022802a73d90cf5802fd634731cbb6172a2d21f6067bb266d911ea28",
-    "presentationFingerprint": "sha256:0498e1ca326c5c6f14062cc5c17d0000929b1a15551c49e451b9901bec2d3423"
+    "presentationFingerprint": "sha256:0b0ea202b4b0548186db2c82ceb787402f2bddd23689d032b323b9e26fea35e0"
   },
   {
     "kind": "project",
@@ -531,7 +505,7 @@
     "id": "vynote",
     "surface": "az",
     "fingerprint": "sha256:f666e0cc3b4f21cf768ecc59308aeab680e384c7e5e3a4dd2fae9cf18cfe5b2d",
-    "presentationFingerprint": "sha256:ee51198ee90f9b6da69e921e1f109528e70b5b542802feef71e6bd4c5735b2d1"
+    "presentationFingerprint": "sha256:b4c8ae15c65dc165cfd73b2d891b1a1c55a608953d0321ddeff29e14e1174ef5"
   },
   {
     "kind": "project",
@@ -552,27 +526,258 @@
     "id": "kenali",
     "surface": "az",
     "fingerprint": "sha256:3cbd5b3948a5aa0a174284d3a1158df870c1315b8e3ce3fd94c5f2230b0be64c",
-    "presentationFingerprint": "sha256:783916f1bf08f7ad3af44252068c628d44e63379a33289338c00ff290190bb06"
+    "presentationFingerprint": "sha256:4bcfcece84eb171f6da27e35ef3675a6512d78ddfa229724df1d2623227f0438"
   },
   {
     "kind": "project",
     "id": "keranjoo",
     "surface": "az",
     "fingerprint": "sha256:3ea692c52a47afc2e10cc03d4366a3b9511e30a1f5029d9201e5e4621e03631c",
-    "presentationFingerprint": "sha256:482b80da50b729549901126dddb390f5156b0d20fdf9cfa54bfd68b26f01dc86"
+    "presentationFingerprint": "sha256:cbbc967b1ff5773d285dafe711eb8d60f5bacc59f0701719900893d635a99209"
   },
   {
     "kind": "project",
     "id": "urusaha",
     "surface": "az",
     "fingerprint": "sha256:faccc969b0b0fd3fcab49271d72cda197cbfce41626cf99343fba40d1a1bf0f0",
-    "presentationFingerprint": "sha256:8c8ebb32f54fcb52727b68422f2553bc1389c7bcf4af392bf51b5f87ebedae6d"
+    "presentationFingerprint": "sha256:d5ecc027852690598a8610b25cb7d0cb1e4e0fb4237ca2866fa469adb3e3ab80"
   },
   {
     "kind": "project",
     "id": "yunivisi",
     "surface": "az",
     "fingerprint": "sha256:c917efbcc70c595dabf382d9a748add0a9605316e0f828c98356d659413136e2",
-    "presentationFingerprint": "sha256:19d523c04e2bf29811227f1c8f0ffde98d2a594d6ab88b90d0734f5c28bdd970"
+    "presentationFingerprint": "sha256:441f39ceeca42cbfed1fdc2dad95b13a5f353ef8e5471c08867aa98a7a733274"
+  },
+  {
+    "kind": "project",
+    "id": "fmAuth",
+    "surface": "az",
+    "fingerprint": "sha256:14b9af79fd642d7001e4e3ece0328ef922f9cc73b48d70c079b010db49cf6608",
+    "presentationFingerprint": "sha256:455dcd86f6909b06da8249431f3c395d2317a470f11857d139618af6e50c2d2e"
+  },
+  {
+    "kind": "project",
+    "id": "fmMail",
+    "surface": "az",
+    "fingerprint": "sha256:397168874c983b7b206e76535f15f1b84ec85a429ce9bd6c09797c9b83788cf1",
+    "presentationFingerprint": "sha256:899238115d766a4e7d4df483c52b85bf2827539528feae6c7de9d7651c3deb26"
+  },
+  {
+    "kind": "project",
+    "id": "fmLogs",
+    "surface": "az",
+    "fingerprint": "sha256:f8cd96d3dbd97059788134f04e4f207e6b66ef6aaf9d603b0a68559542743dc2",
+    "presentationFingerprint": "sha256:39a6eb4fcb769b67589c95d691965f12bba2507ecc68ff57197ff4b9d813ac2d"
+  },
+  {
+    "kind": "project",
+    "id": "journigo",
+    "surface": "az",
+    "fingerprint": "sha256:c61d7a3c3c2e4bb4de723c485192a5090449da7bfe5bc88ff1cf846bd4960bae",
+    "presentationFingerprint": "sha256:e2b8b26a7420b3f25fbd29121b9aeeeb002b81f9d7c86e2812b3887d2fed51f4"
+  },
+  {
+    "kind": "project",
+    "id": "zentralynk",
+    "surface": "az",
+    "fingerprint": "sha256:b635dacd7d3b04d99aa9591e61d984d261a632c5349ecf859dc472758cb4836a",
+    "presentationFingerprint": "sha256:a26c57132c150154c4316e349501d3084064ffe6e48714e8189aebd2b0b0ee28"
+  },
+  {
+    "kind": "project",
+    "id": "reelfrym",
+    "surface": "az",
+    "fingerprint": "sha256:2ef2419d8dd41d89dbaa3cacf40c0c6b27f94e67fc6758a1242ee15411821d4b",
+    "presentationFingerprint": "sha256:30a75670439d6f55d9f4e1aa1d32fd135d747057408daa8e6ce306da754c9462"
+  },
+  {
+    "kind": "project",
+    "id": "relyxee",
+    "surface": "az",
+    "fingerprint": "sha256:5de226997aadda6b5d7610d24946a12e864c2c70eee605744043d8b2a6180d3b",
+    "presentationFingerprint": "sha256:120e4917de3a774321f45f9e59455683c59f479a1027b0fb82a9fc6eda0a1a31"
+  },
+  {
+    "kind": "project",
+    "id": "forgebox",
+    "surface": "az",
+    "fingerprint": "sha256:ac01e31b1ea2516c0eebf8e202c946a348360290bd1697b6472a0da2a25847d6",
+    "presentationFingerprint": "sha256:22581d29c3ccf1be38f5c44faeb6b747c07663a7e55f68575a69a44a0104a2c1"
+  },
+  {
+    "kind": "project",
+    "id": "ohBabyGrow",
+    "surface": "az",
+    "fingerprint": "sha256:26440f35ed39ca08065f04522204bcfecced1f88a91c09ee871e3c43022a4b15",
+    "presentationFingerprint": "sha256:028347b6852b77a95a44752b19a46f118bd8af456aa70b9b2fa058d3e6b7c762"
+  },
+  {
+    "kind": "project",
+    "id": "linstem",
+    "surface": "az",
+    "fingerprint": "sha256:2908635afef2cb76f5e986e4b5dad1caead67f252cb70683183770fde4476b5e",
+    "presentationFingerprint": "sha256:9f59f0a1365887c76a85eaefa7736a8175f62526ac7dc57dd30b7afb2c509600"
+  },
+  {
+    "kind": "project",
+    "id": "fmCode",
+    "surface": "az",
+    "fingerprint": "sha256:2690ecfd3b26f1005292678d7b71db5849ea1f2fd0b344666230d9a8e9c7c88a",
+    "presentationFingerprint": "sha256:3254b462e4f1e5aa496d40bec54c3dbeb731aa10cca64db09e1db279df8f7477"
+  },
+  {
+    "kind": "project",
+    "id": "qwikpad",
+    "surface": "az",
+    "fingerprint": "sha256:ed95925f2472a6b6fbbaaad274c5c4e6b0c79ac01db5d232fe37194a91dc74dd",
+    "presentationFingerprint": "sha256:59d084cd35efe7afc7d6e258d6689ee8fbcbc82efd898dca726d7bfd3b6725da"
+  },
+  {
+    "kind": "project",
+    "id": "wargamaya",
+    "surface": "az",
+    "fingerprint": "sha256:83153dec3dfd550b782a6ff1f0a4f5037ad6cb2a1940bd53ff4b930c0dbe7e0f",
+    "presentationFingerprint": "sha256:6bc2fb4dddb848e58dcc01d0b7d24c9080772c62c2ffe3a5db3941fb9c28c909"
+  },
+  {
+    "kind": "project",
+    "id": "interaya",
+    "surface": "az",
+    "fingerprint": "sha256:b6acd023cd841545ad564af30cee32a0e29edeec292a27797bb5d300ac8506d0",
+    "presentationFingerprint": "sha256:ac0bc706805f42e800647bac43a060bba2d99559b473b909f9828ca7cb8b72fc"
+  },
+  {
+    "kind": "project",
+    "id": "jejakara",
+    "surface": "az",
+    "fingerprint": "sha256:6b471f4be7b1f6cb8a3346b71bc6984c7d7eb63e3904f06d8b785f588eda237e",
+    "presentationFingerprint": "sha256:58e982597068a946be9184b0506495533c773a319a9e60c85060b6aa0e4ac4be"
+  },
+  {
+    "kind": "project",
+    "id": "vibecade",
+    "surface": "az",
+    "fingerprint": "sha256:9813ae435f1a69f013e04b27aca06954780b94df60d17ba81830819f8c13c89e",
+    "presentationFingerprint": "sha256:42d2d7a151095750bfc1d9a8b2df5d091b9526b5d1bbd9d3ab92647163bfd418"
+  },
+  {
+    "kind": "project",
+    "id": "ageOfMages",
+    "surface": "az",
+    "fingerprint": "sha256:8d529e8680a41934cc5a577c8075ad97409e40cf8df4905e084db3a431006051",
+    "presentationFingerprint": "sha256:2cd5f4a2afc6f108f43e8d4cdb002159194d44465952b5412f6ee6f908b84242"
+  },
+  {
+    "kind": "project",
+    "id": "aiLab",
+    "surface": "az",
+    "fingerprint": "sha256:4becdc470fb2b7414fb83cb24053394613d4a67cb97b4be1685ed533b6101b6a",
+    "presentationFingerprint": "sha256:47630c3551adcc540822e383456401629a20ee59270396023324cdb45ddb07d4"
+  },
+  {
+    "kind": "project",
+    "id": "dawai",
+    "surface": "az",
+    "fingerprint": "sha256:2ae3bf7ade3e7277d8424bf0773ee2f6750a70c688b5a704f1ca9d3222b9f582",
+    "presentationFingerprint": "sha256:e8043bccdc7f6ecf5abef6f135d104e2c20a60f3c1de6225e4515a9dd6d1e4df"
+  },
+  {
+    "kind": "project",
+    "id": "fmOrchestrator",
+    "surface": "az",
+    "fingerprint": "sha256:4d453fbe696daf1c07e91dacdff9dbb37059d3fddd95be5c8cdc40f6826d6d0e",
+    "presentationFingerprint": "sha256:777613d22f9168a9795e8c700db4d06447bc041f3aefc05f736b03fe24ad9493"
+  },
+  {
+    "kind": "project",
+    "id": "fmOs",
+    "surface": "az",
+    "fingerprint": "sha256:f2a90384621dd9af1a4e3ac497cdac8f4dbb2550d03dffa032ef73b65754f094",
+    "presentationFingerprint": "sha256:e3b24a92972ad72f667df040f686788ae7438163a844b9270d808b39c137c189"
+  },
+  {
+    "kind": "project",
+    "id": "xcess",
+    "surface": "az",
+    "fingerprint": "sha256:7584914d03ac911fa1dadd88da967f345fdf7b422c291859c99332ff686e87e3",
+    "presentationFingerprint": "sha256:51293c903a12ff85b11e37aa2dedcf2c506a500af7f57831254504371ab35b2a"
+  },
+  {
+    "kind": "project",
+    "id": "hexraft",
+    "surface": "az",
+    "fingerprint": "sha256:34268d962756293f7fa44bb57b739bb31ba2d3b5f06ed539cb52bc6688bd4d61",
+    "presentationFingerprint": "sha256:7326ccac142b5715758f59fec73c0e0b5d460d31b90d02eea6c9b1d57c445d81"
+  },
+  {
+    "kind": "project",
+    "id": "gemira",
+    "surface": "az",
+    "fingerprint": "sha256:a60a377c94aacfcbbb7798aae7bc239834bafb3317cda7cafc2e974ccb90da9d",
+    "presentationFingerprint": "sha256:66af18b7c461b3343d0f3e37454b890dc9c5104d3df5aea1ded6340c811eb1af"
+  },
+  {
+    "kind": "project",
+    "id": "yoreline",
+    "surface": "az",
+    "fingerprint": "sha256:877043e3bd98c410462b482423a6635a6d32487a51249cee5b46563962ddc75e",
+    "presentationFingerprint": "sha256:776b4904e134110f821a177a5e1e10b6b32fe8986839afc1d5e6de54bc350640"
+  },
+  {
+    "kind": "project",
+    "id": "uvixel",
+    "surface": "az",
+    "fingerprint": "sha256:a71e2fe09863d9ffdd95ed748af67ec3a75e7ba7fe7ed0c3a0fc4175723ed275",
+    "presentationFingerprint": "sha256:d0194eb6382d001a0aecce665f0cf2936bd5afbcef2f2a6b670116bbfa3018d3"
+  },
+  {
+    "kind": "project",
+    "id": "siara",
+    "surface": "az",
+    "fingerprint": "sha256:c38a1081147f02a12eae728686a5b50ab1a2e372dd551a38f62de81bda5f6daa",
+    "presentationFingerprint": "sha256:6baca53ca454910443f8cddf394646735625d4d952ab1220e9638f8af163e577"
+  },
+  {
+    "kind": "project",
+    "id": "rekatory",
+    "surface": "az",
+    "fingerprint": "sha256:b4e6c69c389111ffe98b2ab909c94d4c4d6926f82fd44b518c2ce96cee09984b",
+    "presentationFingerprint": "sha256:e5363e2a195344d3c1df882413ab56470a5808e2854d280c86641e2432881006"
+  },
+  {
+    "kind": "project",
+    "id": "inksight",
+    "surface": "az",
+    "fingerprint": "sha256:cd929d8eda7576f112713b483eea9cf2a62709f3302c9d9cb0e1c316f851a324",
+    "presentationFingerprint": "sha256:615b5aa4297f2256cd465a06402f4233ab4319b4d35b50f1d2a17d395f1c8a25"
+  },
+  {
+    "kind": "project",
+    "id": "xymulate",
+    "surface": "az",
+    "fingerprint": "sha256:d8fa168c5dd15b8ac948478eb13c65c3fbc13d51f59c605760c0e7d46bc61547",
+    "presentationFingerprint": "sha256:e5953a0c81b7c90fa1cc5af4bc1ca82a41973617897193b129bbe8431d487863"
+  },
+  {
+    "kind": "project",
+    "id": "frequenora",
+    "surface": "az",
+    "fingerprint": "sha256:a49f115cc1bf6fdf39dd9281d4cfc64c21e7f23692cd02a77f9c88be0e0a17cc",
+    "presentationFingerprint": "sha256:b74e0979f396de68fca414016320fdc0d1d6a00e1827ab17925d34ecd3d42342"
+  },
+  {
+    "kind": "project",
+    "id": "beantrix",
+    "surface": "az",
+    "fingerprint": "sha256:0e57b8c37cced386d8297b7bce09a7d97db35b66a2ad12f7c83f763c0f3a39c7",
+    "presentationFingerprint": "sha256:67891704e3f51073c7f8c90843a12dc38dba312ba50a9303c4b354c406d95a1e"
+  },
+  {
+    "kind": "project",
+    "id": "qala",
+    "surface": "az",
+    "fingerprint": "sha256:7971a1dfcfd2f1364a6b5ab7464fbd9b1cf688b843915581ac343e04c6688a12",
+    "presentationFingerprint": "sha256:6867e05bb5219431f09fa86497c89d8b79ec3054a43feb33ad4d4e97c1025ea1"
   }
 ]

@@ -12,6 +12,12 @@
       "subdomain": "tools"
     }
   },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS"
+  ],
   "assets": {
     "icon": "assets/projects/tools/icon.png",
     "thumbnail": "assets/projects/tools/thumbnail.webp"

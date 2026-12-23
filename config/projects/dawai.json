@@ -1,0 +1,46 @@
+{
+  "id": "dawai",
+  "name": "Dawai",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "products",
+  "repository": "app-dawai",
+  "repositoryVisibility": "private",
+  "deployments": {
+    "main": {
+      "name": "dawai",
+      "subdomain": "dawai"
+    }
+  },
+  "tagline": {
+    "en": "Your way to connect.",
+    "id": "Caramu untuk terhubung."
+  },
+  "description": {
+    "en": "A private, local-first messenger in early web preview: chats, groups with topics, channels, communities, stories, voice messages, polls, stickers and files, stored in your browser as an installable app that works offline. Local profiles stand in for subscribers, members and story viewers, plus an optional simulated Ecosystem workspace. Messages are not delivered to other people yet and end-to-end encryption is planned.",
+    "id": "Messenger privat berbasis lokal dalam pratinjau web awal: obrolan, grup dengan topik, kanal, komunitas, cerita, pesan suara, polling, stiker, dan berkas, tersimpan di browser Anda sebagai aplikasi yang bisa dipasang dan berfungsi offline. Profil lokal berperan sebagai pelanggan, anggota, dan penonton cerita, serta ada ruang kerja Ekosistem simulasi yang opsional. Pesan belum dikirim ke orang lain dan enkripsi end-to-end masih direncanakan."
+  },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Dexie",
+    "IndexedDB",
+    "Zustand",
+    "Zod",
+    "PWA"
+  ],
+  "tags": [
+    "messaging",
+    "local-first",
+    "browser-demo",
+    "landing-page",
+    "pwa",
+    "indonesian"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/dawai/thumbnail.webp"
+  }
+}

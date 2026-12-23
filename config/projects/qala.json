@@ -1,0 +1,37 @@
+{
+  "id": "qala",
+  "name": "Qala",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "products",
+  "repository": "app-qala",
+  "repositoryVisibility": "private",
+  "tagline": {
+    "en": "Faith, knowledge, and everyday life.",
+    "id": "Iman, ilmu, dan kehidupan sehari-hari."
+  },
+  "description": {
+    "en": "A local-first Islamic application suite in early development: an umbrella website and seven independently deployable web apps for the Quran and prayer times, Quran learning, children's stories, Hajj and Umrah preparation, Arabic-script games, sadaqah and qurban records, and a personal reading library. Each app keeps its data on the device with no account, in English and Bahasa Indonesia, with light and dark themes, and installs with an offline shell. No reviewed religious content is included yet: Quran text, translations, recitation, lessons, stories, duas, pilgrimage guidance and zakat rules are withheld until qualified reviewers are named, so the apps currently offer planning, record-keeping and clearly labelled sample showcases. Not deployed yet.",
+    "id": "Rangkaian aplikasi Islami berbasis lokal dalam pengembangan awal: situs payung dan tujuh aplikasi web yang dapat di-deploy terpisah untuk Al-Quran dan jadwal salat, belajar Al-Quran, cerita anak, persiapan haji dan umrah, permainan aksara Arab, catatan sedekah dan kurban, serta perpustakaan bacaan pribadi. Setiap aplikasi menyimpan datanya di perangkat tanpa akun, dalam bahasa Inggris dan Indonesia, dengan tema terang dan gelap, dan dipasang dengan cangkang offline. Belum ada konten keagamaan yang telah ditinjau: teks Al-Quran, terjemahan, murattal, pelajaran, cerita, doa, panduan haji dan umrah, serta aturan zakat ditahan sampai peninjau yang berkualifikasi ditetapkan, sehingga aplikasi saat ini menawarkan perencanaan, pencatatan, dan etalase contoh yang berlabel jelas. Belum di-deploy."
+  },
+  "technologies": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "React Router",
+    "IndexedDB",
+    "PWA"
+  ],
+  "tags": [
+    "islamic",
+    "local-first",
+    "pwa",
+    "offline",
+    "indonesian",
+    "in-development"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/qala/thumbnail.webp"
+  }
+}

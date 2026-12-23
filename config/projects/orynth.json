@@ -21,7 +21,8 @@
     "id": "Gim eksplorasi misteri 3D orang ketiga tentang peradaban yang terlupakan dan Echo Lens. Sedang dikembangkan; situsnya berupa teaser, belum ada demo atau unduhan publik."
   },
   "technologies": [
-    "Godot"
+    "Godot",
+    "GDScript"
   ],
   "tags": [
     "3d-game",

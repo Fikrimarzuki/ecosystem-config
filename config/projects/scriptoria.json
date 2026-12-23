@@ -1,9 +1,30 @@
 {
   "id": "scriptoria",
   "name": "Scriptoria",
-  "status": "paused",
+  "status": "active",
+  "lifecycle": "in-progress",
   "listing": "public",
   "destination": "games",
   "repository": "game-scriptoria",
-  "repositoryVisibility": "private"
+  "repositoryVisibility": "private",
+  "deployments": {
+    "main": {
+      "name": "scriptoria",
+      "subdomain": "scriptoria"
+    }
+  },
+  "description": {
+    "en": "Scriptoria: Debug Protocol is a first-person sci-fi coding adventure in development. Learn JavaScript through exploration, training challenges, and encounters with Bugs in a playable browser demo. Its website also has Target Protocol, a short practice range separate from the main game.",
+    "id": "Scriptoria: Debug Protocol adalah petualangan koding fiksi ilmiah sudut pandang orang pertama yang sedang dikembangkan. Pelajari JavaScript lewat eksplorasi, tantangan latihan, dan pertemuan dengan Bug dalam demo browser yang bisa dimainkan. Situs webnya juga memiliki Target Protocol, arena latihan singkat yang terpisah dari gim utama."
+  },
+  "technologies": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "Babylon.js",
+    "Zustand"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/scriptoria/thumbnail.webp"
+  }
 }

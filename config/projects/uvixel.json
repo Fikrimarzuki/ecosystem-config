@@ -1,0 +1,45 @@
+{
+  "id": "uvixel",
+  "name": "Uvixel",
+  "status": "active",
+  "lifecycle": "in-progress",
+  "listing": "hidden",
+  "destination": "tools",
+  "repository": "app-uvixel",
+  "repositoryVisibility": "private",
+  "deployments": {
+    "main": {
+      "name": "uvixel",
+      "subdomain": "uvixel"
+    }
+  },
+  "tagline": {
+    "en": "Beyond every pixel.",
+    "id": "Beyond every pixel."
+  },
+  "description": {
+    "en": "A local-first raster image editor in the browser, in early development: layers with blend modes, rectangle and ellipse selections, crop and transform, brush, eraser, fill, text and shapes, adjustments such as exposure, colour, blur and sharpen with a live preview, undo history, and PNG, JPEG and WebP export. Projects are saved as .uvx files or in the browser, and images are never uploaded. Masks, curves and RAW support are not built yet.",
+    "id": "Editor gambar raster local-first di browser, dalam tahap awal pengembangan: lapisan dengan mode campuran, seleksi persegi dan elips, pangkas dan transformasi, kuas, penghapus, isian, teks dan bentuk, penyesuaian seperti eksposur, warna, blur, dan penajaman dengan pratinjau langsung, riwayat urungkan, serta ekspor PNG, JPEG, dan WebP. Proyek disimpan sebagai berkas .uvx atau di browser, dan gambar tidak pernah diunggah. Masker, kurva, dan dukungan RAW belum dibuat."
+  },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Zustand",
+    "Dexie",
+    "IndexedDB",
+    "HTML Canvas",
+    "PWA"
+  ],
+  "tags": [
+    "image-editor",
+    "graphics",
+    "local-first",
+    "pwa",
+    "in-development"
+  ],
+  "assets": {
+    "thumbnail": "assets/projects/uvixel/thumbnail.webp"
+  }
+}
